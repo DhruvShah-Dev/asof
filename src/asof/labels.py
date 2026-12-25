@@ -1,7 +1,8 @@
-"""Rule change or wording only: compare four ways of deciding with your hand labels.
+"""Rule change or wording only: compare four ways of deciding with a set of reference labels.
 
 python -m asof.labels predict     save each system's label (needs Ollama for the local model)
-python -m asof.labels score       compare with labels/human.jsonl
+python -m asof.labels score       compare with labels/opus.jsonl (labelled by Claude Opus 5.6, not a person)
+python -m asof.labels score human compare with labels/human.jsonl, once someone has filled it in with label_app.py
 """
 import json
 import random
@@ -15,7 +16,7 @@ from .evaluate import share, sign_test
 from .label import drafts
 from .run import load, pool
 
-PAIRS, HUMAN, RESULTS = ROOT / "labels" / "to_label.jsonl", ROOT / "labels" / "human.jsonl", ROOT / "results"
+PAIRS, RESULTS = ROOT / "labels" / "to_label.jsonl", ROOT / "results"
 RULE, WORD, UNSURE = "rule change", "wording only", "not sure"
 
 
@@ -72,23 +73,23 @@ def f1_gap(truth, a, b, group, rounds=2000):
     return [round(d[int(len(d) * .025)], 3), round(d[int(len(d) * .975)], 3)]
 
 
-def score():
-    pairs, human = load(PAIRS), {r["id"]: r["label"] for r in load(HUMAN)}
-    if len(human) < len(pairs):
-        sys.exit(f"{len(human)} of {len(pairs)} pairs are labelled. Finish them first, so the score is not taken twice.")
-    truth = {i: x for i, x in human.items() if x != "skip"}
+def score(who="opus"):
+    pairs, given = load(PAIRS), {r["id"]: r["label"] for r in load(ROOT / "labels" / f"{who}.jsonl")}
+    if len(given) < len(pairs):
+        sys.exit(f"{len(given)} of {len(pairs)} pairs are labelled. Finish them first, so the score is not taken twice.")
+    truth = {i: x for i, x in given.items() if x != "skip"}
     tuned = {r["id"]: r for r in load(RESULTS / "labels_tuned.jsonl")}
     systems = {"rules": {r["id"]: rules(r["old"], r["new"])[0] for r in pairs}, "fine_tuned": {i: r["label"] for i, r in tuned.items()},
                "fine_tuned_with_not_sure": {i: r["with_not_sure"] for i, r in tuned.items()}, "local_model": {r["id"]: r["label"] for r in load(RESULTS / "labels_local.jsonl")},
-               "claude": {i: x["label"] for i, x in drafts().items()}, "always_rule_change": {r["id"]: RULE for r in pairs}}
-    out = {"labelled": len(truth), "skipped": len(human) - len(truth), "rule_changes": sum(x == RULE for x in truth.values())}
+               "claude_sonnet": {i: x["label"] for i, x in drafts().items()}, "always_rule_change": {r["id"]: RULE for r in pairs}}
+    out = {"labelled_by": "Claude Opus 5.6" if who == "opus" else "a person", "labelled": len(truth), "skipped": len(given) - len(truth), "rule_changes": sum(x == RULE for x in truth.values())}
     out |= {k: report(truth, v) for k, v in systems.items()}
     a, b = systems["rules"], systems["fine_tuned"]
     up, down = (sum((x[i] == truth[i]) and (y[i] != truth[i]) for i in truth) for x, y in ((b, a), (a, b)))
     out["fine_tuned_minus_rules"] = {"macro_f1_range95": f1_gap(truth, a, b, {r["id"]: r["doc"] for r in pairs}), "fixed": up, "broken": down, "sign_test_p": sign_test(up, down)}
-    (ROOT / "results" / "labels.json").write_text(json.dumps(out, indent=1) + "\n", newline="\n")
+    (ROOT / "results" / ("labels.json" if who == "opus" else f"labels_{who}.json")).write_text(json.dumps(out, indent=1) + "\n", newline="\n")
     print(json.dumps(out, indent=1))
 
 
 if __name__ == "__main__":
-    {"predict": predict, "score": score}[sys.argv[1]]()
+    {"predict": predict, "score": score}[sys.argv[1]](*sys.argv[2:3])
