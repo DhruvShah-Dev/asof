@@ -47,7 +47,7 @@ A stratified sample of 100 test questions is also run through AsOf with Claude O
 
 1. AsOf beats ordinary RAG with labels, and the 95% range for the difference is above zero. Ranges come from resampling whole parts of Acts.
 2. On date questions, AsOf never uses the wrong version.
-3. The fine-tuned classifier is used in the app only if it beats the simple rules on the hand-labelled edits.
+3. The fine-tuned classifier is used in the app only if it beats the simple rules on the hand-labelled edits, by the average F1 score of the two labels (macro F1). Rule changes wrongly called "wording only" are reported beside it, because that mistake does the most harm.
 
 ## Changes after the test
 

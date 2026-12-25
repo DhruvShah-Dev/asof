@@ -192,7 +192,9 @@ if docs:
         from asof.answer import saved_card
         rows = store.rows("select x.*, a.label from_label, b.label to_label, b.effective_from to_date from changes x join versions a on a.id=x.from_version join versions b on b.id=x.to_version where x.doc_id=? order by b.effective_from, x.id", d["id"])
         hide = st.toggle("Hide wording-only edits")
-        rows = [r for r in rows if not (hide and r["label"] == "wording only")]
+        hints = sum(r["kind"] == "indirect" for r in rows)
+        also = hints and st.toggle(f"Also show clauses with the same words that these edits may affect ({hints})", help="These are only hints. On real law, about 1 in 4 that we checked mattered, and some effects are missed.")
+        rows = [r for r in rows if not (hide and r["label"] == "wording only") and (also or r["kind"] != "indirect")]
         if len(vs) < 2:
             st.info("Add a second version to see changes.")
         for vid in dict.fromkeys(r["to_version"] for r in rows):
