@@ -42,6 +42,7 @@ def main():
         if out not in path.parents:
             raise ValueError(f"Unsafe path {f}")
         jobs.append((f"{HF}/datasets/{REPO}/resolve/{REV}/{urllib.parse.quote(f)}", path))
+    jobs.append((f"{HF}/datasets/{REPO}/resolve/{REV}/chunks/chunks.parquet", out / "chunks.parquet"))
     for name in ("audit_sample.csv", "audit_key.csv", "CODEBOOK.md"):
         jobs.append((AUDIT.format(sha=AUDIT_SHA, name=name), DATA / "judge_audit" / name))
     with ThreadPoolExecutor(8) as ex:

@@ -1,0 +1,590 @@
+[
+ {
+  "id": "L049",
+  "kind": "when changed",
+  "question": "When was paragraph 38(2) of Schedule 4 Part 1 of the Localism Act 2011 omitted from the text?",
+  "gold": "Paragraph 38(2) of Schedule 4 Part 1 was omitted in the version dated 2022-05-05, as indicated by the textual amendment note stating 'Sch. 4 para. 38(2) omitted (5.5.2022) by virtue of Local Government and Elections (Wales) Act 2021, s. 175(7), Sch. 8 para. 8; S.I. 2022/98, art. 2(b).'",
+  "group": "Localism Act 2011 Schedule 4 Part 1"
+ },
+ {
+  "id": "L123",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 38(2) of Schedule 4 to the Localism Act 2011 between its 2012-11-22 version and its 2022-05-05 version?",
+  "gold": "In the 2022-05-05 version, paragraph 38(2) was omitted entirely, whereas the 2012-11-22 version contained the text: 'In subsection (2)(a), after “63” insert “ as those sections had effect immediately before their repeal by the Localism Act 2011 ”.'",
+  "group": "Localism Act 2011 Schedule 4 Part 1"
+ },
+ {
+  "id": "L407",
+  "kind": "content",
+  "question": "What amendment does paragraph 54 of Schedule 4 Part 1 of the Localism Act 2011 make to the Freedom of Information Act 2000?",
+  "gold": "Paragraph 54 of Schedule 4 Part 1 of the Localism Act 2011 amends the Freedom of Information Act 2000 by omitting the entry for the Standards Board for England from Part 6 of Schedule 1 to that Act.",
+  "group": "Localism Act 2011 Schedule 4 Part 1"
+ },
+ {
+  "id": "L505",
+  "kind": "version list",
+  "question": "What is the latest version of Localism Act 2011 Schedule 4 Part 1 you know of?",
+  "gold": "The latest version of Localism Act 2011 Schedule 4 Part 1 is dated 2022-05-05.",
+  "group": "Localism Act 2011 Schedule 4 Part 1"
+ },
+ {
+  "id": "L511",
+  "kind": "content, complex",
+  "question": "What specific changes does Schedule 4, Part 1 of the Localism Act 2011 make to the role of a local authority's head of paid service and the monitoring officer regarding the granting of exemptions from political restriction, and how are these changes reflected in the amendments to the Local Government and Housing Act 1989?",
+  "gold": "The amendments to section 3A of the Local Government and Housing Act 1989 substitute references from 'standards committee' to 'head of paid service' and require the head of paid service to consult the monitoring officer. Specifically, subsection (1)(a) replaces 'standards committee' with 'head of paid service', and a new subsection (7A) is inserted stating: 'In carrying out functions under this section a local authority's head of paid service must consult the monitoring officer of that authority (unless they are the same person).'",
+  "group": "Localism Act 2011 Schedule 4 Part 1"
+ },
+ {
+  "id": "L208",
+  "kind": "version list",
+  "question": "What is the oldest version of Finance Act 2003 Schedule 10 Part 1 you know of?",
+  "gold": "The oldest version of Finance Act 2003 Schedule 10 Part 1 is dated 2003-07-10.",
+  "group": "Finance Act 2003 Schedule 10 Part 1"
+ },
+ {
+  "id": "L273",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 5 of Schedule 10 Part 1 of the Finance Act 2003 between its 2007-07-19 version and its 2009-04-01 version?",
+  "gold": "In the 2009-04-01 version, the references to the 'General or Special Commissioners' in sub-paragraphs 5(3) and 5(4) were replaced with 'tribunal'. Specifically, the 2007-07-19 version stated the Inland Revenue may apply to the 'General or Special Commissioners' for a daily penalty order, and that 'the Commissioners' may direct the penalty. The 2009-04-01 version instead states they may apply to the 'tribunal' and that 'the tribunal' may direct the penalty.",
+  "group": "Finance Act 2003 Schedule 10 Part 1"
+ },
+ {
+  "id": "L472",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 8 of Schedule 10 Part 1 of the Finance Act 2003 between its 2007-07-19 version and its 2009-04-01 version?",
+  "gold": "In the 2009-04-01 version, paragraph 8, which set out the penalty for an incorrect or uncorrected return, was omitted. The 2007-07-19 version contained the full text of paragraph 8, while the 2009-04-01 version shows only the text '8U.K. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .' with a textual amendment note stating it was omitted by virtue of Finance Act 2008.",
+  "group": "Finance Act 2003 Schedule 10 Part 1"
+ },
+ {
+  "id": "L507",
+  "kind": "when changed",
+  "question": "In which version of the Equality Act 2010 Part 2 was the new section 19A on indirect discrimination (same disadvantage) inserted?",
+  "gold": "The new section 19A on indirect discrimination (same disadvantage) in Equality Act 2010 Part 2 was inserted in the version dated 2024-01-01.",
+  "group": "Equality Act 2010 Part 2"
+ },
+ {
+  "id": "L325",
+  "kind": "content",
+  "question": "What rule applies when an employee first occupied living accommodation before 31st March 1983, according to paragraph 21 of Schedule 7 Part 3 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "Section 107 (special rule for calculating cost of providing accommodation) does not apply if the employee first occupied the living accommodation before 31st March 1983.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 3"
+ },
+ {
+  "id": "L363",
+  "kind": "what changed",
+  "question": "What change was introduced to paragraph 27(3) of Schedule 7 Part 3 of the Income Tax (Earnings and Pensions) Act 2003 between its 2012-07-17 version and its 2015-03-26 version?",
+  "gold": "In the 2012-07-17 version, paragraph 27(3)(a) referred to substituting 'an employment to which Chapter 2 of Part 5 of ICTA applies' for 'not an excluded employment', and paragraph 27(3)(b) referred to substituting 'an employment to which Chapter 2 of Part 5 of ICTA does not apply' for 'excluded employment'. In the 2015-03-26 version, these references were changed: sub-paragraph (3)(a) now substitutes that phrase for 'not lower-paid employment as a minister of religion', and sub-paragraph (3)(b) substitutes it for 'lower-paid employment as a minister of religion'.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 3"
+ },
+ {
+  "id": "L095",
+  "kind": "version list",
+  "question": "What is the latest version of Finance Act 2003 Part 9 you know of?",
+  "gold": "The latest version of Finance Act 2003 Part 9 is dated 2013-01-31.",
+  "group": "Finance Act 2003 Part 9"
+ },
+ {
+  "id": "L126",
+  "kind": "version list",
+  "question": "List the versions of Finance Act 2003 Part 9 that you know of.",
+  "gold": "The available versions of Finance Act 2003 Part 9 are dated 2002-11-27, 2007-04-06, 2010-04-01, and 2013-01-31.",
+  "group": "Finance Act 2003 Part 9"
+ },
+ {
+  "id": "L144",
+  "kind": "version list",
+  "question": "List the versions of Finance Act 2003 Part 9 that you know of.",
+  "gold": "The known versions are dated 2002-11-27, 2007-04-06, 2010-04-01, and 2013-01-31.",
+  "group": "Finance Act 2003 Part 9"
+ },
+ {
+  "id": "L117",
+  "kind": "when changed",
+  "question": "In which version of Schedule 2 Part 11 of the Income Tax (Earnings and Pensions) Act 2003 was the definition of 'the specified retirement age' removed?",
+  "gold": "The definition of 'the specified retirement age' was removed in the version dated 2013-07-17, as indicated by the omission of paragraph 98 in that version.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L204",
+  "kind": "version list",
+  "question": "How many versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11 are you aware of?",
+  "gold": "I am aware of four versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L307",
+  "kind": "when changed",
+  "question": "In which version of Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11 was the definition 'Schedule 2 SIP' added to the index of defined expressions?",
+  "gold": "The definition 'Schedule 2 SIP' was added to the index of defined expressions in paragraph 100 of Schedule 2 Part 11 in the version dated 2014-04-06.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L338",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 86(4)(c) of Schedule 2 Part 11 of the Income Tax (Earnings and Pensions) Act 2003 between its 2003-04-06 version and its 2005-04-06 version?",
+  "gold": "In the 2005-04-06 version, paragraph 86(4)(c) was amended by adding the text 'that is issued in a case where section 410(2) or (3) of ITTOIA 2005 applies' after the reference to section 249 of ICTA, whereas the 2003-04-06 version ended after 'applies' without this additional condition.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L371",
+  "kind": "content at a date",
+  "question": "According to Schedule 2, Part 11 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 17 July 2013, what is the definition of 'company reconstruction'?",
+  "gold": "Under paragraph 86(1) of Schedule 2, Part 11 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 17 July 2013, a 'company reconstruction' means a transaction to which paragraph 86 applies.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L443",
+  "kind": "when changed",
+  "question": "In which version of Schedule 2 Part 11 of the Income Tax (Earnings and Pensions) Act 2003 was the reference to section 410(2) or (3) of ITTOIA 2005 added to the definition of an excluded issue of shares in paragraph 86(4)(c)?",
+  "gold": "The reference to section 410(2) or (3) of ITTOIA 2005 was added to paragraph 86(4)(c) of Schedule 2 Part 11 in the version dated 2005-04-06.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L471",
+  "kind": "content at a date",
+  "question": "Under paragraph 89 of Schedule 2 Part 11 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 6 April 2014, to whom must a copy of a plan termination notice be given?",
+  "gold": "Under paragraph 89(2) as in force on 6 April 2014, the plan must provide that a copy of the notice must be given, without delay, to the trustees, each individual who has plan shares, and each individual who has entered into a partnership share agreement which was in force immediately before the notice was issued.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 11"
+ },
+ {
+  "id": "L132",
+  "kind": "what changed",
+  "question": "What specific change was made to section 33 of the Data Protection Act 2018 (Part 3) between its 2020-12-31 version and its 2025-08-20 version?",
+  "gold": "In the 2025-08-20 version of section 33, a new subsection (6A) was added, defining 'sensitive processing' as having the meaning given in section 35(8). The 2020-12-31 version contained no such definition within section 33 itself.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L182",
+  "kind": "version list",
+  "question": "What is the latest version of Data Protection Act 2018 Part 3 you know of?",
+  "gold": "The latest version of Data Protection Act 2018 Part 3 is dated 2026-02-05.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L211",
+  "kind": "content",
+  "question": "What does the Data Protection Act 2018 Part 3 define as 'the law enforcement purposes'?",
+  "gold": "The Data Protection Act 2018 Part 3 defines 'the law enforcement purposes' as the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L463",
+  "kind": "version list",
+  "question": "What is the oldest version of Data Protection Act 2018 Part 3 you know of?",
+  "gold": "The oldest version of Data Protection Act 2018 Part 3 is dated 2020-12-31.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L483",
+  "kind": "content",
+  "question": "According to the Data Protection Act 2018 Part 3, what is the definition of 'the law enforcement purposes'?",
+  "gold": "Under section 31 of the Data Protection Act 2018 Part 3, 'the law enforcement purposes' are defined as 'the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security'.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L540",
+  "kind": "when changed",
+  "question": "In which version of the Data Protection Act 2018 Part 3 was a new subsection (2A) added to section 45 to clarify that a data subject is entitled only to information the controller can provide based on a reasonable and proportionate search?",
+  "gold": "The new subsection (2A) in section 45, clarifying that a data subject's right of access is limited to information the controller can provide based on a reasonable and proportionate search, was added in the version dated 2026-02-05.",
+  "group": "Data Protection Act 2018 Part 3"
+ },
+ {
+  "id": "L313",
+  "kind": "when changed",
+  "question": "In which version of Finance Act 2003 Schedule 15 Part 3 was the reference to Schedule 6B removed from paragraph 11(2C)?",
+  "gold": "The reference to Schedule 6B was removed from paragraph 11(2C) of Schedule 15 to the Finance Act 2003 in the version dated 2025-03-19.",
+  "group": "Finance Act 2003 Schedule 15 Part 3"
+ },
+ {
+  "id": "L439",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 12(2) of Schedule 15 Part 3 of the Finance Act 2003 between its 2008-07-21 version and its 2014-07-17 version?",
+  "gold": "In the 2014-07-17 version, the specific reference to Scotland in paragraph 12(2) was omitted. The 2008-07-21 version stated: 'For the purposes of this paragraph persons who are entitled to a chargeable interest as beneficial joint tenants (or, in Scotland, as joint owners) shall be taken to be entitled to the chargeable interest as beneficial tenants in common (or, in Scotland, as owners in common) in equal shares.' The 2014-07-17 version omits the parenthetical Scottish references, reading: 'For the purposes of this paragraph persons who are entitled to a chargeable interest as beneficial joint tenants shall be taken to be entitled to the chargeable interest as beneficial tenants in common in equal shares.'",
+  "group": "Finance Act 2003 Schedule 15 Part 3"
+ },
+ {
+  "id": "L441",
+  "kind": "version list",
+  "question": "List the versions of Finance Act 2003 Schedule 15 Part 3 that you know of.",
+  "gold": "The versions of Finance Act 2003 Schedule 15 Part 3 are dated 2004-07-22, 2008-07-21, 2014-07-17, and 2025-03-19.",
+  "group": "Finance Act 2003 Schedule 15 Part 3"
+ },
+ {
+  "id": "L460",
+  "kind": "content at a date",
+  "question": "Under the Finance Act 2003 Schedule 15 Part 3 as in force on 17 July 2014, what constitutes a 'property-investment partnership' for the purposes of paragraph 14?",
+  "gold": "According to paragraph 14(8) of Schedule 15 Part 3 to the Finance Act 2003 as in force on 17 July 2014, a 'property-investment partnership' means a partnership whose sole or main activity is investing or dealing in chargeable interests (whether or not that activity involves the carrying out of construction operations on the land in question).",
+  "group": "Finance Act 2003 Schedule 15 Part 3"
+ },
+ {
+  "id": "L493",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 11(2C) of Schedule 15 to the Finance Act 2003 between the 2014-07-17 version and the 2025-03-19 version?",
+  "gold": "In the 2025-03-19 version, the text 'or Schedule 4A or 6B' in paragraph 11(2C) was amended to 'or Schedule 4A ...', omitting the reference to '6B' that was present in the 2014-07-17 version.",
+  "group": "Finance Act 2003 Schedule 15 Part 3"
+ },
+ {
+  "id": "L021",
+  "kind": "content at a date",
+  "question": "According to paragraph 57B of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003, as in force on 6 April 2026, what is the penalty amount for a company that fails to deliver its annual EMI return by the required date?",
+  "gold": "Under paragraph 57B(2) of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003, as in force on 6 April 2026, the penalty for failure to deliver the return by the due date is £100.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L043",
+  "kind": "content",
+  "question": "What information must the annual return contain according to paragraph 52 of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "According to paragraph 52 of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003, the annual return must contain such information as the Inland Revenue may require.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L176",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 52 of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003 between its 2007-04-06 version and its 2014-04-06 version?",
+  "gold": "In the 2014-04-06 version, paragraph 52 was completely replaced with new paragraphs 52 and 52A. The old version (2007-04-06) was a simple two-subparagraph provision requiring an annual return containing required information by 7th July. The new version (2014-04-06) is a detailed seven-subparagraph provision (paragraph 52) that introduces a 'qualifying option period' and a 'termination condition,' requires returns for each tax year during that period, specifies a deadline of 6 July, and adds a requirement to correct errors via an amended return. It is also accompanied by a new paragraph 52A that mandates electronic submission of returns.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L298",
+  "kind": "content",
+  "question": "Under Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003, what is the time limit for a company to deliver its annual return concerning qualifying options?",
+  "gold": "The return must be made before 7th July in the tax year following that to which it relates.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L317",
+  "kind": "when changed",
+  "question": "In which version of Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8 was the definition of 'specified Northern Ireland company' inserted?",
+  "gold": "The definition of 'specified Northern Ireland company' in paragraph 57F was inserted in the version dated 2026-04-06, as shown by the textual amendment note stating 'Sch. 5 para. 57F and cross-heading inserted (6.4.2026) by Finance Act 2026 (c. 11), s. 13(7)(9)'.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L459",
+  "kind": "what changed",
+  "question": "What change was made to paragraph 56(4) of Schedule 5 Part 8 of the Income Tax (Earnings and Pensions) Act 2003 between its 2007-04-06 version and its 2014-04-06 version?",
+  "gold": "In the 2007-04-06 version, paragraph 56(4) stated that 'the company may give an officer of Revenue and Customs a notice requiring the question of the market value of the shares to be referred to the Commissioners.' In the 2014-04-06 version, it was amended to read: 'the company may apply to the tribunal for the question of the market value of the shares to be determined.' The reference to 'the Commissioners' was replaced with a reference to 'the tribunal'.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L541",
+  "kind": "version list",
+  "question": "What is the latest version of Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8 you know of?",
+  "gold": "The latest version of Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8 is dated 2026-04-06.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8"
+ },
+ {
+  "id": "L016",
+  "kind": "when changed",
+  "question": "In which version of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2 was paragraph 5 substituted with a new three-subparagraph structure?",
+  "gold": "Paragraph 5 of Schedule 3 Part 2 of the Income Tax (Earnings and Pensions) Act 2003 was substituted with a new three-subparagraph structure in the version dated 2014-04-06.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2"
+ },
+ {
+  "id": "L052",
+  "kind": "when changed",
+  "question": "In which version of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2 was paragraph 5 (general restriction on contents of scheme) substituted with a new three-subparagraph structure?",
+  "gold": "Paragraph 5 of Schedule 3 Part 2 of the Income Tax (Earnings and Pensions) Act 2003 was substituted with a new three-subparagraph structure in the version dated 2014-04-06, as indicated by the textual amendment note stating 'Sch. 3 para. 5 substituted (6.4.2014) by Finance Act 2014'.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2"
+ },
+ {
+  "id": "L090",
+  "kind": "version list",
+  "question": "How many versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2 are you aware of?",
+  "gold": "There are three known versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2"
+ },
+ {
+  "id": "L155",
+  "kind": "content",
+  "question": "What are the four general requirements an SAYE option scheme must meet under Part 2 of Schedule 3 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "Under paragraph 4 of Part 2 of Schedule 3, an SAYE option scheme must meet the requirements of paragraph 5 (general restriction on contents of scheme), paragraph 6 (all-employee nature of scheme), paragraph 7 (participation on similar terms), and paragraph 8 (no preferential treatment for directors and senior employees).",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 2"
+ },
+ {
+  "id": "L492",
+  "kind": "version list",
+  "question": "List the versions of Finance Act 2003 Schedule 10 Part 6 that you know of.",
+  "gold": "The known versions are dated 2009-04-01, 2010-12-16, and 2013-07-17.",
+  "group": "Finance Act 2003 Schedule 10 Part 6"
+ },
+ {
+  "id": "L173",
+  "kind": "version list",
+  "question": "List the versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2 that you know of.",
+  "gold": "The known versions are dated 2003-04-06, 2012-06-16, 2014-04-06, and 2026-04-06.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L278",
+  "kind": "content",
+  "question": "According to Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003, what is the maximum total value of shares in respect of which an employee may hold unexercised qualifying options granted by reason of their employment with one company or with companies in the same group?",
+  "gold": "An employee may not hold unexercised qualifying options which are in respect of shares with a total value of more than £250,000, where those options were granted by reason of the employee's employment with one company or with two or more companies which are members of the same group of companies.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L331",
+  "kind": "what changed",
+  "question": "What change was introduced to paragraph 7 of Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003 between its 2014-04-06 version and its 2026-04-06 version?",
+  "gold": "In the 2026-04-06 version, paragraph 7(1) was amended to introduce two distinct limits. It now states: 'The total value of shares in the relevant company in respect of which unexercised qualifying options exist must not exceed— (a) £6 million, or (b) where the employer company is a specified Northern Ireland company, £3 million.' The 2014-04-06 version contained only a single limit of £3 million without any reference to Northern Ireland companies.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L342",
+  "kind": "content",
+  "question": "What are the general requirements that a share option must meet to be a qualifying option under Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "Under Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003, a share option is not a qualifying option unless the requirements as to the purpose for which the option is granted, the maximum entitlement of an employee, and the maximum value of the relevant company’s shares in respect of which unexercised options can exist are met at the appropriate time.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L454",
+  "kind": "content at a date",
+  "question": "Under Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 6 April 2003, what is the maximum total value of shares in the relevant company in respect of which unexercised qualifying options are permitted to exist?",
+  "gold": "Under Schedule 5 Part 2 paragraph 7(1) of the Income Tax (Earnings and Pensions) Act 2003 as in force on 6 April 2003, the total value of shares in the relevant company in respect of which unexercised qualifying options exist must not exceed £3 million.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L479",
+  "kind": "content",
+  "question": "What is the maximum total value of shares in the relevant company for which unexercised qualifying options can exist under paragraph 7 of Schedule 5 Part 2 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "Under paragraph 7(1) of Schedule 5 Part 2, the total value of shares in the relevant company in respect of which unexercised qualifying options exist must not exceed £3 million.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 2"
+ },
+ {
+  "id": "L078",
+  "kind": "when changed",
+  "question": "In which version of Income Tax (Earnings and Pensions) Act 2003 Part 11 was a new item 2ZB added to the list of provisions that may be made in PAYE regulations under section 684(2)?",
+  "gold": "Item 2ZB was added to the list of provisions in section 684(2) in the version dated 2026-03-18.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11"
+ },
+ {
+  "id": "L127",
+  "kind": "content",
+  "question": "What is the meaning of 'PAYE income' for the purposes of the Income Tax (Earnings and Pensions) Act 2003 Part 11?",
+  "gold": "For the purposes of the Act and any other enactment, 'PAYE income' for a tax year consists of any PAYE employment income for the year, any PAYE pension income for the year, and any PAYE social security income for the year.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11"
+ },
+ {
+  "id": "L354",
+  "kind": "content",
+  "question": "What does 'PAYE income' consist of according to the Income Tax (Earnings and Pensions) Act 2003 Part 11?",
+  "gold": "According to section 683(1) of Part 11, for the purposes of this Act and any other enactment, 'PAYE income' for a tax year consists of (a) any PAYE employment income for the year, (b) any PAYE pension income for the year, and (c) any PAYE social security income for the year.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11"
+ },
+ {
+  "id": "L437",
+  "kind": "content, complex",
+  "question": "Under Part 11 of the Income Tax (Earnings and Pensions) Act 2003, what constitutes 'PAYE income' for a tax year, and how does section 684(2) Item 1ZA authorize a payer to collect tax on certain non-cash benefits provided to an employee?",
+  "gold": "According to section 683(1), PAYE income for a tax year consists of PAYE employment income, PAYE pension income, and PAYE social security income. PAYE employment income is defined in section 683(2) as taxable earnings from an employment and taxable specific income from an employment. Section 684(2) Item 1ZA authorizes a person ('P'), where an employee's PAYE income includes an amount charged to tax under Chapters 3 to 10 of Part 3 for the provision of a specified kind of benefit, to make deductions or repayments of income tax in respect of that benefit from any actual payment of PAYE income to the employee, at a specified time, calculated in accordance with the regulations, and treats the provision of the benefit as a payment of PAYE income for specified purposes.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11"
+ },
+ {
+  "id": "L498",
+  "kind": "content, complex",
+  "question": "Under Part 11 of the Income Tax (Earnings and Pensions) Act 2003, what constitutes 'PAYE income' for a tax year, and what specific provision requires the Commissioners for Her Majesty’s Revenue and Customs to make regulations for its assessment, collection, and recovery?",
+  "gold": "According to section 683(1), PAYE income for a tax year consists of any PAYE employment income, any PAYE pension income, and any PAYE social security income for that year. Section 684(1) requires the Commissioners for Her Majesty’s Revenue and Customs to make regulations ('PAYE regulations') with respect to the assessment, charge, collection and recovery of income tax in respect of all PAYE income.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11"
+ },
+ {
+  "id": "L047",
+  "kind": "when changed",
+  "question": "In which version of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4 were paragraphs 30 through 33 omitted?",
+  "gold": "Paragraphs 30 through 33 of Schedule 2 Part 4 of the Income Tax (Earnings and Pensions) Act 2003 were omitted in the version dated 2014-08-01.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L084",
+  "kind": "content",
+  "question": "What requirements must be met with respect to any shares that may be awarded under a SIP according to Part 4 of Schedule 2 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "The requirements of the following paragraphs must be met with respect to any shares that may be awarded under a SIP: paragraph 26 (shares must be part of ordinary share capital of certain companies), paragraph 27 (requirement as to listing etc.), paragraph 28 (shares must be fully paid up and not redeemable), paragraph 29 (prohibited shares), and paragraph 30 (only certain kinds of restriction allowed).",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L107",
+  "kind": "what changed",
+  "question": "What change was introduced to Schedule 2 Part 4 paragraph 28(4) of the Income Tax (Earnings and Pensions) Act 2003 between its 2010-04-01 version and its 2014-08-01 version?",
+  "gold": "In the 2014-08-01 version, paragraph 28(4) was amended to read 'does not apply to shares in a registered co-operative society', replacing the 2010-04-01 wording 'does not apply to shares in a registered industrial and provident society which is a co-operative society'.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L108",
+  "kind": "content, complex",
+  "question": "Under the Share Incentive Plan (SIP) rules in Schedule 2 Part 4, what are the specific requirements for the ordinary share capital of a company whose shares are awarded, and how does the control relationship defined in paragraph 29 interact with the listing requirement in paragraph 27 for a company that is under the control of another company?",
+  "gold": "Eligible shares must form part of the ordinary share capital of (a) the company, (b) a company which has control of the company, or (c) a company which either is, or has control of, a company which is a member of a consortium owning either the company or a company having control of the company (paragraph 26). Regarding listing, eligible shares must be shares of a class listed on a recognised stock exchange, shares in a company which is not under the control of another company, or shares in a company which is under the control of a listed company, where a listed company excludes a close company (paragraph 27). The control relationship in paragraph 29 prohibits shares in a service company or a company that has control of a service company and is under the control of specified persons. The definition of control for paragraph 29 is determined in accordance with sections 450 and 451 of CTA 2010. Therefore, for a company under the control of another, the shares must be in a company under the control of a listed company (per paragraph 27(1)(c)), and that controlling relationship must not involve a prohibited service company structure as defined in paragraph 29.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L112",
+  "kind": "when changed",
+  "question": "In which version was the condition that eligible shares can be shares in a company subject to an employee-ownership trust added to Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4 paragraph 27?",
+  "gold": "The condition allowing eligible shares to be shares in a company subject to an employee-ownership trust was added in the version dated 2014-10-01.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L187",
+  "kind": "version list",
+  "question": "List the versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4 that you know of.",
+  "gold": "The known versions are dated 2003-04-06, 2010-04-01, 2014-08-01, and 2014-10-01.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L546",
+  "kind": "content",
+  "question": "What are the conditions that eligible shares must meet under Schedule 2 Part 4 of the Income Tax (Earnings and Pensions) Act 2003?",
+  "gold": "Under Schedule 2 Part 4 of the Income Tax (Earnings and Pensions) Act 2003, eligible shares must meet the requirements that shares must be part of ordinary share capital of certain companies, the requirement as to listing etc., shares must be fully paid up and not redeemable, and prohibited shares.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4"
+ },
+ {
+  "id": "L056",
+  "kind": "content",
+  "question": "According to Part 4 of the Data Protection Act 2018, what is the definition of a 'controller' for an intelligence service?",
+  "gold": "In Part 4 of the Data Protection Act 2018, a 'controller' means the intelligence service which, alone or jointly with others, determines the purposes and means of the processing of personal data, or is the controller by virtue of subsection (2).",
+  "group": "Data Protection Act 2018 Part 4"
+ },
+ {
+  "id": "L230",
+  "kind": "when changed",
+  "question": "In which version of the Data Protection Act 2018 Part 4 was section 91A inserted?",
+  "gold": "Section 91A was inserted into Part 4 of the Data Protection Act 2018 in the version dated 2025-09-05.",
+  "group": "Data Protection Act 2018 Part 4"
+ },
+ {
+  "id": "L283",
+  "kind": "when changed",
+  "question": "In which version of the Data Protection Act 2018 Part 4 was subsection (2A) added to section 84, defining 'sensitive processing' by reference to section 86(7)?",
+  "gold": "The definition of 'sensitive processing' by reference to section 86(7) was added as a new subsection (6A) to section 84 in the version dated 2025-09-05.",
+  "group": "Data Protection Act 2018 Part 4"
+ },
+ {
+  "id": "L450",
+  "kind": "what changed",
+  "question": "What change was made to section 94 of the Data Protection Act 2018 Part 4 between its 2018-05-25 version and its 2024-01-01 version?",
+  "gold": "In the 2024-01-01 version, a new subsection (2A) was inserted into section 94, stating that under subsection (1) the data subject is only entitled to such confirmation, personal data and other information as the controller is able to provide based on a reasonable and proportionate search for the personal data and other information described in that subsection. The 2018-05-25 version contained no such subsection.",
+  "group": "Data Protection Act 2018 Part 4"
+ },
+ {
+  "id": "L106",
+  "kind": "content",
+  "question": "Under Part 1 of Schedule 7 to the Finance Act 2003, what conditions must be satisfied for a company to be considered the 75% subsidiary of another company for purposes of group relief?",
+  "gold": "For the purposes of group relief, a company ('company A') is the 75% subsidiary of another company ('company B') if company B is the beneficial owner of not less than 75% of the ordinary share capital of company A, is beneficially entitled to not less than 75% of any profits available for distribution to equity holders of company A, and would be beneficially entitled to not less than 75% of any assets of company A available for distribution to its equity holders on a winding-up.",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L197",
+  "kind": "what changed",
+  "question": "What change was introduced to paragraph 2 of Schedule 7 Part 1 of the Finance Act 2003 between its 2011-02-25 version and its 2018-04-01 version?",
+  "gold": "In the 2018-04-01 version, paragraph 2(1) was amended to add two new exceptions. The text 'For another exception to this, see sub-paragraph (3A).' was replaced with 'For other exceptions to this, see sub-paragraph (3A) and paragraphs 2A and 2B.', referencing newly inserted paragraphs 2A and 2B. Those new paragraphs, titled 'Certain arrangements not within paragraph 2' and 'Certain mortgage arrangements not within paragraph 2', provide specific exclusions from the restrictions on group relief for joint venture company arrangements and certain mortgage arrangements.",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L233",
+  "kind": "what changed",
+  "question": "What change was introduced to paragraph 4 of Schedule 7 Part 1 of the Finance Act 2003 between its 2003-07-10 version and its 2008-07-21 version?",
+  "gold": "In the 2008-07-21 version, a new sub-paragraph (6A) was added to paragraph 4, creating a fourth case where group relief is not withdrawn. This case applies where the purchaser ceases to be a member of the same group as the vendor as a result of a transfer of the whole or part of the vendor's business to another company (the acquiring company) in relation to which section 96 of the Finance Act 1997 (stamp duty relief for demutualisation of insurance companies) applies and its conditions are met, and the purchaser is immediately after that transfer a member of the same group as the acquiring company. This sub-paragraph was not present in the 2003-07-10 version.",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L360",
+  "kind": "what changed",
+  "question": "What specific change was made to the definition of 'control' in paragraph 2(5) of Schedule 7 Part 1 of the Finance Act 2003 between its 2008-07-21 version and its 2011-02-25 version?",
+  "gold": "In the 2008-07-21 version, paragraph 2(5) defined 'control' as having 'the meaning given by section 840 of the Taxes Act 1988'. In the 2011-02-25 version, this was amended to define 'control' as having 'the meaning given by section 1124 of the Corporation Tax Act 2010'.",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L451",
+  "kind": "content at a date",
+  "question": "According to Schedule 7, Part 1 of the Finance Act 2003 as in force on 25 February 2011, under what conditions is a transaction exempt from charge under group relief?",
+  "gold": "Under paragraph 1(1) of Schedule 7, Part 1 of the Finance Act 2003 as in force on 25 February 2011, a transaction is exempt from charge if the vendor and purchaser are companies that at the effective date of the transaction are members of the same group.",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L545",
+  "kind": "content, complex",
+  "question": "Under Schedule 7 Part 1, what conditions must be satisfied for group relief to be available on a transaction, and what specific arrangements would cause that relief to be unavailable under paragraph 2(2)?",
+  "gold": "For group relief to be available, the vendor and purchaser must be companies that are members of the same group at the effective date of the transaction. Companies are members of the same group if one is the 75% subsidiary of the other or both are 75% subsidiaries of a third company, which requires beneficial ownership of not less than 75% of ordinary share capital, entitlement to not less than 75% of distributable profits, and entitlement to not less than 75% of distributable assets on a winding-up (paragraph 1(1)-(3)). However, group relief is not available if the transaction is effected in pursuance of, or in connection with, arrangements under which either the consideration (or any part of it) is to be provided or received directly or indirectly by a person other than a group company, or the vendor and purchaser are to cease to be members of the same group because the purchaser ceases to be a 75% subsidiary of the vendor or a third company (paragraph 2(2)).",
+  "group": "Finance Act 2003 Schedule 7 Part 1"
+ },
+ {
+  "id": "L034",
+  "kind": "version list",
+  "question": "What is the oldest version of Equality Act 2010 Part 9 you know of?",
+  "gold": "The oldest version of Equality Act 2010 Part 9 is dated 2010-07-06.",
+  "group": "Equality Act 2010 Part 9"
+ },
+ {
+  "id": "L188",
+  "kind": "version list",
+  "question": "What is the latest version of Equality Act 2010 Part 9 you know of?",
+  "gold": "The latest version of Equality Act 2010 Part 9 is dated 2026-04-06.",
+  "group": "Equality Act 2010 Part 9"
+ },
+ {
+  "id": "L422",
+  "kind": "version list",
+  "question": "What is the oldest version of Equality Act 2010 Part 9 you know of?",
+  "gold": "The oldest version of Equality Act 2010 Part 9 is dated 2010-07-06.",
+  "group": "Equality Act 2010 Part 9"
+ },
+ {
+  "id": "L444",
+  "kind": "version list",
+  "question": "What is the latest version of Equality Act 2010 Part 9 you know of?",
+  "gold": "The latest version of Equality Act 2010 Part 9 is dated 2026-04-06.",
+  "group": "Equality Act 2010 Part 9"
+ },
+ {
+  "id": "L376",
+  "kind": "content, complex",
+  "question": "Under the Equality Act 2010 Part 12, what are the distinct duties imposed on the driver of a designated taxi or private hire vehicle when transporting a disabled passenger in a wheelchair, and what are the duties imposed on the driver when transporting a disabled passenger who is not in a wheelchair?",
+  "gold": "For a disabled passenger in a wheelchair using a designated vehicle (one listed under section 167), section 165 imposes duties including: to carry the passenger while in the wheelchair; to carry the wheelchair if the passenger chooses to sit in a passenger seat; to carry any mobility aids; to take steps necessary to ensure the passenger is carried in safety and reasonable comfort; to give reasonably required mobility assistance; and not to make any additional charge for these duties. For a disabled passenger who is not in a wheelchair (or who uses a non-designated vehicle), section 164A imposes duties including: to carry the passenger; to carry the passenger's wheelchair and any mobility aids if they have them; to take reasonable steps to ensure the passenger is carried in safety and reasonable comfort; to give reasonably required mobility assistance; and not to make any additional charge for these duties.",
+  "group": "Equality Act 2010 Part 12"
+ },
+ {
+  "id": "L377",
+  "kind": "content, complex",
+  "question": "Under the Equality Act 2010 Part 12, what specific duties are imposed on the driver of a designated private hire vehicle when carrying a disabled passenger who is in a wheelchair, and what defences are available to the driver if charged with an offence for failing to carry the passenger's wheelchair or mobility aids?",
+  "gold": "The driver of a designated taxi or designated private hire vehicle must carry the passenger while in the wheelchair, carry the wheelchair if the passenger chooses to sit in a passenger seat, carry any mobility aids the passenger has with them, ensure the passenger is carried in safety and reasonable comfort, give reasonably required mobility assistance, and not make any additional charge for complying with these duties (section 165(4)). It is a defence for a person charged with an offence for failing to carry the wheelchair to show that at the time of the alleged offence the vehicle conformed to applicable accessibility requirements but it would not have been possible for the wheelchair to be carried safely in the vehicle (section 165(9)). It is a defence for a person charged with an offence for failing to carry mobility aids to show that at the time of the alleged offence it would not have been possible for the mobility aids to be carried safely in the vehicle, or it would not otherwise have been reasonable in all the circumstances for them to be carried (section 165(9A)).",
+  "group": "Equality Act 2010 Part 12"
+ },
+ {
+  "id": "L058",
+  "kind": "version list",
+  "question": "What is the latest version of Data Protection Act 2018 Schedule 3 Part 3 you know of?",
+  "gold": "The latest version of Data Protection Act 2018 Schedule 3 Part 3 is dated 2022-11-30.",
+  "group": "Data Protection Act 2018 Schedule 3 Part 3"
+ },
+ {
+  "id": "L179",
+  "kind": "when changed",
+  "question": "When was the body listed as 'an integrated care board established under section 14Z25 of the National Health Service Act 2006' added to the list of bodies in paragraph 8(2) of Schedule 3 Part 3 of the Data Protection Act 2018?",
+  "gold": "The body 'an integrated care board established under section 14Z25 of the National Health Service Act 2006' was added as paragraph (d) in the list of bodies in sub-paragraph (2) of paragraph 8 in the version dated 2022-11-30.",
+  "group": "Data Protection Act 2018 Schedule 3 Part 3"
+ },
+ {
+  "id": "L401",
+  "kind": "what changed",
+  "question": "What change was introduced to paragraph 7(2) of Schedule 3 Part 3 of the Data Protection Act 2018 between its 2018-05-25 version and its 2020-12-31 version?",
+  "gold": "In paragraph 7(2) of Schedule 3 Part 3, the reference to 'the GDPR' was changed to 'the UK GDPR'. Specifically, the 2018-05-25 version states 'the application of Article 15 of the GDPR to the data would be likely to prejudice carrying out social work', while the 2020-12-31 version states 'the application of Article 15 of the UK GDPR to the data would be likely to prejudice carrying out social work'.",
+  "group": "Data Protection Act 2018 Schedule 3 Part 3"
+ },
+ {
+  "id": "L535",
+  "kind": "content at a date",
+  "question": "Under paragraph 8(1)(c) of Schedule 3 to the Data Protection Act 2018 as in force on 30 November 2022, to which types of functions does the description of data processed by a Health and Social Care trust apply?",
+  "gold": "Under paragraph 8(1)(c) of Schedule 3 to the Data Protection Act 2018 as in force on 30 November 2022, data processed by a Health and Social Care trust applies to data processed (i) in the exercise of social care and children functions within the meaning of Article 10A of the Health and Personal Social Services (Northern Ireland) Order 1991, (ia) in connection with the provision of social care within the meaning of section 2(5) of the Health and Social Care (Reform) Act (Northern Ireland) 2009 by virtue of a delegation direction under Article 10B of the Health and Personal Social Services (Northern Ireland) Order 1991, or (ii) in the exercise of other functions but obtained or consisting of information obtained in connection with the provision of that care.",
+  "group": "Data Protection Act 2018 Schedule 3 Part 3"
+ },
+ {
+  "id": "L037",
+  "kind": "content at a date",
+  "question": "According to Schedule 3, Part 6 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 26 June 2020, what is the relevant date for exercising share options under paragraph 37(4ZA) when a court sanctions a compromise or arrangement?",
+  "gold": "Under paragraph 37(4ZA) of Schedule 3, Part 6 of the Income Tax (Earnings and Pensions) Act 2003 as in force on 26 June 2020, the relevant date is the date when the court sanctions under section 901F of the Companies Act 2006 a compromise or arrangement applicable to or affecting all the ordinary share capital of the company or all the shares of the same class as the shares to which the option relates, or all the shares (or all the shares of that same class) which are held by a class of shareholders identified otherwise than by reference to their employment or directorships or their participation in a Schedule 3 SAYE option scheme.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6"
+ },
+ {
+  "id": "L116",
+  "kind": "version list",
+  "question": "List the versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6 that you know of.",
+  "gold": "The available versions of Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6 are dated 2003-04-06, 2013-07-17, 2014-04-06, and 2020-06-26.",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6"
+ }
+]

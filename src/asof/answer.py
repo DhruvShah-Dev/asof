@@ -27,6 +27,33 @@ def number_lines(hits):
     return lines, "\n".join(out)
 
 
+CITE = re.compile(r"\s*\(?(?:\b(?:(?:under|in|see|per)\s+)?lines?\s*)?\[(\d+)\](?:\s*(?:,|and)\s*\[(\d+)\])*\)?")
+
+
+def used_lines(out, lines):
+    """The lines the model listed, plus any it cites only inside its answer."""
+    cited = [int(x) for m in CITE.finditer(out.answer) for x in re.findall(r"\[(\d+)\]", m.group(0))]
+    return [lines[i] for i in dict.fromkeys([*out.lines, *cited]) if i in lines]
+
+
+def tidy(text, drop_history=False):
+    text = CITE.sub("", text).strip()
+    if drop_history:  # what changed later is worked out by code, so the model's own remarks about it are dropped
+        kept = [x for x in re.split(r"(?<=[.!?])\s+", text) if not re.search(r"\bno (?:later )?changes?\b|\bhas not changed\b|\bchanged? since\b", x, re.I)]
+        text = " ".join(kept) or text
+    return re.sub(r"^(?:based on|according to) the (?:provided |given )?(?:lines|text|document text|document|clauses?)[^,]{0,30},\s*(\w)", lambda m: m[1].upper(), text, flags=re.I)
+
+
+def lead(store, version_ids, mentions):
+    """Name the version first, in words written by code."""
+    if not mentions or len(version_ids) != 1:
+        return ""
+    v = store.one("select v.*, d.name doc from versions v join documents d on d.id=v.doc_id where v.id=?", version_ids[0])
+    when = re.sub(r"^(?:in|on|since|during|for|before|after|year)\s+", "", mentions[0].raw, flags=re.I)
+    word = "On" if mentions[0].exact or len(mentions[0].options) > 1 else "In"
+    return f"{word} {when}, the version in force was the one from {nice(v['effective_from'])}. "
+
+
 def quotes(store, used):
     by = {}
     for u in used:

@@ -1,0 +1,310 @@
+{"id": "A0003", "human": true, "reason": "Both answer that pandas 1.6.0 does not exist.", "correct": true}
+{"id": "A0005", "human": true, "reason": "Reference says no information available; candidate likewise states it cannot answer from the context.", "correct": true}
+{"id": "A0007", "human": true, "reason": "Candidate identifies the same bug: LSQBivariateSpline segfault on quitting Python, issue #13356, fixed in 1.6.1.", "correct": true}
+{"id": "A0008", "human": true, "reason": "States subscribers needn't know which publisher sent data, and publishers/subscribers can be swapped without affecting system.", "correct": true}
+{"id": "A0004", "human": true, "reason": "Candidate gives the correct version, 1.2.0rc6, which is what the question asks.", "correct": true}
+{"id": "A0009", "human": true, "reason": "Candidate states Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "A0010", "human": true, "reason": "Candidate states version 8050 does not exist in the system, matching the reference \"No\".", "correct": true}
+{"id": "A0011", "human": true, "reason": "Candidate gives the same version, 10.x, as the reference.", "correct": true}
+{"id": "A0012", "human": true, "reason": "Candidate states it returns a shallow copy with keys and values set by ordinary assignment, matching reference.", "correct": true}
+{"id": "A0014", "human": true, "reason": "Candidate gives version 1.33, matching the reference's v1.33.", "correct": true}
+{"id": "A0016", "human": true, "reason": "Reference says 1.2.0rc6; candidate answers 1.2.0, not identifying the rc6 release where it was added.", "correct": false}
+{"id": "A0017", "human": true, "reason": "Reference says no information available; candidate likewise says it lacks enough information.", "correct": true}
+{"id": "A0019", "human": true, "reason": "Candidate gives version 2.17.0, matching the reference.", "correct": true}
+{"id": "A0022", "human": true, "reason": "Omits the key cause: before/after calls must be manually unwound in exact reverse order (stack discipline).", "correct": false}
+{"id": "A0025", "human": true, "reason": "Candidate states v5.0.0, matching the reference version 5.0.0.", "correct": true}
+{"id": "A0023", "human": true, "reason": "Matches: projections enabled, hidden size becomes proj_size, learnable projection matrix; omitted default not asked.", "correct": true}
+{"id": "A0027", "human": true, "reason": "Gives core purpose: reserving resources to reduce pod scheduling time during scaling and improve responsiveness.", "correct": true}
+{"id": "A0026", "human": false, "reason": "Candidate says it cannot determine the option's function; reference states it sets KV cache memory percentage.", "correct": false}
+{"id": "A0028", "human": false, "reason": "Candidate states v1.34, but the reference says the update was in v1.33.", "correct": false}
+{"id": "A0029", "human": true, "reason": "Candidate states the key change: added clone3 syscall support to default seccomp policy.", "correct": true}
+{"id": "A0030", "human": false, "reason": "Candidate says v0.10, but reference states the change occurred in version 9.x.", "correct": false}
+{"id": "A0032", "human": true, "reason": "Candidate lists all four kinds: GatewayClass, Gateway, HTTPRoute, GRPCRoute, matching the reference.", "correct": true}
+{"id": "A0034", "human": true, "reason": "Covers key differences: command string versus module search, and sys.argv[0] being \"-c\" versus module path.", "correct": true}
+{"id": "A0035", "human": true, "reason": "Matches reference: invokes f once, returns its values, concurrent-safe, repeats panic on every call.", "correct": true}
+{"id": "A0038", "human": true, "reason": "Candidate states no information is available about PYTHON_GIL in 3.10, matching the reference.", "correct": true}
+{"id": "A0037", "human": true, "reason": "Candidate names the same three stable kinds: GatewayClass, Gateway, HTTPRoute.", "correct": true}
+{"id": "A0036", "human": true, "reason": "Candidate matches all key facts: stack trace, exit, listeners removed, 'exit' callbacks, abort flag behaviour.", "correct": true}
+{"id": "A0039", "human": false, "reason": "Reference says Iron; candidate says Jazzy and is unsure about earlier versions.", "correct": false}
+{"id": "A0033", "human": true, "reason": "States the core behaviour, adding pairs from the sequence into the map; omitted overwrite detail contradicts nothing.", "correct": true}
+{"id": "A0040", "human": true, "reason": "Matches: creates Replacer from old/new pairs, replaces in target order, panics on odd count; omits non-overlap detail.", "correct": true}
+{"id": "A0041", "human": true, "reason": "Both reference and candidate state that the information is not available.", "correct": true}
+{"id": "A0043", "human": true, "reason": "States endpoint identification enabled by default for SslRMIClientSocketFactory RMI connections, matching the key change.", "correct": true}
+{"id": "A0042", "human": true, "reason": "Names flowing and paused modes and correctly describes the difference; omitted default mode wasn't asked.", "correct": true}
+{"id": "A0044", "human": true, "reason": "Candidate names `docker bake`, matching the reference.", "correct": true}
+{"id": "A0045", "human": true, "reason": "Identifies it as a BPR but omits that it's for 17.0.4 and includes prior BPR fixes.", "correct": false}
+{"id": "A0047", "human": true, "reason": "Candidate lists the same data types for tf.where TFLite builtin support as the reference.", "correct": true}
+{"id": "A0049", "human": true, "reason": "Matches: sshdump failing to connect with ssh-rsa private key was fixed.", "correct": true}
+{"id": "A0053", "human": true, "reason": "Candidate states the default is 0.0, matching the reference.", "correct": true}
+{"id": "A0052", "human": true, "reason": "Candidate states Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "A0054", "human": true, "reason": "Candidate states 0.29.30, matching the reference version.", "correct": true}
+{"id": "A0055", "human": true, "reason": "Candidate gives version 2.1, matching the reference.", "correct": true}
+{"id": "A0057", "human": true, "reason": "Matches replacement for display, suppress_context True, context preserved; omits __cause__ None but not essential.", "correct": true}
+{"id": "A0058", "human": false, "reason": "Candidate gives 2048 but only confirms it for version 2.2, saying it cannot confirm for 2.4.", "correct": false}
+{"id": "A0061", "human": true, "reason": "Candidate conveys that version 8050 does not exist in the system, matching \"No\".", "correct": true}
+{"id": "A0062", "human": true, "reason": "Candidate states version 8.x, matching the reference answer.", "correct": true}
+{"id": "A0065", "human": true, "reason": "Candidate states version 1.35, matching the reference's v1.35.", "correct": true}
+{"id": "A0064", "human": false, "reason": "Candidate says it cannot tell for 4.2.9, attributing the fix only to 4.4.2.", "correct": false}
+{"id": "A0066", "human": true, "reason": "Candidate names the same API, tf.data.Dataset.reduce(), matching the reference.", "correct": true}
+{"id": "A0068", "human": false, "reason": "Omits TRT-LLM backend's features and default/recommended status, and Flashinfer's FP8 and RoPE fusion.", "correct": false}
+{"id": "A0071", "human": true, "reason": "Candidate gives the same latest version, 2.4.0, as the reference.", "correct": true}
+{"id": "A0072", "human": true, "reason": "Default 'pandas' is right, but explanation omits that it parses differently from standard Python; vague.", "correct": false}
+{"id": "A0073", "human": true, "reason": "Candidate states the same condition: panics on an odd number of arguments.", "correct": true}
+{"id": "A0075", "human": true, "reason": "Matches Stability 0, Deprecated since v9.6.0; omitted runInAsyncScope recommendation wasn't asked.", "correct": true}
+{"id": "A0074", "human": true, "reason": "Names UTF-8 Mode being enabled, which is the key fact; details of effects are elaboration.", "correct": true}
+{"id": "A0076", "human": true, "reason": "Candidate states BuildKit v0.26.1, matching the reference.", "correct": true}
+{"id": "A0077", "human": false, "reason": "Covers apply as flexible group-wise combine, agg as reducing aggregation, transform as same-index output.", "correct": true}
+{"id": "A0078", "human": true, "reason": "Reference says no information available; candidate likewise states it lacks enough information.", "correct": true}
+{"id": "A0080", "human": true, "reason": "Covers explicit versus implicit chaining and display rules, but omits that `raise ... from` sets `__suppress_context__` True.", "correct": true}
+{"id": "A0082", "human": true, "reason": "Candidate gives the same default value, 2048, as the reference.", "correct": true}
+{"id": "A0081", "human": true, "reason": "Matches: compute capability 5.x Maxwell support removed from TensorFlow binary distributions (Python wheels).", "correct": true}
+{"id": "A0087", "human": true, "reason": "Covers code string vs module name, sys.argv[0] values, temporary \"-m\", path behaviour, and no extension.", "correct": true}
+{"id": "A0086", "human": true, "reason": "Both defaults match: limit 3 and window 600 seconds (10 minutes).", "correct": true}
+{"id": "A0090", "human": false, "reason": "Candidate says it cannot determine the version; reference states v1.35.", "correct": false}
+{"id": "A0089", "human": false, "reason": "Candidate hedges from 2.2 docs; doesn't state keyword is ignored, deprecated in 3.0.0, removal in 4.0.", "correct": false}
+{"id": "A0091", "human": false, "reason": "Misses that instance usage is a still-supported legacy interface; invents method names, constructor arguments and removal plans.", "correct": false}
+{"id": "A0084", "human": false, "reason": "Conversion explanation matches, but misses the stated rationale: clear, consistent resource view and controlling access to EOL/experimental APIs.", "correct": false}
+{"id": "A0093", "human": true, "reason": "Covers placeholders reserving capacity and being preempted first; omits latency benefit, not asked; overcommit wording is muddled.", "correct": true}
+{"id": "A0095", "human": false, "reason": "Covers vanilla limitations, Flashinfer's paged cache, FP8, RoPE fusion, and TRT-LLM default with fused QKV, FP8 output.", "correct": true}
+{"id": "A0098", "human": true, "reason": "Candidate matches reference: default 'tanh', alternative 'relu'.", "correct": true}
+{"id": "A0099", "human": true, "reason": "Candidate names numpy.unstack and describes splitting along an axis, matching the reference.", "correct": true}
+{"id": "A0103", "human": true, "reason": "Candidate says it cannot tell, matching the reference's no information available.", "correct": true}
+{"id": "A0102", "human": true, "reason": "Matches argv[0] values, current-directory sys.path addition, and both use cases; omitted examples are minor.", "correct": true}
+{"id": "A0104", "human": true, "reason": "Candidate gives the same version, 25.0.2, as the reference.", "correct": true}
+{"id": "A0105", "human": false, "reason": "Candidate's main answer is 1.2.0rc0 with commit 560ded5; reference says 1.1.0 with 48b7b5d.", "correct": false}
+{"id": "A0106", "human": true, "reason": "Candidate states version 2.1, matching the reference.", "correct": true}
+{"id": "A0107", "human": true, "reason": "Candidate states the fix allows unsigned shift arguments for np.roll, matching the reference.", "correct": true}
+{"id": "A0108", "human": true, "reason": "Candidate states version 1.35, matching the reference's v1.35.", "correct": true}
+{"id": "A0111", "human": false, "reason": "Covers consolidation into one object; model options include HuggingFace name and custom checkpoint, but omits local path and Model Optimizer specifics.", "correct": false}
+{"id": "A0113", "human": false, "reason": "Reference says yes; candidate says it cannot confirm version 29.1.2 exists.", "correct": false}
+{"id": "A0114", "human": true, "reason": "Candidate states Add panics when the counter goes negative, matching the reference.", "correct": true}
+{"id": "A0110", "human": true, "reason": "States == versus user function for values, keys use ==, and choose EqualFunc for custom or unsupported comparisons.", "correct": true}
+{"id": "A0118", "human": true, "reason": "Candidate names the same three languages: Python, XML, and YAML.", "correct": true}
+{"id": "A0117", "human": true, "reason": "Covers indices with weights and ignore_index, probability-weighted sum, no ignore_index, performance, and usage guidance.", "correct": true}
+{"id": "A0119", "human": true, "reason": "Candidate says it lacks information, matching the reference's \"No information available.\"", "correct": true}
+{"id": "A0120", "human": true, "reason": "Gives custom eq versus ==, keys by ==; omits comparable constraint and differing/non-comparable value types.", "correct": false}
+{"id": "A0122", "human": true, "reason": "Candidate states version 2.1, matching the reference.", "correct": true}
+{"id": "A0121", "human": true, "reason": "Candidate states last-in, first-out order, matching the reference.", "correct": true}
+{"id": "A0123", "human": true, "reason": "Candidate states version 1.35, matching the reference.", "correct": true}
+{"id": "A0125", "human": true, "reason": "Candidate states version 2.6, matching the reference.", "correct": true}
+{"id": "A0126", "human": true, "reason": "Candidate states default 0.0 for label_smoothing, matching the reference.", "correct": true}
+{"id": "A0129", "human": true, "reason": "Matches reference: separate read/write buffers for independent operation; net.Socket's differing send/receive rates don't interfere.", "correct": true}
+{"id": "A0130", "human": true, "reason": "Candidate covers apply combining results, transform same-indexed output, and filter removing elements failing a criterion.", "correct": true}
+{"id": "A0134", "human": true, "reason": "Candidate says it lacks information, matching the reference's \"No information available.\"", "correct": true}
+{"id": "A0132", "human": false, "reason": "Candidate says Map.Clear was added in Go 1.21, but the reference says go1.23.0.", "correct": false}
+{"id": "A0131", "human": false, "reason": "Misses TRT-LLM as default with fused QKV and FP8 output, and FlashInfer's FP8 quantization and RoPE fusion.", "correct": false}
+{"id": "A0135", "human": true, "reason": "Candidate states 3.13 as asked; extra remark about 3.11 is muddled but answer matches.", "correct": true}
+{"id": "A0136", "human": true, "reason": "Says calls unwind in the same order they were made; reference requires exact reverse order.", "correct": false}
+{"id": "A0137", "human": true, "reason": "Candidate states Stability 0 - Deprecated, matching the reference's stability level asked for.", "correct": true}
+{"id": "A0138", "human": true, "reason": "Reference says correction occurred in 1.1.0; candidate states 1.2.0rc6, which is wrong.", "correct": false}
+{"id": "A0140", "human": true, "reason": "Candidate states Add panics when the counter goes negative, matching the reference.", "correct": true}
+{"id": "A0141", "human": true, "reason": "Candidate gives version 2.1, matching the reference.", "correct": true}
+{"id": "A0142", "human": true, "reason": "Covers anonymity allowing interchangeable publishers and strong typing keeping data consistent; omitted introspection example wasn't asked.", "correct": true}
+{"id": "A0145", "human": true, "reason": "Covers one GatewayClass per Gateway, controller, route attachment, listener filtering, trust, and role-oriented separation of concerns.", "correct": true}
+{"id": "A0143", "human": true, "reason": "All rules match: lowercase alphanumeric with underscores, alphabetic start, no trailing or consecutive underscores.", "correct": true}
+{"id": "A0146", "human": true, "reason": "Candidate gives the same version, 1.2.0rc6, as the reference.", "correct": true}
+{"id": "A0147", "human": true, "reason": "Candidate names both flowing and paused modes, their difference, and default paused start.", "correct": true}
+{"id": "A0144", "human": true, "reason": "Gives the core behaviour, adding iter.Seq2 pairs into the map; omits overwrite detail but contradicts nothing.", "correct": true}
+{"id": "A0148", "human": true, "reason": "Candidate states the same default value, 2048, as the reference.", "correct": true}
+{"id": "A0149", "human": true, "reason": "Matches: reserves compute capacity so new pods schedule faster during scaling, improving responsiveness.", "correct": true}
+{"id": "A0151", "human": true, "reason": "Candidate states the same version, 8.12.1, matching the reference.", "correct": true}
+{"id": "A0153", "human": true, "reason": "Candidate gives version 1.32, matching the reference's v1.32.", "correct": true}
+{"id": "A0154", "human": true, "reason": "Both flowing and paused modes named with matching differences; omitted default paused start wasn't asked.", "correct": true}
+{"id": "A0152", "human": true, "reason": "Covers explicit versus implicit chaining and display rules; omits only supplementary detail about `raise from` setting suppression.", "correct": true}
+{"id": "A0159", "human": true, "reason": "Candidate states version 2.17.0, matching the reference.", "correct": true}
+{"id": "A0155", "human": true, "reason": "Covers connection control, groups=1 and 2 behaviour, per-channel filters, and depthwise convolution condition.", "correct": true}
+{"id": "A0150", "human": true, "reason": "Omits the out_channels = K × in_channels depthwise-multiplier condition and wrongly states one filter per input channel.", "correct": false}
+{"id": "A0161", "human": true, "reason": "Covers indices NLL, ignore_index, soft targets, expressiveness and performance trade-off; no contradictions.", "correct": true}
+{"id": "A0162", "human": true, "reason": "Matches mask distinction and BoolTensor behaviour, and float additive for masks; omits float behaviour for key_padding_mask, saying unstated.", "correct": false}
+{"id": "A0167", "human": true, "reason": "Candidate states v5.0.0, matching the reference 5.0.0.", "correct": true}
+{"id": "A0174", "human": true, "reason": "Candidate names both mechanisms, snapshot and tf.data service, matching the reference.", "correct": true}
+{"id": "A0172", "human": true, "reason": "Candidate gives version 2.3, matching the reference.", "correct": true}
+{"id": "A0175", "human": true, "reason": "Candidate names CVE-2023-47248 and the fix to read_parquet() and read_feather(), matching the reference.", "correct": true}
+{"id": "A0182", "human": true, "reason": "Candidate states Add panics when the counter goes negative, matching the reference's key fact.", "correct": true}
+{"id": "A0179", "human": true, "reason": "Covers advertisement on same domain, responses, periodic re-advertising, offline notification, and QoS compatibility.", "correct": true}
+{"id": "A0184", "human": true, "reason": "Reference says no information is available; candidate likewise says it lacks information.", "correct": true}
+{"id": "A0188", "human": true, "reason": "Candidate states Add panics, which is the key fact the question asks for.", "correct": true}
+{"id": "A0187", "human": true, "reason": "Reference says no information available; candidate likewise says it cannot determine the line number.", "correct": true}
+{"id": "A0191", "human": true, "reason": "Candidate gives version 1.35, matching the reference.", "correct": true}
+{"id": "A0194", "human": true, "reason": "Candidate states version 17, matching the reference.", "correct": true}
+{"id": "A0193", "human": true, "reason": "Candidate gives version 1.35, matching the reference's v1.35.", "correct": true}
+{"id": "A0196", "human": true, "reason": "Candidate lists XML, YAML, and Python, matching the reference exactly.", "correct": true}
+{"id": "A0200", "human": true, "reason": "Candidate gives Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "A0205", "human": true, "reason": "Matches reference: performance regression in Series.isin() when values is empty.", "correct": true}
+{"id": "A0207", "human": true, "reason": "Candidate states version 29.1.2, matching the reference.", "correct": true}
+{"id": "A0209", "human": true, "reason": "Candidate states v17, matching the reference version 17.", "correct": true}
+{"id": "A0214", "human": true, "reason": "Candidate gives the same default value, 2048, as the reference.", "correct": true}
+{"id": "A0216", "human": true, "reason": "Candidate gives the same latest version, 2.4.0, as the reference.", "correct": true}
+{"id": "A0217", "human": true, "reason": "Matches: annotated GID on PV is applied to all containers of consuming Pods, like securityContext GIDs.", "correct": true}
+{"id": "A0224", "human": true, "reason": "Candidate states version 1.2.0rc6, matching the reference.", "correct": true}
+{"id": "A0226", "human": true, "reason": "Matches reference: runs Kubernetes locally; requires Docker or Podman installed.", "correct": true}
+{"id": "A0229", "human": true, "reason": "Candidate gives version 5.0.0, matching the reference.", "correct": true}
+{"id": "A0231", "human": true, "reason": "Matches reference: no float casting for integer and boolean input arrays.", "correct": true}
+{"id": "A0243", "human": true, "reason": "Candidate gives the same version, 1.17.0, as the reference.", "correct": true}
+{"id": "A0241", "human": true, "reason": "Candidate states 18.1, matching the reference version.", "correct": true}
+{"id": "A0250", "human": true, "reason": "Conveys subscribers needn't know the publisher and components can be swapped without affecting the system.", "correct": true}
+{"id": "A0258", "human": true, "reason": "Candidate correctly names the new tf.spectral module, which is what the question asks.", "correct": true}
+{"id": "A0261", "human": true, "reason": "Candidate states version 2.3, matching the reference.", "correct": true}
+{"id": "A0260", "human": true, "reason": "Candidate gives version 2.6, matching the reference.", "correct": true}
+{"id": "A0267", "human": true, "reason": "Candidate states version 8.12.1, matching the reference.", "correct": true}
+{"id": "A0273", "human": true, "reason": "Candidate states v5.0.0, matching the reference version 5.0.0.", "correct": true}
+{"id": "A0282", "human": true, "reason": "Both state no information is available on Jazzy-introduced discovery features beyond basic automatic discovery.", "correct": true}
+{"id": "A0283", "human": true, "reason": "Candidate states Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "A0284", "human": true, "reason": "Candidate states the same fix: regression in read_csv when delim_whitespace is True, pandas 2.1.1.", "correct": true}
+{"id": "A0288", "human": true, "reason": "Candidate states version 2.1, matching the reference.", "correct": true}
+{"id": "A0294", "human": true, "reason": "Candidate states version 2.3, matching the reference.", "correct": true}
+{"id": "A0306", "human": true, "reason": "Candidate matches: true if spkac is valid, false otherwise.", "correct": true}
+{"id": "A0317", "human": true, "reason": "Candidate indicates the change occurred from 8.x to 9.x, matching version 9.x.", "correct": true}
+{"id": "A0319", "human": true, "reason": "Matches: adds OCSP status request extension to client hello and emits 'OCSPResponse' event when true.", "correct": true}
+{"id": "A0327", "human": true, "reason": "Release date of October 21, 2025 matches the reference.", "correct": true}
+{"id": "A0340", "human": true, "reason": "Candidate states containerd v1.6.4, matching the reference.", "correct": true}
+{"id": "A0342", "human": true, "reason": "Candidate states the upgraded zlib version 1.3.1, matching the reference.", "correct": true}
+{"id": "A0331", "human": true, "reason": "Covers topics, services, actions, parameters, combined roles and distributed discovery; omitted client library and process/machine scope are secondary.", "correct": true}
+{"id": "A0345", "human": true, "reason": "Candidate states OpenBLAS 0.3.17 for SciPy 1.7.2, matching the reference.", "correct": true}
+{"id": "A0347", "human": true, "reason": "Candidate gives version 2.2, matching the reference.", "correct": true}
+{"id": "A0365", "human": true, "reason": "Candidate matches: panics on an odd number of arguments, as old/new pairs are expected.", "correct": true}
+{"id": "A0371", "human": true, "reason": "Candidate states both purpose (save/restore state without re-writing data) and risk (state may contain raw input).", "correct": true}
+{"id": "A0369", "human": true, "reason": "Candidate says it lacks information, matching the reference's \"No information available.\"", "correct": true}
+{"id": "A0373", "human": true, "reason": "Matches reference: .lib instead of .a on win-arm64 for MSVC and setuptools compatibility.", "correct": true}
+{"id": "N0001", "human": true, "reason": "Matches reference: dropout on each layer's outputs except last, probability equals value, default 0.", "correct": true}
+{"id": "N0002", "human": true, "reason": "Covers implicit context, explicit cause via from, suppress_context set True, display precedence, and preserved context.", "correct": true}
+{"id": "N0003", "human": false, "reason": "Candidate says it cannot determine the version; reference states Python 3.14.", "correct": false}
+{"id": "N0005", "human": false, "reason": "Candidate reports no matching changes, missing the matmul fix for non-contiguous out argument.", "correct": false}
+{"id": "N0004", "human": false, "reason": "Candidate says it cannot tell; reference gives version 1.2.0rc6.", "correct": false}
+{"id": "N0006", "human": false, "reason": "Candidate gives 2048 as the likely default for 2.5, matching the reference, though hedged.", "correct": true}
+{"id": "N0007", "human": true, "reason": "Covers both local tools, kind's Docker/Podman requirement, and minikube's all-in-one/multi-node, cross-platform, development use.", "correct": true}
+{"id": "N0008", "human": false, "reason": "Candidate says it cannot tell; reference identifies the audit_log_database system variable.", "correct": false}
+{"id": "N0009", "human": true, "reason": "Matches: ignored, deprecated in 3.0, removal in 4.0, Copy-on-Write lazy copying.", "correct": true}
+{"id": "N0011", "human": true, "reason": "Candidate gives the same latest version, 25.0.2, as the reference.", "correct": true}
+{"id": "N0010", "human": true, "reason": "Matches reference: reserves compute capacity to speed scheduling during scaling and avoid pending pods.", "correct": true}
+{"id": "N0012", "human": true, "reason": "Candidate states the same latest SciPy version, 1.17.0, as the reference.", "correct": true}
+{"id": "N0013", "human": true, "reason": "Candidate gives the same version, 1.2.0rc6, as the reference.", "correct": true}
+{"id": "N0014", "human": true, "reason": "Same purpose: reserving spare capacity to speed pod scheduling during scaling and avoid pending pods.", "correct": true}
+{"id": "N0015", "human": true, "reason": "Candidate identifies Iron as the version showing the EOL warning, matching the reference.", "correct": true}
+{"id": "N0016", "human": true, "reason": "Reference says no information is available; candidate likewise states it cannot answer, matching the reference.", "correct": true}
+{"id": "N0017", "human": true, "reason": "Matches reference: reconstructs beam path for K/V reads, same shape, value range, and sampling-stage population.", "correct": true}
+{"id": "N0019", "human": false, "reason": "Candidate names tf.contrib.signal in 1.3.0 instead of tf.spectral in 1.1.0.", "correct": false}
+{"id": "N0018", "human": false, "reason": "Candidate confirms only Python firmly; XML and YAML are hedged, with stated inability to confirm the format list.", "correct": false}
+{"id": "N0021", "human": true, "reason": "Both state no information is available to answer the question.", "correct": true}
+{"id": "N0020", "human": true, "reason": "Matches the reference: NewReplacer panics when given an odd number of arguments.", "correct": true}
+{"id": "N0022", "human": true, "reason": "Candidate gives the same version, 25.0.2, as the reference.", "correct": true}
+{"id": "N0023", "human": false, "reason": "Candidate says it cannot tell, while the reference gives version 2.17.0.", "correct": false}
+{"id": "N0024", "human": true, "reason": "Candidate states containerd v1.6.13, matching the reference, with the same CVE detail.", "correct": true}
+{"id": "N0025", "human": true, "reason": "Matches reference: Python setup and inference, HF repo or checkpoint, single object managing conversion, build, load, inference.", "correct": true}
+{"id": "N0027", "human": false, "reason": "Candidate says it cannot answer, while the reference gives Iron.", "correct": false}
+{"id": "N0026", "human": false, "reason": "Candidate says it cannot answer; reference gives discovery mechanism and ROS_DOMAIN_ID.", "correct": false}
+{"id": "N0028", "human": true, "reason": "Matches deprecated status (0), since v9.6.0, and recommends runInAsyncScope() as the safer alternative.", "correct": true}
+{"id": "N0029", "human": false, "reason": "Candidate states 4.2.13, but the reference says the latest version is 4.6.3.", "correct": false}
+{"id": "N0030", "human": false, "reason": "Candidate says it cannot tell and never states that it returns true if valid, false otherwise.", "correct": false}
+{"id": "N0031", "human": false, "reason": "Candidate says it cannot answer; reference identifies BuildKit.", "correct": false}
+{"id": "N0032", "human": true, "reason": "Candidate states Join returns nil when all arguments are nil, matching the reference.", "correct": true}
+{"id": "N0033", "human": true, "reason": "Default 'zeros' and accepted values 'reflect', 'replicate', 'circular' all match the reference.", "correct": true}
+{"id": "N0034", "human": true, "reason": "Reference says no information is available; candidate likewise states it cannot determine the answer.", "correct": true}
+{"id": "N0035", "human": true, "reason": "Matches reference: appends current hash to b, returns resulting slice, leaves state unchanged.", "correct": true}
+{"id": "N0036", "human": false, "reason": "Candidate says it cannot answer; reference states the variable configures the integer string conversion length limit.", "correct": false}
+{"id": "N0037", "human": false, "reason": "Candidate says it cannot answer; reference gives version 1.2.0rc6.", "correct": false}
+{"id": "N0038", "human": false, "reason": "Candidate says it cannot find the variable; reference states it was added in Python 3.13.", "correct": false}
+{"id": "N0039", "human": true, "reason": "Matches: dropout on outputs of each layer except last, no effect with one layer, regularizes between layers.", "correct": true}
+{"id": "N0040", "human": true, "reason": "Candidate identifies iron, matching the reference version.", "correct": true}
+{"id": "N0041", "human": false, "reason": "Candidate says no np.roll fix is mentioned; reference states unsigned shift argument was allowed.", "correct": false}
+{"id": "N0042", "human": false, "reason": "Candidate says it cannot tell, while the reference answers No.", "correct": false}
+{"id": "N0043", "human": true, "reason": "Candidate states version 2.1, matching the reference.", "correct": true}
+{"id": "N0044", "human": false, "reason": "Candidate says it cannot tell, while the reference gives version 2.17.0.", "correct": false}
+{"id": "N0046", "human": true, "reason": "Covers hierarchy, roles, and mutual Route–Gateway agreement; Gateway references one GatewayClass which defines controller.", "correct": true}
+{"id": "N0047", "human": true, "reason": "Candidate states Sum appends current hash to b and returns resulting slice; omission about state doesn't contradict.", "correct": true}
+{"id": "N0049", "human": true, "reason": "Candidate states XML, YAML, or Python, matching the reference exactly.", "correct": true}
+{"id": "N0048", "human": true, "reason": "Candidate states all the reference rules: lowercase alphanumeric with underscores, alphabetic start, no trailing or double underscores.", "correct": true}
+{"id": "N0050", "human": false, "reason": "Covers anonymity and type enforcement with advantages, but omits well-defined field semantics, such as units, the second typing sense.", "correct": false}
+{"id": "N0045", "human": true, "reason": "Covers long-running actions with feedback and two-part versus three-part definitions; omitting interruption and `---` is minor.", "correct": true}
+{"id": "N0051", "human": true, "reason": "Matches: returns Replacer from old/new pairs, non-overlapping, argument-order comparisons, panics on odd count.", "correct": true}
+{"id": "N0052", "human": false, "reason": "Candidate gives no Accept header value; reference specifies application/json;v=v2;g=apidiscovery.k8s.io;as=APIGroupDiscoveryList.", "correct": false}
+{"id": "N0053", "human": true, "reason": "Covers conversion, build, load, inference consolidated in LLM object, model inputs, and SamplingParams controlling generation.", "correct": true}
+{"id": "N0054", "human": true, "reason": "Covers apply's group-wise combine flexibility, agg's aggregation reduction, and transform's same-indexed output.", "correct": true}
+{"id": "N0056", "human": false, "reason": "Candidate states 2.3.1, but the reference says 2.4.0.", "correct": false}
+{"id": "N0055", "human": true, "reason": "Matches the reference: returns an array of supported SSL cipher names.", "correct": true}
+{"id": "N0058", "human": true, "reason": "Both state that no information is available to answer the question.", "correct": true}
+{"id": "N0057", "human": false, "reason": "Candidate says it cannot tell; it gives neither default (3 and 600 seconds).", "correct": false}
+{"id": "N0059", "human": true, "reason": "Candidate states go1.23.0, matching the reference version.", "correct": true}
+{"id": "N0060", "human": false, "reason": "Candidate says it cannot tell; it does not mention named aggregation.", "correct": false}
+{"id": "N0061", "human": true, "reason": "Candidate states it configures the integer string conversion length limit at startup, including 640 and 0 examples.", "correct": true}
+{"id": "N0062", "human": true, "reason": "Both state that no information is available to answer the question.", "correct": true}
+{"id": "N0063", "human": true, "reason": "Explains efficiency only vaguely; omits that probabilities require general summation across classes versus optimized index computation.", "correct": true}
+{"id": "N0064", "human": true, "reason": "Matches reference: adds iter.Seq2 key-value pairs into map, overwriting existing keys.", "correct": true}
+{"id": "N0065", "human": true, "reason": "Candidate correctly identifies CVE-2020-15257, fixed by updating containerd static binaries to 1.3.9.", "correct": true}
+{"id": "N0066", "human": true, "reason": "Candidate states Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "N0067", "human": false, "reason": "Candidate says it cannot tell, while the reference gives version 0.13.0.", "correct": false}
+{"id": "N0068", "human": true, "reason": "Matches deprecated status (Stability 0, v9.6.0) and recommends runInAsyncScope().", "correct": true}
+{"id": "N0069", "human": false, "reason": "Candidate says it cannot answer, giving none of the reference's facts about Sum.", "correct": false}
+{"id": "N0070", "human": true, "reason": "Reference says no information available; candidate likewise states it cannot answer from context.", "correct": true}
+{"id": "N0071", "human": false, "reason": "Reference says No; candidate says no evidence of 1.6.0 in the system's data, effectively answering no.", "correct": true}
+{"id": "N0072", "human": false, "reason": "Candidate claims no Insert function exists; fails to describe adding sequence pairs with overwriting.", "correct": false}
+{"id": "N0073", "human": true, "reason": "Candidate gives 2048, matching the reference default for version 2.6.", "correct": true}
+{"id": "N0074", "human": false, "reason": "Candidate states 27.5.0 as latest, but reference says 29.1.2.", "correct": false}
+{"id": "N0075", "human": false, "reason": "Candidate gives 8.4.4, but reference states the latest version is 8.4.8.", "correct": false}
+{"id": "N0076", "human": true, "reason": "Candidate states errors.Join was added in Go 1.20, matching the reference.", "correct": true}
+{"id": "N0078", "human": true, "reason": "Matches reference: reserves compute, speeds scheduling during scaling, handles spikes, avoids pending pods.", "correct": true}
+{"id": "N0077", "human": true, "reason": "Matches: endpoint identification enabled by default for SslRMIClientSocketFactory, with failure condition and disable property.", "correct": true}
+{"id": "N0079", "human": true, "reason": "Names GatewayClass, Gateway, and HTTPRoute, matching the reference; version caveat doesn't contradict.", "correct": true}
+{"id": "N0080", "human": true, "reason": "Same vulnerability: NTLMSSP dissector crash, with matching CVE, advisory and issue numbers.", "correct": true}
+{"id": "N0081", "human": true, "reason": "States read-only, efficiency-oriented difference from writable buffer and lists all eight interfaces correctly.", "correct": true}
+{"id": "N0082", "human": false, "reason": "Names Discovery API and OpenAPI, and correctly contrasts resource summary with full schema specifications.", "correct": true}
+{"id": "N0083", "human": true, "reason": "Candidate gives the same version, Go 1.23.0, as the reference.", "correct": true}
+{"id": "N0084", "human": true, "reason": "Candidate states torch.nn.RNN does not support proj_size, matching the reference's key fact.", "correct": true}
+{"id": "N0085", "human": true, "reason": "Matches: saves/restores state without rehashing prior input; state may contain raw input, users must handle.", "correct": true}
+{"id": "N0086", "human": true, "reason": "Candidate states Go 1.24.0, matching the reference version.", "correct": true}
+{"id": "N0088", "human": false, "reason": "Reference says No; candidate says it cannot determine whether 1.6.0 exists.", "correct": false}
+{"id": "N0087", "human": false, "reason": "Candidate says it cannot tell; reference states version v1.35.", "correct": false}
+{"id": "N0089", "human": true, "reason": "Matches reference: unsupported requested operation, with the os.Link hard links example; extra detail consistent.", "correct": true}
+{"id": "N0091", "human": true, "reason": "Covers == versus custom function, comparability requirement, and when to choose each, matching the reference.", "correct": true}
+{"id": "N0092", "human": true, "reason": "Candidate matches reference: compose-go bumped to v2.7.1.", "correct": true}
+{"id": "N0090", "human": true, "reason": "Omits that probability targets don't support ignore_index, and implies they can have ignored target elements.", "correct": false}
+{"id": "N0094", "human": false, "reason": "Reference says iron; candidate says Kilted then states it cannot determine the version.", "correct": false}
+{"id": "N0093", "human": true, "reason": "Matches default 'zeros' and the other accepted values 'reflect', 'replicate', 'circular'.", "correct": true}
+{"id": "N0095", "human": true, "reason": "Matches reference: appends current hash to b, returns resulting slice, leaves underlying state unchanged.", "correct": true}
+{"id": "N0096", "human": true, "reason": "Candidate states version 2.1, matching the reference; extra details don't contradict it.", "correct": true}
+{"id": "N0097", "human": false, "reason": "Candidate answer is empty, so it does not state version 2.2.", "correct": false}
+{"id": "N0098", "human": true, "reason": "Matches reference: default 'tanh', alternative 'relu'.", "correct": true}
+{"id": "N0099", "human": true, "reason": "Candidate states Python 3.9, matching the reference.", "correct": true}
+{"id": "N0100", "human": false, "reason": "Candidate says it cannot find it and does not give version 1.2.0rc0.", "correct": false}
+{"id": "N0101", "human": true, "reason": "Both state that no information is available to answer the question.", "correct": true}
+{"id": "N0102", "human": true, "reason": "Candidate identifies named aggregation and naming output columns across multiple column-specific aggregations, matching the reference.", "correct": true}
+{"id": "N0103", "human": true, "reason": "Candidate names ROS_DOMAIN_ID, matching the reference.", "correct": true}
+{"id": "N0104", "human": true, "reason": "Matches reference: subscriber doesn't know or care which publisher sent data; publishers/subscribers swappable.", "correct": true}
+{"id": "N0105", "human": true, "reason": "Candidate states the default 'tanh', matching the reference.", "correct": true}
+{"id": "N0106", "human": false, "reason": "Candidate gives 4.2.4 as latest, but reference states 4.6.3.", "correct": false}
+{"id": "N0107", "human": true, "reason": "Matches: dropout on outputs of each LSTM layer except last, with given probability; zero disables.", "correct": true}
+{"id": "N0108", "human": false, "reason": "Candidate says it cannot confirm; doesn't state true if valid, false otherwise definitively.", "correct": false}
+{"id": "N0109", "human": true, "reason": "Covers code location, __main__ execution, sys.argv[0] values, and current directory prepended to sys.path.", "correct": true}
+{"id": "N0110", "human": true, "reason": "Covers partitioning behavior, groups=1, groups=in_channels, and depthwise condition with multiplier K; divisibility only implied.", "correct": false}
+{"id": "N0111", "human": true, "reason": "Candidate states the same latest scipy version, 1.17.0, as the reference.", "correct": true}
+{"id": "N0112", "human": true, "reason": "Candidate gives the same oldest version, 8.0.11, as the reference.", "correct": true}
+{"id": "N0113", "human": true, "reason": "Candidate states False omits b_ih and b_hh, and default is True, matching reference.", "correct": true}
+{"id": "N0114", "human": false, "reason": "Candidate says it cannot confirm the function and never states it invokes f once and returns its values.", "correct": false}
+{"id": "N0115", "human": true, "reason": "Lists all options, default, and None; notes lz4/zstd added in later versions, matching reference.", "correct": true}
+{"id": "N0116", "human": false, "reason": "Candidate says it cannot answer; it omits multi-platform support via the --platform flag.", "correct": false}
+{"id": "N0117", "human": false, "reason": "Mentions running a function in async context, but omits before/after callbacks, argument passing, and context restoration.", "correct": false}
+{"id": "N0118", "human": true, "reason": "Candidate names BuildKit as the dependency updated to v0.24.0, matching the reference.", "correct": true}
+{"id": "N0119", "human": false, "reason": "Candidate says it cannot answer, giving none of the naming rules in the reference.", "correct": false}
+{"id": "N0120", "human": true, "reason": "Covers avoiding event loop blocking and libuv's non-blocking operations, worker threads, and threading capabilities.", "correct": true}
+{"id": "N0121", "human": true, "reason": "Candidate matches reference: maximum size of FIDO authenticator data increased, same version.", "correct": true}
+{"id": "N0122", "human": true, "reason": "Candidate states Python 3.9, matching the reference.", "correct": true}
+{"id": "N0123", "human": true, "reason": "Matches reference: skips coercing legacy C and POSIX locales to UTF-8 based alternative.", "correct": true}
+{"id": "N0124", "human": true, "reason": "Matches: sm100 uses MXFP8 with E4M3 and UE8M0 scales; SM90 uses FP32 scales; implication consistent.", "correct": true}
+{"id": "N0125", "human": true, "reason": "Candidate states last-in first-out order, matching the reference.", "correct": true}
+{"id": "N0126", "human": true, "reason": "Matches reference: runs function in resource's context, triggers before/after callbacks, restores original context.", "correct": true}
+{"id": "N0127", "human": true, "reason": "Candidate names both snapshot and tf.data service, matching the reference.", "correct": true}
+{"id": "N0128", "human": true, "reason": "Covers Is equality/custom method, As assignment/custom method, and wrapping-aware preference over direct checks.", "correct": true}
+{"id": "N0129", "human": true, "reason": "Candidate gives the same version, Go 1.23.0, as the reference.", "correct": true}
+{"id": "N0130", "human": true, "reason": "Covers execution differences, current directory on sys.path, argv[0] \"-c\" versus module full path, matching reference.", "correct": true}
+{"id": "N0131", "human": true, "reason": "Covers negative priority reserving capacity, placeholders preempted first, and pending pods avoided during scale-up.", "correct": true}
+{"id": "N0132", "human": false, "reason": "Reference answers No; candidate answers Yes, directly contradicting it.", "correct": false}
+{"id": "N0133", "human": false, "reason": "Candidate says it cannot answer; reference gives the purpose of --stdout.", "correct": false}
+{"id": "N0134", "human": true, "reason": "Candidate states 25.0.2 as latest, matching the reference; the added caveat doesn't contradict it.", "correct": true}
+{"id": "N0135", "human": true, "reason": "Candidate answers \"Yes\", matching the reference.", "correct": true}
+{"id": "N0136", "human": false, "reason": "Candidate says it cannot answer, while the reference gives the parameter's meaning.", "correct": false}
+{"id": "N0137", "human": true, "reason": "Candidate names ROS_DOMAIN_ID, matching the reference.", "correct": true}
+{"id": "N0138", "human": false, "reason": "Candidate cites mutable references in tuples, missing that implementations may reuse immutable objects while new lists are distinct.", "correct": false}
+{"id": "N0139", "human": false, "reason": "Reference says no information; candidate likewise states no Clear method exists or is documented in go1.22.0.", "correct": true}
+{"id": "N0140", "human": true, "reason": "Matches: dropout on each RNN layer's outputs except last, probability equals dropout value, default 0.", "correct": true}
+{"id": "N0141", "human": false, "reason": "Candidate says it cannot answer; it gives none of the apply, agg, transform differences.", "correct": false}
+{"id": "N0142", "human": true, "reason": "Matches reference: adds categorical _merge column with left_only, right_only, both; extra detail correct.", "correct": true}
