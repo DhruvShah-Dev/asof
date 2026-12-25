@@ -33,6 +33,11 @@ BADGE = {"rule change": ":red-badge[Rule change]", "wording only": ":gray-badge[
          "possible effect": ":orange-badge[Same words, meaning may differ]"}
 
 
+def label(old, new):
+    """Loads the classifier only when there is a new edit to label, because loading is slow."""
+    return labeller()(old, new)
+
+
 @st.cache_resource
 def shared(name):
     return Store(DATA / f"{name}.db")
@@ -112,7 +117,7 @@ def show_answer(r):
 def prepare(store):
     bar = st.progress(0.0, "Reading the clauses…")
     for d in store.documents():
-        build(store, d["id"], labeller())
+        build(store, d["id"], label)
     llm.fill_vectors(store, progress=lambda p: bar.progress(p, "Preparing search on this computer…"))
     bar.empty()
 
@@ -123,7 +128,7 @@ mode = st.segmented_control("Documents", ["Example", "My documents"], default="E
 store = shared("example" if mode == "Example" else "library")
 if mode == "Example" and not store.documents():
     with st.spinner("Getting the example ready. The first start can take a minute or two…"):
-        add_example(store, labeller())
+        add_example(store, label)
 
 problem = ready()
 if problem:
@@ -181,7 +186,7 @@ if docs:
             try:
                 with st.spinner("Checking the versions… The first question can take a minute or two while the model loads."):
                     prepare(store)
-                    st.session_state.r = (mode, q, run(make(store, labeller=labeller()), q.strip(), date.today()))
+                    st.session_state.r = (mode, q, run(make(store, labeller=label), q.strip(), date.today()))
             except Exception as e:  # noqa: BLE001
                 st.session_state.pop("r", None)
                 st.error(f"Something went wrong, so there is no answer. {str(e)[:200]}")
@@ -189,7 +194,7 @@ if docs:
             show_answer(st.session_state.r[2])
     with compare_:
         d = st.selectbox("Document", docs, format_func=lambda x: x["name"])
-        build(store, d["id"], labeller())
+        build(store, d["id"], label)
         vs = {v["id"]: v for v in store.versions(d["id"])}
         from asof.answer import saved_card
         rows = store.rows("select x.*, a.label from_label, b.label to_label, b.effective_from to_date from changes x join versions a on a.id=x.from_version join versions b on b.id=x.to_version where x.doc_id=? order by b.effective_from, x.id", d["id"])

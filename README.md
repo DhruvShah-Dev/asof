@@ -1,14 +1,22 @@
 # AsOf: which version of a rule applied, and what changed since?
 
+[![tests](https://github.com/DhruvShah-Dev/asof/actions/workflows/tests.yml/badge.svg)](https://github.com/DhruvShah-Dev/asof/actions/workflows/tests.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](requirements.txt)
-[![Runs locally](https://img.shields.io/badge/runs-on%20your%20computer-green.svg)](#privacy)
+[![LangGraph](https://img.shields.io/badge/workflow-LangGraph-1C3C3C.svg)](src/asof/graph.py)
+[![Ollama](https://img.shields.io/badge/models-local%20with%20Ollama-black.svg)](https://ollama.com)
+[![ModernBERT](https://img.shields.io/badge/fine--tuned-ModernBERT-orange.svg)](src/asof/train.py)
+[![Streamlit](https://img.shields.io/badge/app-Streamlit-FF4B4B.svg)](app.py)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**A private assistant that finds the version of a policy, contract or law that applied on a date, and shows what changed.**
 
 Policies, contracts and laws get rewritten. If you booked in March, the refund rule from July may not be yours. Ordinary AI search mixes old and new versions together and can quote the wrong one with full confidence.
 
 AsOf reads two or more versions of a document. Ask a question with a date, and it shows the exact clause, the version it came from, and what changed later. If the versions do not answer the question, it is built to say so. Everything runs on your own computer.
 
 ![AsOf answering a question about a booking made on 3 March 2025. It shows the refund clause in force on that date and the change made on 1 July 2025.](docs/images/demo.png)
+
+[Result](#result) | [Limits](#what-it-does-not-do-well) | [How it works](#how-it-works) | [Can the scores be trusted?](#can-the-scores-be-trusted) | [Privacy](#privacy) | [Try it](#try-it) | [Test protocol](PROTOCOL.md)
 
 ## Result
 
@@ -85,17 +93,21 @@ flowchart LR
 
 A typical answer took about 7 seconds.
 
+![The list of changes between versions. Each edited clause is shown before and after, with the changed words highlighted and a label such as "Rule change".](docs/images/changes.png)
+
+*Every edit between versions, side by side, with a label from the fine-tuned model. The first two labels are right. The third is a mistake: only the wording changed. The app would rather raise a false alarm than miss a real change.*
+
 ### The fine-tuned model
 
 Most edits in a policy do not matter. The classifier separates real rule changes from new wording. It was trained on 1,224 real edits to UK law and GitHub policies and 700 made-up ones, then tested on 199 real edits from documents it had not seen.
 
-| | Agrees with the labels | Rule changes called "wording only" |
-|---|---|---|
-| Simple rules | 75% | 14% |
-| Qwen3.5 4B, not fine-tuned | 75% | 6% |
-| **Fine-tuned** | **83%** | 12% |
-| **Fine-tuned, may say "not sure"** (used in the app) | 77% | **4%** |
-| Claude Sonnet 5.6 | 91% | 2% |
+| | Agrees with the labels | Missed: rule changes called "wording only" | False alarms: wording called a rule change |
+|---|---|---|---|
+| Simple rules | 75% | 14% | 46% |
+| Qwen3.5 4B, not fine-tuned | 75% | 6% | 59% |
+| **Fine-tuned** | **83%** | 12% | 26% |
+| **Fine-tuned, may say "not sure"** (used in the app) | 77% | **4%** | 20% |
+| Claude Sonnet 5.6 | 91% | 2% | 23% |
 
 "Not sure" was used for 14% of edits and counts as a miss in the first column.
 
@@ -151,10 +163,25 @@ pytest -q
 To train the classifier: `pip install -r requirements-train.txt`, then `python -m asof.edits law`, `python -m asof.edits policy`, `python -m asof.edits build`, `python -m asof.label` and `python -m asof.train`.
 </details>
 
+## Project map
+
+| Path | What is there |
+|---|---|
+| [app.py](app.py) | The app |
+| [src/asof/dates.py](src/asof/dates.py) | Finds the version for a date |
+| [src/asof/changes.py](src/asof/changes.py) | Compares versions |
+| [src/asof/retrieve.py](src/asof/retrieve.py) | Search |
+| [src/asof/graph.py](src/asof/graph.py) | The LangGraph workflow and its checks |
+| [src/asof/train.py](src/asof/train.py) | Fine-tuning |
+| [questions/](questions), [labels/](labels) | Test questions and edit labels |
+| [results/](results) | Every saved answer and mark |
+| [tests/](tests) | Automated tests |
+
 ## Credits
 
 - [VersionRAG](https://github.com/jofulab/versionrag) (MIT) for the idea and the [question set](https://huggingface.co/datasets/VersionRAG/VersionQA-Legal) (CC BY 4.0).
 - UK legislation: contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - [GitHub site policies](https://github.com/github/site-policy) (CC0) and [ModernBERT](https://huggingface.co/answerdotai/ModernBERT-base) (Apache 2.0).
+- Built with help from [Claude Code](https://claude.com/claude-code).
 
 Code is under the [MIT License](LICENSE).
