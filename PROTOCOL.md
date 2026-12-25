@@ -41,14 +41,14 @@ A stratified sample of 100 test questions is also run through AsOf with Claude O
 | Dates | 101 test questions | Worked out from version dates, separately from the app's code |
 | Everyday policies | 60 questions on 10 short policies, half not covered by the policy | Written by Claude from the policy text |
 | Hidden effects | 10 policies (10 others were used for development) | Written by Claude with the policy |
-| Wording or rule change | 200 real edits from documents not used in training | Labelled by hand, without seeing any model's label |
+| Wording or rule change | 200 real edits from documents not used in training | Labelled by Claude Opus 5.6 reading each edit, without seeing any other model's label. **Not labelled by a person** |
 
 ## What counts as success
 
 1. AsOf beats ordinary RAG with labels, and the 95% range for the difference is above zero. Ranges come from resampling whole parts of Acts.
 2. On date questions, AsOf never uses the wrong version.
-3. The fine-tuned classifier is used in the app only if it beats the simple rules on the hand-labelled edits, by the average F1 score of the two labels (macro F1). Rule changes wrongly called "wording only" are reported beside it, because that mistake does the most harm.
+3. The fine-tuned classifier is used in the app only if it beats the simple rules on these labelled edits, by the average F1 score of the two labels (macro F1). Rule changes wrongly called "wording only" are reported beside it, because that mistake does the most harm.
 
 ## Changes after the test
 
-None so far.
+- **Labels (changed before any score was taken).** The plan was for a person to label the 200 edits. Claude Opus 5.6 labelled them instead. The classifier learned from labels drafted by Claude Sonnet 5.6, so its score may flatter it: both may share the same habits.

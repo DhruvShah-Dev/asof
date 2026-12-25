@@ -1,0 +1,56 @@
+{"id": "L049", "reason": "Candidate gives the same date, 5 May 2022, for the omission; extra quoted text is muddled but not contradictory.", "correct": true}
+{"id": "L505", "reason": "Candidate states the newest version is 2022-05-05, matching the reference.", "correct": true}
+{"id": "L123", "reason": "Candidate states paragraph 38(2) was omitted in 2022 and quotes the matching earlier text.", "correct": true}
+{"id": "L511", "reason": "Candidate discusses Section 70 amendments, not head of paid service replacing standards committee or monitoring officer consultation.", "correct": false}
+{"id": "L407", "reason": "Candidate never states the omission of the Standards Board for England entry; describes an unrelated change.", "correct": false}
+{"id": "L208", "reason": "Candidate identifies 2003-07-10 as the oldest version, matching the reference.", "correct": true}
+{"id": "L507", "reason": "Candidate states section 19A was added in the 2024-01-01 version, matching the reference.", "correct": true}
+{"id": "L095", "reason": "Candidate gives the newest version as 2013-01-31, matching the reference.", "correct": true}
+{"id": "L273", "reason": "Candidate states 'General or Special Commissioners' and 'Commissioners' were replaced by 'tribunal', matching the reference.", "correct": true}
+{"id": "L325", "reason": "Candidate states the same rule: section 107 does not apply to occupation before 31st March 1983.", "correct": true}
+{"id": "L472", "reason": "Candidate states the key change: paragraph 8 was omitted in the 2009-04-01 version.", "correct": true}
+{"id": "L126", "reason": "Candidate lists the same four version dates as the reference.", "correct": true}
+{"id": "L117", "reason": "Candidate gives removal version as 2014-04-06, but reference states 2013-07-17.", "correct": false}
+{"id": "L144", "reason": "Candidate lists the same four dates as the reference.", "correct": true}
+{"id": "L363", "reason": "Misplaces the changes in (2)(c) and (3)(a), not 27(3)(a) and (b); closing summary also drops \"not\".", "correct": false}
+{"id": "L204", "reason": "Candidate states four versions, matching the reference count; extra dates are additional detail.", "correct": true}
+{"id": "L307", "reason": "Candidate gives version 2013-07-17, but the reference states 2014-04-06.", "correct": false}
+{"id": "L443", "reason": "Candidate gives the same version, 2005-04-06, as the reference.", "correct": true}
+{"id": "L371", "reason": "Candidate gives the same definition: a transaction to which the paragraph (86) applies.", "correct": true}
+{"id": "L338", "reason": "Candidate does not identify the amendment adding the ITTOIA 2005 section 410(2) or (3) condition.", "correct": false}
+{"id": "L471", "reason": "Candidate gives no recipients; fails to state trustees and relevant individuals.", "correct": false}
+{"id": "L132", "reason": "Candidate fails to identify the added subsection (6A) defining 'sensitive processing' via section 35(8).", "correct": false}
+{"id": "L182", "reason": "Candidate identifies newest version as 2026-02-05, matching the reference.", "correct": true}
+{"id": "L211", "reason": "Candidate's definition matches the reference wording exactly.", "correct": true}
+{"id": "L463", "reason": "Candidate states the oldest version is 2020-12-31, matching the reference.", "correct": true}
+{"id": "L483", "reason": "Candidate gives the identical definition as the reference.", "correct": true}
+{"id": "L540", "reason": "Candidate fails to identify the version 2026-02-05 given in the reference.", "correct": false}
+{"id": "L313", "reason": "Candidate names 2025-03-19 as a modified version but never states Schedule 6B reference was removed.", "correct": false}
+{"id": "L439", "reason": "Candidate says it cannot answer; it omits the removal of the Scottish parenthetical references.", "correct": false}
+{"id": "L441", "reason": "Candidate lists the same four version dates as the reference, with no omissions or additions.", "correct": true}
+{"id": "L460", "reason": "Candidate only cross-references paragraph 14(8); it never states the definition of a property-investment partnership.", "correct": false}
+{"id": "L493", "reason": "Candidate correctly states 'or 6B' was removed, leaving 'or Schedule 4A ...', matching the reference.", "correct": true}
+{"id": "L021", "reason": "Candidate fails to state the £100 penalty; it says it found no answer.", "correct": false}
+{"id": "L043", "reason": "Candidate states different content (liability to tax determination) rather than such information as Inland Revenue may require.", "correct": false}
+{"id": "L317", "reason": "Candidate gives the same version, 2026-04-06, for the insertion in paragraph 57F.", "correct": true}
+{"id": "L298", "reason": "Candidate discusses penalties and never states the deadline of before 7th July following the tax year.", "correct": false}
+{"id": "L459", "reason": "Candidate gives the same before and after wording, showing Commissioners referral replaced by tribunal application.", "correct": true}
+{"id": "L541", "reason": "Candidate gives 2026-04-06 as newest version, matching the reference date.", "correct": true}
+{"id": "L176", "reason": "Covers all paragraph 52 changes: option period, termination condition, yearly returns, 6 July, amendments. Omitted 52A is separate.", "correct": true}
+{"id": "L016", "reason": "Candidate gives the 2014-04-06 version as the one with the new three-subparagraph structure, matching the reference.", "correct": true}
+{"id": "L090", "reason": "Candidate states three versions, matching the reference count.", "correct": true}
+{"id": "L155", "reason": "Candidate lists contents of the paragraphs, omitting similar terms requirement and muddling the four requirements.", "correct": false}
+{"id": "L052", "reason": "Candidate identifies the 2014-04-06 version as the after-substitution version with the new three-subparagraph structure.", "correct": true}
+{"id": "L492", "reason": "Candidate lists exactly the same three versions: 2009-04-01, 2010-12-16, 2013-07-17.", "correct": true}
+{"id": "L278", "reason": "Question asks the individual employee limit (£250,000); candidate gave the company-wide limit of £6 million.", "correct": false}
+{"id": "L331", "reason": "Candidate states the £3 million single limit became £6 million, or £3 million for Northern Ireland companies.", "correct": true}
+{"id": "L342", "reason": "Covers purpose, employee maximum (£250,000) and company share value maximum, matching the reference's three requirements.", "correct": true}
+{"id": "L454", "reason": "Candidate omits the £3 million limit; only says the version did not change.", "correct": false}
+{"id": "L127", "reason": "Candidate lists lump sum death benefit provisions; omits employment, pension and social security income definition.", "correct": false}
+{"id": "L354", "reason": "Candidate lists all three components of PAYE income for a tax year, matching the reference.", "correct": true}
+{"id": "L437", "reason": "Omits Item 1ZA benefits under Chapters 3–10 of Part 3; describes non-cash voucher provision instead.", "correct": false}
+{"id": "L498", "reason": "Omits the definition of PAYE income (employment, pension, social security income) asked by the question.", "correct": false}
+{"id": "L108", "reason": "Covers ordinary share capital but omits the paragraph 27 listing requirement and its interaction with paragraph 29.", "correct": false}
+{"id": "L112", "reason": "Candidate gives the same version date, 2014-10-01, for the added condition.", "correct": true}
+{"id": "L230", "reason": "Candidate gives the same version, 2025-09-05, for section 91A's insertion into Part 4.", "correct": true}
+{"id": "L450", "reason": "Candidate fails to identify the inserted subsection (2A) on reasonable and proportionate search.", "correct": false}
