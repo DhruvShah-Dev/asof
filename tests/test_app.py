@@ -13,6 +13,8 @@ def app(tmp_path, monkeypatch):
     import streamlit as st
     st.cache_resource.clear()
     monkeypatch.setattr(asof, "DATA", tmp_path)
+    from asof import classify
+    monkeypatch.setattr(classify, "labeller", lambda: classify.rules)  # the trained model has its own test
     return AppTest.from_file(str(ROOT / "app.py"), default_timeout=60)
 
 
@@ -20,7 +22,9 @@ def test_example_opens_and_lists_changes(app):
     app.run()
     assert not app.exception
     labels = " ".join(e.label for e in app.expander)
-    assert "3.2" in labels and "Affected clause" in labels
+    assert "3.2" in labels and "Affected clause" not in labels  # possible hidden effects are only hints, so they start hidden
+    next(t for t in app.toggle if "same words" in t.label).set_value(True).run()
+    assert "Affected clause" in " ".join(e.label for e in app.expander)
 
 
 def test_empty_library_explains_what_to_do(app):
