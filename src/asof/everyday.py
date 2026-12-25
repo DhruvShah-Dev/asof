@@ -57,7 +57,6 @@ def flat():
 
 
 def run():
-    from .classify import labeller
     from .graph import make
     from .graph import run as ask
     from .store import Store
@@ -67,7 +66,7 @@ def run():
         for key, day in (("before", FIRST), ("after", SECOND)):
             s.add_version(c["topic"].capitalize() + " policy", f"Version from {day}", [Clause(x["number"], x["heading"], "", x["text"]) for x in c[key]], day)
         llm.fill_vectors(s)
-        stores[c["id"]] = make(s, labeller=labeller())
+        stores[c["id"]] = make(s)
 
     def fn(q):
         r = ask(stores[q["case"]], q["question"], date(2026, 12, 25))
