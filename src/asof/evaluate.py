@@ -67,6 +67,9 @@ def table(name, tags):
         out[t] = {**share(sum(v.values()), len(v)), "by_kind": {k: share(sum(v[q["id"]] for q in qs if q["kind"] == k), sum(q["kind"] == k for q in qs)) for k in kinds},
                   "median_seconds": sec[len(sec) // 2] if sec else None, "said_cannot_tell": sum(st.get(i) in ("refused", "ask") for i in v),
                   "wrong_but_admitted": sum(st.get(i) in ("refused", "ask") for i in wrong), "no_result": sum(i not in st for i in v)}
+    if name == "test" and "asof" in m:  # listing versions is easy for a database, so also show the score without those questions
+        rest = [q for q in qs if q["kind"] != "version list"]
+        out["without_version_lists"] = {t: share(sum(v[q["id"]] for q in rest), len(rest)) for t, v in m.items()}
     if "asof" in m and name != "sample":
         w = marks(name, "asof_words", qs)
         if w:
@@ -76,10 +79,11 @@ def table(name, tags):
     return out
 
 
-def dates(split="test"):
+def dates(name="dates"):
+    """dates2 is the fresh set made after the first test showed a bug."""
     out = {}
-    qs = [q for q in questions("dates") if split in (q["split"], "all")]
-    got = {r["id"]: r for r in load(R / "dates_asof.jsonl")}
+    qs = [q for q in questions(name) if q["split"] == "test"]
+    got = {r["id"]: r for r in load(R / f"{name}_asof.jsonl")}
     if not got:
         return out
 
@@ -100,12 +104,13 @@ def dates(split="test"):
     return out
 
 
-def everyday():
-    from .everyday import MARKS, OUT, flat
-    got, ok = {r["id"]: r for r in load(OUT)}, {r["id"]: r["correct"] for r in load(MARKS)}
+def everyday(name="everyday"):
+    from .everyday import flat
+    got, ok = {r["id"]: r for r in load(R / f"{name}.jsonl")}, {r["id"]: r["correct"] for r in load(R / f"{name}_marks.jsonl")}
     if not got:
         return {}
-    yes, no = [q for q in flat() if q["answerable"]], [q for q in flat() if not q["answerable"]]
+    qs = flat(ROOT / "questions" / f"{name}.jsonl")
+    yes, no = [q for q in qs if q["answerable"]], [q for q in qs if not q["answerable"]]
     return {"answered_right": share(sum(bool(ok.get(q["id"])) for q in yes), len(yes)), "refused_when_not_covered": share(sum(got.get(q["id"], {}).get("status") in ("refused", "ask") for q in no), len(no))}
 
 
@@ -116,7 +121,8 @@ def audit():
 
 
 def main():
-    s = {"judge_check": audit(), "test": table("test", ["plain", "labelled", "asof"]), "sample": table("sample", ["asof", "asof_claude-opus-5-6"]), "dates": dates(), "everyday": everyday()}
+    s = {"judge_check": audit(), "test": table("test", ["plain", "labelled", "asof"]), "sample": table("sample", ["asof", "asof_claude-opus-5-6"]), "dates": dates(), "everyday": everyday(),
+         "after_fix": {"dates_fresh": dates("dates2"), "everyday_fresh": everyday("everyday2"), "test_repeat": table("test", ["asof-fixed"])}, "dev": table("dev", ["asof", "asof_phi4-mini", "plain", "labelled"])}
     for extra in ("train", "labels", "indirect"):
         p = R / f"{extra}.json"
         if p.exists():

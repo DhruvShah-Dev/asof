@@ -55,8 +55,8 @@ def write():
     pool([c for c in cases() if c["id"] not in done], fn, QS, 5)
 
 
-def flat():
-    return [{"id": f"{r['id']}-{i}", "case": r["id"], **q} for r in sorted(load(QS), key=lambda r: r["id"]) for i, q in enumerate(r["questions"], 1)]
+def flat(path=None):
+    return [{"id": f"{r['id']}-{i}", "case": r["id"], **q} for r in sorted(load(path or QS), key=lambda r: r["id"]) for i, q in enumerate(r["questions"], 1)]
 
 
 def run():
