@@ -50,6 +50,35 @@ def test_unclear_or_uncovered_dates(example, q, status, words):
     assert r["status"] == status and words in r["answer"]
 
 
+@pytest.mark.parametrize("q", ["My booking dates from 5 October 2024. What was the refund rule then?", "I cancelled on 5 October 2024. What refund do I get?",
+                               "What was the refund rule (for bookings made before 1 July 2025) as of 5 October 2024?"])
+def test_a_date_in_the_question_is_never_dropped(example, q):
+    real = fake("what_applied")
+
+    def forgetful(system, user, schema, model=None):
+        r = real(system, user, schema, model)
+        if schema is Understanding:
+            r.version_dates = []
+        return r
+    r = run(make(example, embed=lambda t: None, ask=forgetful), q, TODAY)
+    assert r["quotes"][0]["effective_from"] == "2024-09-01"
+
+
+def test_a_date_that_belongs_to_the_rule_is_mentioned_if_not_used(example):
+    def ask(system, user, schema, model=None):
+        r = fake("what_applied")(system, user, schema, model)
+        if schema is Understanding:
+            r.version_dates = []
+        return r
+    r = run(make(example, embed=lambda t: None, ask=ask), "What is the refund rule for bookings made before 1 July 2025?", TODAY)
+    assert r["quotes"][0]["effective_from"] == "2025-07-01" and any("as of 1 July 2025" in n for n in r["notes"])
+
+
+def test_a_named_clause_is_shown_even_if_the_model_finds_nothing(example):
+    r = go(example, "What did clause 3.2 say on 5 October 2024?", "what_applied", find="no such line")
+    assert r["status"] == "answered" and r["quotes"][0]["number"] == "3.2" and r["quotes"][0]["effective_from"] == "2024-09-01"
+
+
 def test_nothing_found_is_said_plainly(example):
     r = go(example, "Can I bring my dog?", "what_applied", find="no such line")
     assert r["status"] == "refused" and r["answer"].startswith("I can't tell")

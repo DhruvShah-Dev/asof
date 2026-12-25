@@ -84,11 +84,28 @@ class State(TypedDict, total=False):
     topic: str
     vec: object
     mentions: list
+    ignored: list      # dates in the question that were not used to pick a version
     docs: list
     picks: list        # [(document, version)] that applied
     span: tuple        # (document, from version, to version)
     evidence: list     # clause ids used in the answer
     result: dict
+
+
+RULE_DATE = re.compile(r"\b(?:before|after|until|by|prior to|(?:earlier|later) than|between|(?<!dates )(?<!dated )(?<!date )(?<!is )(?<!was )from|since|and|ending|beginning|starting)\s+(?:with\s+)?(?:the\s+)?$", re.I)
+
+
+def event_dates(q, found, kept):
+    """Dates that say when something happened, for a question about what applied.
+
+    The model picks them, but it may not drop a plain date: using today's version for a dated question gives a wrong answer that looks right.
+    Dates inside brackets, or after words like "before", usually belong to the rule itself.
+    """
+    def plain(m):
+        before = q[:m.start]
+        return before.count("(") <= before.count(")") and not RULE_DATE.search(before)
+    pool = kept or found
+    return [m for m in pool if plain(m)] or kept
 
 
 def make(store, model=llm.LOCAL, labeller=None, embed=llm.embed_query, ask=llm.structured):
@@ -103,7 +120,11 @@ def make(store, model=llm.LOCAL, labeller=None, embed=llm.embed_query, ask=llm.s
         keep = [m for i, m in enumerate(found, 1) if i in u.version_dates]
         if re.search(r"\bversions?\b|\bin force\b|\bas of\b|\bas at\b", q, re.I) and u.intent != "list_versions":
             keep = found or keep  # the question says outright that its dates pick versions
-        return {"intent": u.intent, "topic": u.topic, "mentions": keep, "vec": embed(q)}
+        ignored = []
+        if u.intent in ("what_applied", "applied_and_changed"):
+            keep = event_dates(q, found, keep)
+            ignored = [] if keep else found
+        return {"intent": u.intent, "topic": u.topic, "mentions": keep, "ignored": ignored, "vec": embed(q)}
 
     def locate(s):
         """Which document, and which version of it?"""
@@ -132,6 +153,12 @@ def make(store, model=llm.LOCAL, labeller=None, embed=llm.embed_query, ask=llm.s
             r = resolve(store.versions(d["id"]), ms[0] if ms else None, today)
             (picks if r.status == "ok" else fails).append((d, r))
             notes += [n for n in r.notes if n not in notes]
+            for m in ms[1:]:
+                other = resolve(store.versions(d["id"]), m, today)
+                if r.status == "ok" and other.status == "ok" and other.version["id"] != r.version["id"]:
+                    notes.append(f"You gave more than one date. This answer is for {ms[0].raw}. On {m.raw} a different version was in force: {other.version['label']}.")
+        if s.get("ignored"):
+            notes.append(f"I used the version in force today, not on {s['ignored'][0].raw}. If that is when it happened, ask again with “as of {s['ignored'][0].raw}”.")
         if not picks:
             r = next((r for _, r in fails if r.status == "ask"), fails[0][1])
             return {**out, "result": A.refuse(r.message, "ask" if r.status in ("ask", "invalid") else "refused")}
@@ -188,6 +215,10 @@ def make(store, model=llm.LOCAL, labeller=None, embed=llm.embed_query, ask=llm.s
                     out.answer = "I could not put this into words reliably. The clause itself is quoted below."
         if out.found == "none" or not used:
             v = s["picks"][0][1]
+            asked = [x for x in lines.values() if x["chunk"]["number"].upper() in clause_refs(s["question"])]
+            if asked and len(s["picks"]) == 1:  # the question names this clause, so show it rather than say nothing was found
+                return {"result": {"status": "answered", "answer": A.lead(store, [v["id"]], s["mentions"]) + "I could not put this into words reliably. The clause you named is quoted below.",
+                                   "quotes": A.quotes(store, asked), "changes": [], "notes": s["result"].get("notes", [])}, "evidence": []}
             return {"result": {**A.refuse(f"I can't tell. I found nothing in {A.which(s['picks'])} that answers this."), "closest": A.quotes(store, [x for x in lines.values() if x["chunk"]["id"] == hits[0]["id"]]), "version": v["label"]}}
         qs = A.quotes(store, used)
         vids = list(dict.fromkeys(q["version_id"] for q in qs))

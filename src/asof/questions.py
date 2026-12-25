@@ -1,10 +1,12 @@
 """Question sets. Development questions are used while building; test questions are run once, after settings are frozen.
 
-python -m asof.questions     write questions/dev.json, test.json and dates.json
+python -m asof.questions          write questions/dev.json, test.json and dates.json
+python -m asof.questions fresh    write dates2.json: new date questions, made after the first test showed a bug
 """
 import csv
 import json
 import random
+import sys
 from datetime import date, timedelta
 
 from . import DATA, ROOT
@@ -54,9 +56,15 @@ def by_hand(vs, day):
     return max(started) if started else None
 
 
-def date_questions(store, dev_groups, n=150):
+FORMS = ["On {s}, what did {n} {c} ({h}) of the {d} say?", "My case dates from {s}. What was the rule then in {n} {c} ({h}) of the {d}?",
+         "What did {n} {c} of the {d} ({h}) require as of {s}?"]
+FRESH_FORMS = [*FORMS, "I signed the papers on {s}. What did {n} {c} ({h}) of the {d} say at that time?", "This happened {s}. Which rule in {n} {c} ({h}) of the {d} covered it?",
+               "Tell me about {n} {c} ({h}) of the {d}. The date that matters is {s}.", "Looking back to {s}, what was in {n} {c} ({h}) of the {d}?"]
+
+
+def date_questions(store, dev_groups, n=150, seed=11, forms=FORMS, skip=frozenset()):
     """Questions whose right answer comes from the version dates themselves, so no one has to judge it."""
-    rng, out = random.Random(11), []
+    rng, out = random.Random(seed), []
     docs = [d for d in store.documents()]
     shapes = ["between", "between", "boundary", "day before", "before first", "month", "numeric"]
     i = 0
@@ -100,10 +108,11 @@ def date_questions(store, dev_groups, n=150):
             if any(date(b.year, *t) in starts for t in ((p, q), (q, p))) and status == "ok":
                 continue
         noun = "paragraph" if "Schedule" in d["name"] else "section"
-        form = rng.choice(["On {s}, what did {n} {c} ({h}) of the {d} say?", "My case dates from {s}. What was the rule then in {n} {c} ({h}) of the {d}?",
-                           "What did {n} {c} of the {d} ({h}) require as of {s}?"])
+        form = rng.choice(forms)
         if shape == "month":
             form = form.replace("On {s}", "In {s}")
+        if (c["number"], d["name"]) in skip:
+            continue
         out.append({"id": f"D{len(out) + 1:03d}", "kind": shape, "question": form.format(s=said, n=noun, c=c["number"], h=c["heading"], d=d["name"]),
                     "status": status, "version": expect, "clause": c["number"], "group": d["name"], "split": "dev" if d["name"] in dev_groups else "test"})
     return out
@@ -121,5 +130,14 @@ def main():
     print("dates in dev:", sum(q["split"] == "dev" for q in dates))
 
 
+def fresh():
+    """New clauses and new wordings only."""
+    path = ROOT / "questions"
+    old = json.loads((path / "dates.json").read_text(encoding="utf-8"))
+    rows = date_questions(Store(LEGAL), set(), 100, 12, FRESH_FORMS, {(q["clause"], q["group"]) for q in old})
+    (path / "dates2.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    print(len(rows), {k: sum(r["kind"] == k for r in rows) for k in sorted({r["kind"] for r in rows})})
+
+
 if __name__ == "__main__":
-    main()
+    fresh() if "fresh" in sys.argv else main()

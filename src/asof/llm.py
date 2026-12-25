@@ -25,6 +25,9 @@ def structured(system, user, schema, model=LOCAL):
     """Ask for an answer that fits a pydantic schema."""
     if model.startswith("claude"):
         out, _ = ask_claude(system, user, strict(schema.model_json_schema()), model)
+        for k, p in schema.model_json_schema()["properties"].items():  # the hosted API cannot be told a list limit, so cut long lists here
+            if p.get("maxItems") and isinstance(out.get(k), list):
+                out[k] = out[k][:p["maxItems"]]
         return schema.model_validate(out)
     runner = chat(model).with_structured_output(schema, method="json_schema", include_raw=True)
     for attempt in range(2):

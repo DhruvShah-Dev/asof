@@ -3,6 +3,7 @@
 python -m asof.everyday write     Claude writes the questions (saved, then fixed)
 python -m asof.everyday run       the local app answers them
 python -m asof.everyday mark      Claude marks the answers that have a key
+Add "fresh" for a second round on the other ten policies, made after the first round showed a bug.
 """
 import sys
 from datetime import date
@@ -14,7 +15,9 @@ from .indirect import CASES
 from .parse import Clause
 from .run import load, pool
 
-QS, OUT, MARKS = ROOT / "questions" / "everyday.jsonl", ROOT / "results" / "everyday.jsonl", ROOT / "results" / "everyday_marks.jsonl"
+FRESH = "fresh" in sys.argv
+TAG = "everyday2" if FRESH else "everyday"
+QS, OUT, MARKS = ROOT / "questions" / f"{TAG}.jsonl", ROOT / "results" / f"{TAG}.jsonl", ROOT / "results" / f"{TAG}_marks.jsonl"
 FIRST, SECOND = "2025-01-01", "2025-07-01"
 
 
@@ -36,7 +39,7 @@ Do not mention versions or clause numbers in the questions."""
 
 
 def cases():
-    return [r for r in load(CASES) if r["id"] > "P10"]
+    return [r for r in load(CASES) if (r["id"] > "P10") != FRESH]
 
 
 def write():

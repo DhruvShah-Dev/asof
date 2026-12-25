@@ -72,7 +72,7 @@ def main(name, systems, limit=None):
         path = ROOT / "results" / f"{name}_{tag}.jsonl"
         done = {r["id"] for r in load(path)}
         jobs = [q for q in qs if q["id"] not in done]
-        if kind == "asof":
+        if kind in ("asof", "asof-fixed"):  # the same code; the second name keeps the repeat run apart from the first
             from .graph import make, run
             from .store import Store
             store = Store(LEGAL)

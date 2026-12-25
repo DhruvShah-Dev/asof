@@ -52,3 +52,6 @@ A stratified sample of 100 test questions is also run through AsOf with Claude O
 ## Changes after the test
 
 - **Labels (changed before any score was taken).** The plan was for a person to label the 200 edits. Claude Opus 5.6 labelled them instead. The classifier learned from labels drafted by Claude Sonnet 5.6, so its score may flatter it: both may share the same habits.
+- **A bug found by the test.** Goal 2 failed: on some dated questions the small model said no date mattered, and AsOf then used today's version without saying so. It also refused some questions although it had found the clause they named. Both are fixed in code. The scores from the first run stay as the main result. The fix is checked on new questions: 100 date questions (new clauses, new wordings) and 60 everyday questions on ten policies not used in the first round. The main test is also repeated with the fix, only to check that nothing broke.
+- **Claude comparison.** Five of its 100 answers failed because the list of lines was longer than this project allowed, a limit Claude had not been told about. Those five were run again with long lists cut to the limit, using the fixed version.
+- **Ordinary RAG with labels** could not answer three questions, because the text was too long for the model's 8,192-token window. They count as wrong. Counting all three as right would add 0.6 points.

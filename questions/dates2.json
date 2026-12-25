@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "D001",
+  "kind": "day before",
+  "question": "Tell me about paragraph 26 (Exchange of options on company reorganisation) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 6. The date that matters is 25 June 2020.",
+  "status": "ok",
+  "version": "2010-09-24",
+  "clause": "26",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D002",
+  "kind": "before first",
+  "question": "My case dates from 25 March 2002. What was the rule then in paragraph 18 (Excluded activities: leasing of certain ships) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3?",
+  "status": "refused",
+  "version": null,
+  "clause": "18",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D003",
+  "kind": "boundary",
+  "question": "I signed the papers on 6 April 2005. What did paragraph 78 (Acquisition by trustees of shares from employee share ownership trust) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 9 say at that time?",
+  "status": "ok",
+  "version": "2005-04-06",
+  "clause": "78",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D004",
+  "kind": "day before",
+  "question": "My case dates from 5 April 2009. What was the rule then in section 407 (Exception for payments and benefits under tax-exempt pension schemes) of the Income Tax (Earnings and Pensions) Act 2003 Part 6?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "407",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D005",
+  "kind": "numeric",
+  "question": "Tell me about section 681B (High income child benefit charge) of the Income Tax (Earnings and Pensions) Act 2003 Part 10. The date that matters is 01/04/2026.",
+  "status": "ask",
+  "version": null,
+  "clause": "681B",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 10",
+  "split": "test"
+ },
+ {
+  "id": "D006",
+  "kind": "between",
+  "question": "My case dates from 10 October 2025. What was the rule then in section 136 (Guidance about fees) of the Data Protection Act 2018 Part 5?",
+  "status": "ok",
+  "version": "2025-08-20",
+  "clause": "136",
+  "group": "Data Protection Act 2018 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D007",
+  "kind": "boundary",
+  "question": "What did paragraph 115 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 6 Part 1 (Application of provisions to expenses of management of investment companies etc.) require as of 1 April 2009?",
+  "status": "ok",
+  "version": "2009-04-01",
+  "clause": "115",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 6 Part 1",
+  "split": "test"
+ },
+ {
+  "id": "D008",
+  "kind": "day before",
+  "question": "On 7 May 2017, what did section 20 (Interpretation of Chapter) of the Localism Act 2011 Part 1 say?",
+  "status": "ok",
+  "version": "2012-05-04",
+  "clause": "20",
+  "group": "Localism Act 2011 Part 1",
+  "split": "test"
+ },
+ {
+  "id": "D009",
+  "kind": "between",
+  "question": "On 14 April 2025, what did section 139 (Reporting to Parliament) of the Data Protection Act 2018 Part 5 say?",
+  "status": "ok",
+  "version": "2023-12-31",
+  "clause": "139",
+  "group": "Data Protection Act 2018 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D010",
+  "kind": "day before",
+  "question": "On 16 July 2013, what did paragraph 28 (Requirements as to price for acquisition of shares) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6 say?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "28",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D011",
+  "kind": "day before",
+  "question": "My case dates from 5 April 2014. What was the rule then in paragraph 32 (Exercise of options: death) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6?",
+  "status": "ok",
+  "version": "2013-07-17",
+  "clause": "32",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D012",
+  "kind": "boundary",
+  "question": "My case dates from 19 March 2025. What was the rule then in paragraph 30 (Transactions that are not notifiable) of the Finance Act 2003 Schedule 15 Part 3?",
+  "status": "ok",
+  "version": "2025-03-19",
+  "clause": "30",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D013",
+  "kind": "day before",
+  "question": "Tell me about section 139 (Reporting to Parliament) of the Data Protection Act 2018 Part 5. The date that matters is 19 August 2025.",
+  "status": "ok",
+  "version": "2023-12-31",
+  "clause": "139",
+  "group": "Data Protection Act 2018 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D014",
+  "kind": "between",
+  "question": "Looking back to 12 February 2014, what was in paragraph 71A (Duty to monitor participants in connected schemes) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 9?",
+  "status": "ok",
+  "version": "2013-07-17",
+  "clause": "71A",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D015",
+  "kind": "between",
+  "question": "This happened 10 October 2011. Which rule in section 328 (The income from which deductions may be made) of the Income Tax (Earnings and Pensions) Act 2003 Part 5 covered it?",
+  "status": "ok",
+  "version": "2008-07-21",
+  "clause": "328",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D016",
+  "kind": "between",
+  "question": "I signed the papers on 18 March 2011. What did paragraph 12 (The gross assets requirement) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3 say at that time?",
+  "status": "ok",
+  "version": "2010-04-01",
+  "clause": "12",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D017",
+  "kind": "boundary",
+  "question": "I signed the papers on 18 March 2026. What did section 342 (Travel between employments where duties performed abroad) of the Income Tax (Earnings and Pensions) Act 2003 Part 5 say at that time?",
+  "status": "ok",
+  "version": "2026-03-18",
+  "clause": "342",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D018",
+  "kind": "before first",
+  "question": "On 3 August 2011, what did section 208 (Powers in relation to acquired land) of the Localism Act 2011 Part 8 say?",
+  "status": "refused",
+  "version": null,
+  "clause": "208",
+  "group": "Localism Act 2011 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D019",
+  "kind": "month",
+  "question": "In March 2026, what did section 30 (Disclosure of pecuniary interests on taking office) of the Localism Act 2011 Part 1 say?",
+  "status": "ask",
+  "version": null,
+  "clause": "30",
+  "group": "Localism Act 2011 Part 1",
+  "split": "test"
+ },
+ {
+  "id": "D020",
+  "kind": "numeric",
+  "question": "Looking back to 04/09/2020, what was in section 171 (Re-identification of de-identified personal data) of the Data Protection Act 2018 Part 6?",
+  "status": "ok",
+  "version": "2018-05-25",
+  "clause": "171",
+  "group": "Data Protection Act 2018 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D021",
+  "kind": "between",
+  "question": "What did paragraph 12 of the Finance Act 2003 Schedule 4ZA Part 3 (Settlements and bare trusts) require as of 19 January 2017?",
+  "status": "ok",
+  "version": "2016-09-15",
+  "clause": "12",
+  "group": "Finance Act 2003 Schedule 4ZA Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D022",
+  "kind": "boundary",
+  "question": "This happened 21 July 2009. Which rule in paragraph 54 (Post-acquisition benefits from shares) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7 covered it?",
+  "status": "ok",
+  "version": "2009-07-21",
+  "clause": "54",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D023",
+  "kind": "between",
+  "question": "Looking back to 8 May 2008, what was in section 205 (Use of electronic means of payment under other provisions) of the Finance Act 2003 Part 9?",
+  "status": "ok",
+  "version": "2007-04-06",
+  "clause": "205",
+  "group": "Finance Act 2003 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D024",
+  "kind": "between",
+  "question": "What did paragraph 27 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 3 (Taxable benefits: loans) require as of 5 November 2013?",
+  "status": "ok",
+  "version": "2012-07-17",
+  "clause": "27",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D025",
+  "kind": "boundary",
+  "question": "I signed the papers on 1 October 2015. What did section 119 (Remedies) of the Equality Act 2010 Part 9 say at that time?",
+  "status": "ok",
+  "version": "2015-10-01",
+  "clause": "119",
+  "group": "Equality Act 2010 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D026",
+  "kind": "day before",
+  "question": "My case dates from 31 March 2010. What was the rule then in paragraph 16 (Excluded activities) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3?",
+  "status": "ok",
+  "version": "2007-07-19",
+  "clause": "16",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D027",
+  "kind": "numeric",
+  "question": "On 01/04/2009, what did paragraph 19 (Referral of questions to Special Commissioners during enquiry) of the Finance Act 2003 Schedule 10 Part 3 say?",
+  "status": "ask",
+  "version": null,
+  "clause": "19",
+  "group": "Finance Act 2003 Schedule 10 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D028",
+  "kind": "between",
+  "question": "Tell me about paragraph 25 (Application of exemptions and reliefs) of the Finance Act 2003 Schedule 15 Part 3. The date that matters is 22 November 2010.",
+  "status": "ok",
+  "version": "2008-07-21",
+  "clause": "25",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D029",
+  "kind": "between",
+  "question": "My case dates from 13 July 2011. What was the rule then in section 341 (Travel at start or finish of overseas employment) of the Income Tax (Earnings and Pensions) Act 2003 Part 5?",
+  "status": "ok",
+  "version": "2008-07-21",
+  "clause": "341",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D030",
+  "kind": "boundary",
+  "question": "This happened 6 April 2014. Which rule in paragraph 65 (General requirements as to dividend shares) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 8 covered it?",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "65",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D031",
+  "kind": "between",
+  "question": "Tell me about paragraph 19 (Requirements as to listing) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4. The date that matters is 11 July 2014.",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "19",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D032",
+  "kind": "between",
+  "question": "This happened 5 August 2018. Which rule in section 395C (Meaning of “foreign service” in section 395B) of the Income Tax (Earnings and Pensions) Act 2003 Part 6 covered it?",
+  "status": "ok",
+  "version": "2017-04-27",
+  "clause": "395C",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D033",
+  "kind": "month",
+  "question": "My case dates from March 2025. What was the rule then in paragraph 19 (Transfer of chargeable interest from a partnership: chargeable consideration including rent) of the Finance Act 2003 Schedule 15 Part 3?",
+  "status": "ask",
+  "version": null,
+  "clause": "19",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D034",
+  "kind": "between",
+  "question": "What did paragraph 49 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 6 (Partnership share money held for employee) require as of 22 May 2005?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "49",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D035",
+  "kind": "between",
+  "question": "Looking back to 6 October 2021, what was in section 698 (PAYE: special charges on employment-related securities) of the Income Tax (Earnings and Pensions) Act 2003 Part 11?",
+  "status": "ok",
+  "version": "2017-04-27",
+  "clause": "698",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11",
+  "split": "test"
+ },
+ {
+  "id": "D036",
+  "kind": "boundary",
+  "question": "My case dates from 17 July 2013. What was the rule then in paragraph 36 (Minor definitions) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 8?",
+  "status": "ok",
+  "version": "2013-07-17",
+  "clause": "36",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D037",
+  "kind": "day before",
+  "question": "Looking back to 31 March 2026, what was in section 14 (Vehicle excise duty: rates) of the Finance Act 2003 Part 1?",
+  "status": "ok",
+  "version": "2003-10-01",
+  "clause": "14",
+  "group": "Finance Act 2003 Part 1",
+  "split": "test"
+ },
+ {
+  "id": "D038",
+  "kind": "month",
+  "question": "This happened July 2020. Which rule in paragraph 8 (Further provision in connection with paragraph 3(6) and (7)) of the Finance Act 2003 Schedule 4ZA Part 3 covered it?",
+  "status": "ask",
+  "version": null,
+  "clause": "8",
+  "group": "Finance Act 2003 Schedule 4ZA Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D039",
+  "kind": "numeric",
+  "question": "I signed the papers on 01/04/2009. What did paragraph 115 (Application of provisions to expenses of management of investment companies etc.) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 6 Part 1 say at that time?",
+  "status": "ask",
+  "version": null,
+  "clause": "115",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 6 Part 1",
+  "split": "test"
+ },
+ {
+  "id": "D040",
+  "kind": "between",
+  "question": "Looking back to 28 May 2019, what was in paragraph 8 (Further provision in connection with paragraph 3(6) and (7)) of the Finance Act 2003 Schedule 4ZA Part 3?",
+  "status": "ok",
+  "version": "2018-03-15",
+  "clause": "8",
+  "group": "Finance Act 2003 Schedule 4ZA Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D041",
+  "kind": "day before",
+  "question": "Looking back to 28 May 2020, what was in section 152 (Power to specify public authorities: consultation and consent) of the Equality Act 2010 Part 11?",
+  "status": "ok",
+  "version": "2011-04-05",
+  "clause": "152",
+  "group": "Equality Act 2010 Part 11",
+  "split": "test"
+ },
+ {
+  "id": "D042",
+  "kind": "between",
+  "question": "What did section 197 of the Finance Act 2003 Part 9 (Exchange of information between tax authorities of member States) require as of 6 February 2006?",
+  "status": "ok",
+  "version": "2002-11-27",
+  "clause": "197",
+  "group": "Finance Act 2003 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D043",
+  "kind": "between",
+  "question": "My case dates from 24 May 2020. What was the rule then in section 209 (Application to the Crown) of the Data Protection Act 2018 Part 7?",
+  "status": "ok",
+  "version": "2018-05-25",
+  "clause": "209",
+  "group": "Data Protection Act 2018 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D044",
+  "kind": "boundary",
+  "question": "Looking back to 1 October 2013, what was in section 76 (Exclusion of pregnancy and maternity discrimination provisions) of the Equality Act 2010 Part 5?",
+  "status": "ok",
+  "version": "2013-10-01",
+  "clause": "76",
+  "group": "Equality Act 2010 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D045",
+  "kind": "day before",
+  "question": "Looking back to 5 April 2006, what was in section 148 (Meaning of “permanent establishment”) of the Finance Act 2003 Part 7?",
+  "status": "ok",
+  "version": "2003-07-10",
+  "clause": "148",
+  "group": "Finance Act 2003 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D046",
+  "kind": "before first",
+  "question": "On 15 March 2001, what did section 204 (Mandatory electronic payment) of the Finance Act 2003 Part 9 say?",
+  "status": "refused",
+  "version": null,
+  "clause": "204",
+  "group": "Finance Act 2003 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D047",
+  "kind": "month",
+  "question": "This happened March 2025. Which rule in paragraph 19 (Transfer of chargeable interest from a partnership: chargeable consideration including rent) of the Finance Act 2003 Schedule 15 Part 3 covered it?",
+  "status": "ask",
+  "version": null,
+  "clause": "19",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D048",
+  "kind": "between",
+  "question": "This happened 28 December 2025. Which rule in section 8 (Lawfulness of processing: public interest etc) of the Data Protection Act 2018 Part 2 covered it?",
+  "status": "ok",
+  "version": "2025-08-20",
+  "clause": "8",
+  "group": "Data Protection Act 2018 Part 2",
+  "split": "test"
+ },
+ {
+  "id": "D049",
+  "kind": "between",
+  "question": "Tell me about paragraph 35 (Maximum annual award) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 5. The date that matters is 28 May 2014.",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "35",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D050",
+  "kind": "month",
+  "question": "Looking back to March 2025, what was in paragraph 11 (Transfer of chargeable interest to a partnership: chargeable consideration including rent) of the Finance Act 2003 Schedule 15 Part 3?",
+  "status": "ask",
+  "version": null,
+  "clause": "11",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D051",
+  "kind": "numeric",
+  "question": "What did paragraph 75 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7 (Approved CSOP schemes) require as of 10/07/2005?",
+  "status": "ok",
+  "version": "2005-04-18",
+  "clause": "75",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D052",
+  "kind": "between",
+  "question": "On 22 March 2014, what did section 143 (Removal or modification of unenforceable terms) of the Equality Act 2010 Part 10 say?",
+  "status": "ok",
+  "version": "2013-07-29",
+  "clause": "143",
+  "group": "Equality Act 2010 Part 10",
+  "split": "test"
+ },
+ {
+  "id": "D053",
+  "kind": "boundary",
+  "question": "On 20 August 2025, what did section 33 (Other definitions) of the Data Protection Act 2018 Part 3 say?",
+  "status": "ok",
+  "version": "2025-08-20",
+  "clause": "33",
+  "group": "Data Protection Act 2018 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D054",
+  "kind": "day before",
+  "question": "This happened 20 July 2009. Which rule in paragraph 54 (Post-acquisition benefits from shares) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7 covered it?",
+  "status": "ok",
+  "version": "2005-04-18",
+  "clause": "54",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D055",
+  "kind": "boundary",
+  "question": "What did paragraph 46 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7 (Conditional interests in shares) require as of 18 April 2005?",
+  "status": "ok",
+  "version": "2005-04-18",
+  "clause": "46",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D056",
+  "kind": "day before",
+  "question": "Tell me about section 183 (Exemptions from rail vehicle accessibility regulations) of the Equality Act 2010 Part 12. The date that matters is 5 April 2017.",
+  "status": "ok",
+  "version": "2012-01-16",
+  "clause": "183",
+  "group": "Equality Act 2010 Part 12",
+  "split": "test"
+ },
+ {
+  "id": "D057",
+  "kind": "numeric",
+  "question": "This happened 01/04/2024. Which rule in section 668 (Taxable maximum) of the Income Tax (Earnings and Pensions) Act 2003 Part 10 covered it?",
+  "status": "ask",
+  "version": null,
+  "clause": "668",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 10",
+  "split": "test"
+ },
+ {
+  "id": "D058",
+  "kind": "between",
+  "question": "This happened 30 October 2018. Which rule in paragraph 8 (Further provision in connection with paragraph 3(6) and (7)) of the Finance Act 2003 Schedule 4ZA Part 3 covered it?",
+  "status": "ok",
+  "version": "2018-03-15",
+  "clause": "8",
+  "group": "Finance Act 2003 Schedule 4ZA Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D059",
+  "kind": "day before",
+  "question": "Tell me about section 195 (Sport) of the Equality Act 2010 Part 14. The date that matters is 30 September 2012.",
+  "status": "ok",
+  "version": "2012-06-19",
+  "clause": "195",
+  "group": "Equality Act 2010 Part 14",
+  "split": "test"
+ },
+ {
+  "id": "D060",
+  "kind": "month",
+  "question": "Tell me about section 170 (Assistance dogs in private hire vehicles) of the Equality Act 2010 Part 12. The date that matters is June 2022.",
+  "status": "ask",
+  "version": null,
+  "clause": "170",
+  "group": "Equality Act 2010 Part 12",
+  "split": "test"
+ },
+ {
+  "id": "D061",
+  "kind": "between",
+  "question": "This happened 22 April 2010. Which rule in paragraph 35 (Time when scheme-related employment ends) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6 covered it?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "35",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D062",
+  "kind": "day before",
+  "question": "My case dates from 5 April 2026. What was the rule then in section 121 (Armed forces cases) of the Equality Act 2010 Part 9?",
+  "status": "ok",
+  "version": "2022-06-15",
+  "clause": "121",
+  "group": "Equality Act 2010 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D063",
+  "kind": "before first",
+  "question": "What did paragraph 12 of the Finance Act 2003 Schedule 10 Part 3 (Notice of enquiry) require as of 17 October 2001?",
+  "status": "refused",
+  "version": null,
+  "clause": "12",
+  "group": "Finance Act 2003 Schedule 10 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D064",
+  "kind": "month",
+  "question": "What did section 9 of the Equality Act 2010 Part 2 (Race) require as of June 2013?",
+  "status": "ask",
+  "version": null,
+  "clause": "9",
+  "group": "Equality Act 2010 Part 2",
+  "split": "test"
+ },
+ {
+  "id": "D065",
+  "kind": "between",
+  "question": "Tell me about paragraph 9 (Withdrawal of reconstruction or acquisition relief) of the Finance Act 2003 Schedule 7 Part 2. The date that matters is 11 June 2005.",
+  "status": "ok",
+  "version": "2003-07-10",
+  "clause": "9",
+  "group": "Finance Act 2003 Schedule 7 Part 2",
+  "split": "test"
+ },
+ {
+  "id": "D066",
+  "kind": "between",
+  "question": "What did paragraph 17 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4 (Requirements relating to shares that may be subject to share options: introduction) require as of 18 January 2013?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "17",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D067",
+  "kind": "day before",
+  "question": "My case dates from 5 April 2007. What was the rule then in section 197 (Exchange of information between tax authorities of member States) of the Finance Act 2003 Part 9?",
+  "status": "ok",
+  "version": "2002-11-27",
+  "clause": "197",
+  "group": "Finance Act 2003 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D068",
+  "kind": "before first",
+  "question": "My case dates from 4 October 2002. What was the rule then in section 125 (Abolition of stamp duty except on instruments relating to stock or marketable securities) of the Finance Act 2003 Part 5?",
+  "status": "refused",
+  "version": null,
+  "clause": "125",
+  "group": "Finance Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D069",
+  "kind": "boundary",
+  "question": "What did section 180 of the Finance Act 2003 Part 7 (Contributions to urban regeneration companies) require as of 1 April 2010?",
+  "status": "ok",
+  "version": "2010-04-01",
+  "clause": "180",
+  "group": "Finance Act 2003 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D070",
+  "kind": "day before",
+  "question": "Looking back to 31 March 2010, what was in paragraph 32 (Permitted restrictions: provision for forfeiture) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "32",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D071",
+  "kind": "month",
+  "question": "My case dates from July 2011. What was the rule then in section 716A (Priority rule for dividends etc. of UK resident companies etc.) of the Income Tax (Earnings and Pensions) Act 2003 Part 13?",
+  "status": "ask",
+  "version": null,
+  "clause": "716A",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 13",
+  "split": "test"
+ },
+ {
+  "id": "D072",
+  "kind": "between",
+  "question": "This happened 20 September 2012. Which rule in section 40 (Employees and applicants: harassment) of the Equality Act 2010 Part 5 covered it?",
+  "status": "ok",
+  "version": "2010-07-06",
+  "clause": "40",
+  "group": "Equality Act 2010 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D073",
+  "kind": "between",
+  "question": "My case dates from 18 May 2014. What was the rule then in paragraph 35 (Maximum annual award) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 5?",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "35",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D074",
+  "kind": "before first",
+  "question": "Looking back to 8 August 2008, what was in paragraph 3 (Jurisdiction) of the Equality Act 2010 Schedule 17 Part 2?",
+  "status": "refused",
+  "version": null,
+  "clause": "3",
+  "group": "Equality Act 2010 Schedule 17 Part 2",
+  "split": "test"
+ },
+ {
+  "id": "D075",
+  "kind": "month",
+  "question": "What did paragraph 28 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6 (Requirements as to price for acquisition of shares) require as of July 2013?",
+  "status": "ask",
+  "version": null,
+  "clause": "28",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D076",
+  "kind": "between",
+  "question": "My case dates from 4 March 2009. What was the rule then in section 408 (Exception for contributions to tax-exempt pension schemes) of the Income Tax (Earnings and Pensions) Act 2003 Part 6?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "408",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D077",
+  "kind": "boundary",
+  "question": "Looking back to 6 April 2014, what was in paragraph 52 (Application of money deducted in accumulation period) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 6?",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "52",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D078",
+  "kind": "day before",
+  "question": "This happened 16 July 2012. Which rule in section 658 (Amount charged to tax) of the Income Tax (Earnings and Pensions) Act 2003 Part 10 covered it?",
+  "status": "ok",
+  "version": "2003-04-06",
+  "clause": "658",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 10",
+  "split": "test"
+ },
+ {
+  "id": "D079",
+  "kind": "month",
+  "question": "My case dates from April 2014. What was the rule then in paragraph 65 (General requirements as to dividend shares) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 8?",
+  "status": "ask",
+  "version": null,
+  "clause": "65",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 2 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D080",
+  "kind": "numeric",
+  "question": "Tell me about section 139 (Reporting to Parliament) of the Data Protection Act 2018 Part 5. The date that matters is 09/02/2025.",
+  "status": "ask",
+  "version": null,
+  "clause": "139",
+  "group": "Data Protection Act 2018 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D081",
+  "kind": "between",
+  "question": "This happened 16 January 2016. Which rule in section 712 (Interpretation of this Part) of the Income Tax (Earnings and Pensions) Act 2003 Part 11 covered it?",
+  "status": "ok",
+  "version": "2011-07-19",
+  "clause": "712",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 11",
+  "split": "test"
+ },
+ {
+  "id": "D082",
+  "kind": "boundary",
+  "question": "Tell me about paragraph 50 (Consumer Credit Act 1974) of the Data Protection Act 2018 Schedule 20 Part 9. The date that matters is 31 December 2020.",
+  "status": "ok",
+  "version": "2020-12-31",
+  "clause": "50",
+  "group": "Data Protection Act 2018 Schedule 20 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D083",
+  "kind": "day before",
+  "question": "What did paragraph 19 of the Finance Act 2003 Schedule 15 Part 3 (Transfer of chargeable interest from a partnership: chargeable consideration including rent) require as of 18 March 2025?",
+  "status": "ok",
+  "version": "2014-07-17",
+  "clause": "19",
+  "group": "Finance Act 2003 Schedule 15 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D084",
+  "kind": "before first",
+  "question": "Looking back to 27 January 2018, what was in paragraph 50 (Consumer Credit Act 1974) of the Data Protection Act 2018 Schedule 20 Part 9?",
+  "status": "refused",
+  "version": null,
+  "clause": "50",
+  "group": "Data Protection Act 2018 Schedule 20 Part 9",
+  "split": "test"
+ },
+ {
+  "id": "D085",
+  "kind": "numeric",
+  "question": "Looking back to 01/04/2010, what was in paragraph 33 (Power to require information) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 8?",
+  "status": "ask",
+  "version": null,
+  "clause": "33",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D086",
+  "kind": "boundary",
+  "question": "This happened 25 June 2013. Which rule in section 9 (Race) of the Equality Act 2010 Part 2 covered it?",
+  "status": "ok",
+  "version": "2013-06-25",
+  "clause": "9",
+  "group": "Equality Act 2010 Part 2",
+  "split": "test"
+ },
+ {
+  "id": "D087",
+  "kind": "day before",
+  "question": "Looking back to 15 November 2017, what was in section 560 (Meaning of “qualifying insurance contract”) of the Income Tax (Earnings and Pensions) Act 2003 Part 8?",
+  "status": "ok",
+  "version": "2009-07-21",
+  "clause": "560",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D088",
+  "kind": "before first",
+  "question": "I signed the papers on 16 September 2009. What did section 85 (Pupils: admission and treatment, etc.) of the Equality Act 2010 Part 6 say at that time?",
+  "status": "refused",
+  "version": null,
+  "clause": "85",
+  "group": "Equality Act 2010 Part 6",
+  "split": "test"
+ },
+ {
+  "id": "D089",
+  "kind": "month",
+  "question": "In July 2008, what did section 345 (Decisions of the Inland Revenue under section 344) of the Income Tax (Earnings and Pensions) Act 2003 Part 5 say?",
+  "status": "ask",
+  "version": null,
+  "clause": "345",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D090",
+  "kind": "boundary",
+  "question": "What did paragraph 19 of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4 (Requirements as to listing) require as of 1 October 2014?",
+  "status": "ok",
+  "version": "2014-10-01",
+  "clause": "19",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D091",
+  "kind": "day before",
+  "question": "My case dates from 5 April 2026. What was the rule then in paragraph 12 (The gross assets requirement) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3?",
+  "status": "ok",
+  "version": "2010-04-01",
+  "clause": "12",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 3",
+  "split": "test"
+ },
+ {
+  "id": "D092",
+  "kind": "between",
+  "question": "Looking back to 17 August 2019, what was in section 365 (Deductions where employment-related benefit provided) of the Income Tax (Earnings and Pensions) Act 2003 Part 5?",
+  "status": "ok",
+  "version": "2013-07-17",
+  "clause": "365",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D093",
+  "kind": "between",
+  "question": "What did section 186 of the Data Protection Act 2018 Part 7 (Data subject's rights and other prohibitions and restrictions) require as of 17 April 2025?",
+  "status": "ok",
+  "version": "2024-12-13",
+  "clause": "186",
+  "group": "Data Protection Act 2018 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D094",
+  "kind": "day before",
+  "question": "Tell me about paragraph 30 (Material interest: options and interests in SIPs) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 4. The date that matters is 18 March 2020.",
+  "status": "ok",
+  "version": "2010-04-01",
+  "clause": "30",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D095",
+  "kind": "between",
+  "question": "Looking back to 3 October 2013, what was in paragraph 17 (Requirements relating to shares that may be subject to share options: introduction) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4?",
+  "status": "ok",
+  "version": "2013-07-17",
+  "clause": "17",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 3 Part 4",
+  "split": "test"
+ },
+ {
+  "id": "D096",
+  "kind": "day before",
+  "question": "This happened 25 June 2020. Which rule in paragraph 25A (Exercise of options: company events) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 5 covered it?",
+  "status": "ok",
+  "version": "2016-09-15",
+  "clause": "25A",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 5",
+  "split": "test"
+ },
+ {
+  "id": "D097",
+  "kind": "month",
+  "question": "My case dates from April 2014. What was the rule then in paragraph 53 (Compliance with time limits) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8?",
+  "status": "ask",
+  "version": null,
+  "clause": "53",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D098",
+  "kind": "between",
+  "question": "I signed the papers on 9 November 2003. What did paragraph 75 (Approved CSOP schemes) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7 say at that time?",
+  "status": "ok",
+  "version": "2003-07-10",
+  "clause": "75",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 7 Part 7",
+  "split": "test"
+ },
+ {
+  "id": "D099",
+  "kind": "boundary",
+  "question": "My case dates from 6 April 2014. What was the rule then in paragraph 53 (Compliance with time limits) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8?",
+  "status": "ok",
+  "version": "2014-04-06",
+  "clause": "53",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 5 Part 8",
+  "split": "test"
+ },
+ {
+  "id": "D100",
+  "kind": "before first",
+  "question": "Tell me about paragraph 10 (Meaning of “material interest”) of the Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 3. The date that matters is 28 September 2001.",
+  "status": "refused",
+  "version": null,
+  "clause": "10",
+  "group": "Income Tax (Earnings and Pensions) Act 2003 Schedule 4 Part 3",
+  "split": "test"
+ }
+]
