@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Downloaded public data and your own documents
+data/
+# Trained weights are too large for git
+models/
+transcripts/
+.env*
+.streamlit/secrets.toml
