@@ -91,7 +91,9 @@ def passages(old, new, context=30, limit=1500):
     return out
 
 
-DEFINED = re.compile(r"[\"“'‘]([^\"”'’\n]{2,60})[\"”'’]\s*(?:,[^.\n]{0,80},\s*)?(?:means|has the meaning|includes|is defined as|refers to)\b", re.I)
+DEFINED = re.compile(r"[\"“]([^\"”\n]{2,60})[\"”]\s*(?:,[^.\n]{0,80},\s*)?(?:means|has the (?:same )?meaning|includes?|is|are|refers? to|starts?|begins?|runs?|covers?)\b"
+                     r"|\((?:the |an? |our |your |each,? an? |together,? )?[\"“]([^\"”\n]{2,60})[\"”]\)"
+                     r"|‘([^’\n]{2,60})’\s*(?:means|has the meaning|includes)\b", re.I)
 
 
 def definitions(text):
@@ -104,7 +106,7 @@ def definitions(text):
                 if DEFINED.search(nxt) or not re.match(r"^\s*(\([a-z]+\)|[-•*]|and\b|or\b)", nxt):
                     break
                 body.append(nxt)
-            out[m[1].strip().lower()] = "\n".join(body)
+            out[(m[1] or m[2] or m[3]).strip().lower()] = "\n".join(body)
     return out
 
 
