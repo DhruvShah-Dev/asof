@@ -1,0 +1,30 @@
+{"id": "P02-3", "reason": "Candidate says no, with a two-hour daily maximum, matching the reference.", "correct": true}
+{"id": "P01-1", "reason": "Candidate never states she is allowed in; it says it could not answer.", "correct": false}
+{"id": "P02-2", "reason": "Candidate says no charge; reference says 40p charge for two days late.", "correct": false}
+{"id": "P01-3", "reason": "Matches reference: yes, still there, since items are kept 28 days before donation.", "correct": true}
+{"id": "P01-2", "reason": "Candidate says session is not lost; reference says it is deducted due to insufficient notice.", "correct": false}
+{"id": "P02-1", "reason": "Says no, because New Titles novel is a Short Loan Item exceeding the four maximum already held.", "correct": true}
+{"id": "P03-1", "reason": "Candidate says no, over £40 required prior written line manager approval, matching the reference.", "correct": true}
+{"id": "P04-1", "reason": "States must notify manager by 09:00, within core hours 09:30–16:00; omits calendar but question only asks whether to tell.", "correct": true}
+{"id": "P03-2", "reason": "Candidate says yes, within the £75 limit including VAT and delivery; log requirement wasn't asked.", "correct": true}
+{"id": "P04-3", "reason": "Says not allowed, with 10:00–15:00 reachable window and meetings rule, matching the reference.", "correct": true}
+{"id": "P05-1", "reason": "Matches: valid caring-responsibility reason, student portal, supporting evidence, within five working days of exam.", "correct": true}
+{"id": "P05-2", "reason": "£10 each for three copies implies £30 total, matching the reference's amount and rate.", "correct": true}
+{"id": "P03-3", "reason": "Gives the rule (until next order, first Monday monthly) but never states the date, 6 October 2025.", "correct": false}
+{"id": "P06-1", "reason": "Matches: no extra day charged, as 45 minutes falls within the 59-minute grace period.", "correct": true}
+{"id": "P05-3", "reason": "Matches: yes, counts as Formal Examination, smart watch within reach prohibited, reported to Academic Integrity Officer.", "correct": true}
+{"id": "P06-2", "reason": "Matches: extra day's rental owed, 40 minutes late exceeds the 29-minute grace period.", "correct": true}
+{"id": "P06-3", "reason": "Matches: responsible, Rental Period lasts until staff check-in, liability up to £1,200 excess.", "correct": true}
+{"id": "P07-1", "reason": "Candidate says No; reference says Yes, sister is an Occupant exceeding the two-person limit.", "correct": false}
+{"id": "P04-2", "reason": "Files conclusion matches, but it falsely claims Leeds is outside the UK, adding wrong HR Director consent conditions.", "correct": false}
+{"id": "P07-3", "reason": "Candidate says the room will not be open at 10:30 p.m.; reference says it will.", "correct": false}
+{"id": "P07-2", "reason": "Candidate states 30 hours was insufficient because 48 hours' written notice is required, matching reference.", "correct": true}
+{"id": "P08-1", "reason": "Matches reference: not a member since only individual membership counts; correct price £450.", "correct": true}
+{"id": "P09-1", "reason": "Same conclusion: line manager approves from team budget, below £5,000 threshold, no Finance Director needed.", "correct": true}
+{"id": "P08-3", "reason": "Candidate gives neither the 31 March 2027 deadline nor the £270 refund.", "correct": false}
+{"id": "P09-3", "reason": "Says not early enough with the 60-day rule, matching the key answer; omitted date and consequence are secondary.", "correct": true}
+{"id": "P08-2", "reason": "Says yes via corporate membership, but omits £65 and non-refundability; question only asks eligibility; adds wrong date confusion.", "correct": false}
+{"id": "P09-2", "reason": "Candidate gives no deadline; it omits the six weeks and 21 October 2025.", "correct": false}
+{"id": "P10-1", "reason": "Candidate says yes, within the 30-day period from noticing the fault, matching the reference.", "correct": true}
+{"id": "P10-3", "reason": "Candidate gives no expiry date (14 July 2028) or that replacement doesn't restart warranty.", "correct": false}
+{"id": "P10-2", "reason": "Candidate says claim can be declined: form due within 14 days, submitted late without excusing circumstances.", "correct": true}

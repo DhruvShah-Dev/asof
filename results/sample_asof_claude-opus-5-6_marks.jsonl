@@ -93,3 +93,8 @@
 {"id": "L252", "reason": "Candidate gives the same introduction version, 2014-04-06, for paragraph 21A.", "correct": true}
 {"id": "L531", "reason": "Candidate says it cannot tell; reference gives the version dated 2021-11-20.", "correct": false}
 {"id": "L041", "reason": "Candidate gives the same version date, 2019-07-23, for inserting the 2019 Act reference.", "correct": true}
+{"id": "L457", "reason": "All reference duties included; extra mobility-aids duty and detail are consistent with the current amended provision.", "correct": true}
+{"id": "L542", "reason": "Covers A, B and C as in reference; extra BA, BB and exclusion detail matches the quoted version.", "correct": true}
+{"id": "L062", "reason": "Mandatory ballot, single relief condition, and council taxpayer reasonableness test for billing authority all correctly stated.", "correct": true}
+{"id": "L028", "reason": "Matches claim requirement, own or employer payment conditions, and sections 556–557 limits.", "correct": true}
+{"id": "L105", "reason": "Covers A, B and C as referenced; added BA, BB and exception are compatible extras from the amended version.", "correct": true}

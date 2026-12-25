@@ -105,7 +105,8 @@ def show_answer(r):
     for n in r["notes"]:
         st.caption(n)
     if r["status"] == "answered":
-        st.caption("Based only on the versions you added. A version you did not add could change this answer. This is not legal advice.")
+        st.caption("The quoted text and dates are exact. The explanation is written by a small AI model and can be wrong, so check it against the quote. "
+                   "Based only on the versions you added. This is not legal advice.")
 
 
 def prepare(store):
