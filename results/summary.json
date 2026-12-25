@@ -646,7 +646,77 @@
     ]
    }
   },
-  "test_repeat": {}
+  "test_repeat": {
+   "asof-fixed": {
+    "right": 360,
+    "n": 463,
+    "percent": 77.8,
+    "range95": [
+     73.7,
+     81.3
+    ],
+    "by_kind": {
+     "content": {
+      "right": 60,
+      "n": 77,
+      "percent": 77.9,
+      "range95": [
+       67.5,
+       85.7
+      ]
+     },
+     "content at a date": {
+      "right": 81,
+      "n": 89,
+      "percent": 91.0,
+      "range95": [
+       83.3,
+       95.4
+      ]
+     },
+     "content, complex": {
+      "right": 45,
+      "n": 79,
+      "percent": 57.0,
+      "range95": [
+       46.0,
+       67.3
+      ]
+     },
+     "version list": {
+      "right": 75,
+      "n": 75,
+      "percent": 100.0,
+      "range95": [
+       95.1,
+       100.0
+      ]
+     },
+     "what changed": {
+      "right": 47,
+      "n": 74,
+      "percent": 63.5,
+      "range95": [
+       52.1,
+       73.6
+      ]
+     },
+     "when changed": {
+      "right": 52,
+      "n": 69,
+      "percent": 75.4,
+      "range95": [
+       64.0,
+       84.0
+      ]
+     }
+    },
+    "median_seconds": 6.6,
+    "said_cannot_tell": 21,
+    "wrong_but_admitted": 21,
+    "no_result": 0
+   }
+  }
  },
  "dev": {
   "asof": {

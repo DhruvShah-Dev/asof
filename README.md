@@ -42,7 +42,7 @@ I kept the scores above as they were, fixed the cause in code, and tested the fi
 
 The date test checks that the right version was used, or that AsOf rightly asked or refused. It does not check the explanation. For 10 of the 100, AsOf only quoted the clause because it could not explain it reliably. The two columns use different questions, so small differences between them may be chance.
 
-REPEAT_LINE
+I also ran the 463 questions again with the fix, to make sure nothing else broke. The score was the same: 360. That run is only a safety check, because I had already seen the first results.
 
 ## What it does not do well
 

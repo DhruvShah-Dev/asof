@@ -122,7 +122,8 @@ st.write("Find out which version of a rule applied on a date, and what has chang
 mode = st.segmented_control("Documents", ["Example", "My documents"], default="Example", label_visibility="collapsed") or "Example"
 store = shared("example" if mode == "Example" else "library")
 if mode == "Example" and not store.documents():
-    add_example(store, labeller())
+    with st.spinner("Getting the example ready. The first start can take a minute or two…"):
+        add_example(store, labeller())
 
 problem = ready()
 if problem:
