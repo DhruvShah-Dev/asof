@@ -19,6 +19,24 @@ def clause_refs(text):
     return list(dict.fromkeys(x.upper() for x in CLAUSE_REF.findall(text)))
 
 
+def sub_ref(text, number):
+    """The sub-paragraph asked about: '(3)' for 'paragraph 27(3)(a)'. Empty if the question names the whole clause."""
+    m = re.search(rf"(?<![\w.]){re.escape(number)}\s*\((\w{{1,4}})\)", text, re.I) if number else None
+    return m[1] if m else ""
+
+
+def sub_block(text, sub):
+    """The lines of one sub-paragraph, such as everything under (3)."""
+    out, on, digit = [], False, sub[:1].isdigit()
+    for line in text.split("\n"):
+        m = re.match(r"^\((\w{1,4})\)", line)
+        if m and (m[1][0].isdigit() or not digit):
+            on = m[1].lower() == sub.lower()
+        if on:
+            out.append(line)
+    return "\n".join(out)
+
+
 def words(text):
     return [w for w in re.findall(r"[a-z0-9]+", text.lower()) if w not in STOP]
 
@@ -96,6 +114,24 @@ def search(store, vec, text, version_ids, refs=(), k=12):
             if r["number"] and r["number"].upper() in refs:
                 s[r["id"]] += 0.05
     out = [by[i] for i, _ in s.most_common(k)]
+    return out
+
+
+def whole_clauses(store, hits, budget=15000, longest=5000):
+    """Swap the fragments that matched for the whole clause they came from, best first, until the space runs out."""
+    out, seen, used = [], set(), 0
+    for h in hits:
+        if h["clause_id"] in seen:
+            continue
+        full = store.one("select text from clauses where id=?", h["clause_id"])["text"]
+        if len(full) <= longest:
+            seen.add(h["clause_id"])
+        else:
+            full = h["text"]
+        if used + len(full) > budget and out:
+            continue
+        used += len(full)
+        out.append({**h, "text": full})
     return out
 
 

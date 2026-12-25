@@ -1,9 +1,9 @@
 """Build answers from stored text. Every quote is copied from the database, so it cannot be invented."""
 import re
 
-from .changes import hunks, norm, word_diff
+from .changes import norm, passages, word_diff
 from .dates import nice
-from .retrieve import focus
+from .retrieve import focus, sub_block, words
 
 
 def refuse(message, status="refused"):
@@ -182,21 +182,55 @@ def describe_step(c):
     return f"{when}, {where}: " + ("; ".join(bits) + more if bits else "the heading changed") + "."
 
 
-def change_text(c, question, a, b):
-    """One change as text for the model: the edited passages with some context on both sides."""
+def fact(c, b):
+    cl = c["new"] or c["old"]
+    name = f"Clause {cl['number']}" if cl["number"] else f"“{cl['heading']}”"
+    return f"{name} was {'added in' if c['kind'] == 'added' else 'removed (omitted) in'} {b['label']}."
+
+
+def earlier(store, qs):
+    """If the quoted words were different in an older version, say what they were."""
+    out = []
+    for q in qs[:3]:
+        cur = q["clause_id"]
+        while cur and len(out) < 2:
+            c = store.one("select x.*, a.label from_label, b.label to_label, b.effective_from to_date from changes x join versions a on a.id=x.from_version join versions b on b.id=x.to_version where x.new_clause=? and x.kind!='indirect'", cur)
+            if c is None:
+                me = store.one("select l.*, v.doc_id, v.effective_from from clauses l join versions v on v.id=l.version_id where l.id=?", cur)
+                prev = [v for v in store.versions(me["doc_id"]) if v["effective_from"] and v["effective_from"] < me["effective_from"]]
+                same = store.one("select id from clauses where version_id=? and number=? and heading=? and text=?", prev[-1]["id"], me["number"], me["heading"], me["text"]) if prev else None
+                cur = same and same["id"]
+                continue
+            old = store.one("select text from clauses where id=?", c["old_clause"]) if c["old_clause"] else None
+            if old and c["kind"] == "modified":
+                new = store.one("select text from clauses where id=?", cur)["text"]
+                touched = [(short(x, 200), short(y, 200)) for x, y in readable_edits(old["text"], new) if x and y and any(y in line for line in q["text"].split("\n"))]
+                out += [f"Before {nice(c['to_date'])}, clause {q['number']} said “{x}” where it now says “{y}”." for x, y in touched[:2]]
+            cur = c["old_clause"]
+    return " " + " ".join(out[:2]) if out else ""
+
+
+def change_text(c, question, a, b, sub=""):
+    """One change as text for the model: the sub-paragraph asked about in full, or the edited passages with context."""
+    if sub:
+        x, y = (sub_block(t, sub) if t else "" for t in (c["old"] and c["old"]["text"], c["new"] and c["new"]["text"]))
+        if norm(x) != norm(y):
+            return f"Earlier, {a['label']}:\n{focus(x, question, 2500) or '(nothing)'}\nLater, {b['label']}:\n{focus(y, question, 2500) or '(nothing: removed)'}"
     if c["kind"] == "added":
-        return f"Not in {a['label']}. New in {b['label']}:\n{focus(c['added'], question, 1500)}"
+        return f"Not in {a['label']}. New in {b['label']}:\n{focus(c['added'], question, 2500)}"
     if c["kind"] == "removed":
-        return f"In {a['label']}:\n{focus(c['removed'], question, 1500)}\nRemoved in {b['label']}."
+        return f"In {a['label']}:\n{focus(c['removed'], question, 2500)}\nRemoved in {b['label']}."
     if c["kind"] == "indirect":
         return c["reason"]
-    hs = hunks(c["old"]["text"], c["new"]["text"], 25)
-    old = "\n".join(f"… {h['before']}{h['old']}{h['after']} …" for h in hs)
-    new = "\n".join(f"… {h['before']}{h['new']}{h['after']} …" for h in hs)
-    ins = [h["new"].strip() for h in hs if h["new"].strip()]
-    dele = [h["old"].strip() for h in hs if h["old"].strip()]
-    return (f"Earlier, {a['label']}:\n{focus(old, question, 1300)}\nLater, {b['label']}:\n{focus(new, question, 1300)}\n"
-            f"Words removed: {focus(' … '.join(dele), question, 500) or 'none'}\nWords added: {focus(' … '.join(ins), question, 500) or 'none'}")
+    ps = passages(c["old"]["text"], c["new"]["text"])
+    q = set(words(question))
+    ps.sort(key=lambda p: -len(q & set(words(p[0] + " " + p[1]))))
+    out = ""
+    for x, y in ps:
+        if out and len(out) + len(x) + len(y) > 4500:
+            break
+        out += f"Earlier, {a['label']}:\n{focus(x, question, 2500)}\nLater, {b['label']}:\n{focus(y, question, 2500)}\n"
+    return out
 
 
 def list_versions(store, docs):

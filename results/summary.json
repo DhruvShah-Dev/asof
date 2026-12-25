@@ -1,0 +1,34 @@
+{
+ "judge_check": {
+  "agree": {
+   "right": 289,
+   "n": 306,
+   "percent": 94.4,
+   "range95": [
+    91.3,
+    96.5
+   ]
+  },
+  "right_accepted": {
+   "right": 232,
+   "n": 243,
+   "percent": 95.5,
+   "range95": [
+    92.1,
+    97.5
+   ]
+  },
+  "wrong_rejected": {
+   "right": 57,
+   "n": 63,
+   "percent": 90.5,
+   "range95": [
+    80.7,
+    95.6
+   ]
+  }
+ },
+ "test": {},
+ "sample": {},
+ "dates": {}
+}

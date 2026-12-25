@@ -112,3 +112,12 @@ def test_deleting_a_document_removes_its_words(tmp_path):
     s.delete_document(s.documents()[0]["id"])
     s.db.close()
     assert all(b"Standard fare" not in p.read_bytes() for p in tmp_path.iterdir())
+
+
+def test_passages_keep_every_edit_and_do_not_repeat_text():
+    from asof.changes import passages
+    mid = " ".join(f"w{i}" for i in range(100))
+    old, new = f"Pay £5 now. {mid} Refund in 14 days.", f"Pay £6 now. {mid} Refund in 21 days."
+    (a, b), = passages(old, new)
+    assert "£5" in a and "14 days" in a and "£6" in b and "21 days" in b and "w50" not in a and a.count("w3 ") == 1
+    assert passages("Same text.", "Same text.") == []

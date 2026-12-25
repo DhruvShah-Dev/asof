@@ -133,11 +133,12 @@ def _legislation(text):
             t = rest
         if cur is None:
             start("", heads[max(heads)] if heads else "")
-        cur["text"].append(re.sub(rf"{EXTENT}$", "", t).strip())
+        t = re.sub(r"(?:\s*[.…]){4,}", " (omitted)", re.sub(rf"{EXTENT}$", "", t)).strip()
+        cur["text"].append(t)
     res = []
     for c in out:
         body_ = "\n".join(x for x in c["text"] if x)
-        if re.fullmatch(r"[\s.…\-UK]*", body_):
+        if re.fullmatch(r"[\s.…\-UK]*(\(omitted\))?", body_):
             body_ = ""
         if body_ or c["number"]:
             res.append(Clause(c["number"], c["heading"], c["path"], body_ or OMITTED, "\n".join(c["notes"])))

@@ -4,6 +4,7 @@ import os
 import shutil
 import subprocess
 import tempfile
+import time
 from functools import lru_cache
 from pathlib import Path
 
@@ -16,7 +17,7 @@ CTX = 8192
 @lru_cache
 def chat(model):
     from langchain_ollama import ChatOllama
-    return ChatOllama(model=model, base_url=HOST, temperature=0, seed=1, num_ctx=CTX, num_predict=900, keep_alive="30m",
+    return ChatOllama(model=model, base_url=HOST, temperature=0, seed=1, num_ctx=CTX, num_predict=1500, keep_alive="30m",
                       **({"reasoning": False} if model.startswith("qwen3") else {}))
 
 
@@ -40,7 +41,13 @@ def embedder():
 
 
 def embed_documents(texts):
-    return embedder().embed_documents(texts)
+    for attempt in range(4):
+        try:
+            return embedder().embed_documents(texts)
+        except Exception:  # noqa: BLE001  the local server sometimes restarts a model when memory is tight
+            if attempt == 3:
+                raise
+            time.sleep(5 * (attempt + 1))
 
 
 def embed_query(text):
@@ -62,7 +69,7 @@ def fill_vectors(store, batch=64, progress=None):
 
 def strict(s):
     if isinstance(s, dict):
-        s = {k: strict(v) for k, v in s.items()}
+        s = {k: strict(v) for k, v in s.items() if k != "maxItems"}
         if s.get("type") == "object":
             s["additionalProperties"] = False
     return [strict(x) for x in s] if isinstance(s, list) else s

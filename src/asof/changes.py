@@ -58,6 +58,39 @@ def hunks(old, new, context=CONTEXT):
     return out
 
 
+def passages(old, new, context=30, limit=1500):
+    """The edits as (before, after) passages: unchanged words far from any edit become "…", and long texts are cut between edits."""
+    d = [(op == "equal" or norm(x) == norm(y), x, y) for op, x, y in word_diff(old, new)]
+    if all(same for same, _, _ in d):
+        return []
+    out, a, b, edited = [], "", "", False
+
+    def close():
+        nonlocal a, b, edited
+        if edited:
+            out.append((a.strip(), b.strip()))
+        a, b, edited = "", "", False
+
+    for i, (same, x, y) in enumerate(d):
+        if not same:
+            a, b, edited = a + x, b + y, True
+            continue
+        w = x.split(" ")
+        first, last = i == 0, i == len(d) - 1
+        if len(w) <= (1 if first or last else 2) * context:
+            a, b = a + x, b + y
+            continue
+        head, tail = "" if first else " ".join(w[:context]) + " …", "" if last else "… " + " ".join(w[-context:])
+        a, b = a + head, b + head
+        if max(len(a), len(b)) > limit * 0.6:
+            close()
+        elif not first and not last:
+            a, b = a + " ", b + " "
+        a, b = a + tail, b + tail
+    close()
+    return out
+
+
 DEFINED = re.compile(r"[\"“'‘]([^\"”'’\n]{2,60})[\"”'’]\s*(?:,[^.\n]{0,80},\s*)?(?:means|has the meaning|includes|is defined as|refers to)\b", re.I)
 
 

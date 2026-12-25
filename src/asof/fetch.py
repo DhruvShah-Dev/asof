@@ -20,8 +20,8 @@ def get(url):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "python"}), timeout=60) as r:
                 return r.read()
-        except OSError:
-            if attempt == 3:
+        except OSError as e:
+            if attempt == 3 or getattr(e, "code", 0) in (404, 429):
                 raise
 
 

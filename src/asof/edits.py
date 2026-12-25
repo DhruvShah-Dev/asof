@@ -11,12 +11,13 @@ import subprocess
 import sys
 import threading
 import time
+import urllib.error
 import xml.etree.ElementTree as ET
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 
 from . import DATA, ROOT
-from .changes import compare, hunks, norm
+from .changes import compare, hunks, norm, passages
 from .fetch import get
 from .parse import parse
 
@@ -29,19 +30,29 @@ TRAIN = {"Employment Rights Act 1996": "ukpga/1996/18", "Housing Act 2004": "ukp
          "Financial Services and Markets Act 2000": "ukpga/2000/8", "Education Act 1996": "ukpga/1996/56"}
 TEST = {"Consumer Rights Act 2015": "ukpga/2015/15", "National Minimum Wage Act 1998": "ukpga/1998/39", "Care Act 2014": "ukpga/2014/23", "Landlord and Tenant Act 1985": "ukpga/1985/70",
         "Working Time Regulations 1998": "uksi/1998/1833", "Children Act 1989": "ukpga/1989/41"}
-POLICY_TEST = ("dmca", "sponsors", "subprocessors", "username", "trademark", "corporate")
+POLICY_TEST = ("dmca", "sponsors", "subprocessors", "username", "trademark")
 SKIP = {"Metadata", "Commentaries", "CommentaryRef", "Contents", "Versions", "Resources", "Footnotes"}
 _gate, _next = threading.Lock(), [0.0]
 
 
 def polite(url):
-    """At most about eight requests a second, well under the site's limit."""
+    """About two requests a second. If the site says to slow down, wait as long as it asks."""
     with _gate:
         wait = _next[0] - time.time()
-        _next[0] = max(time.time(), _next[0]) + 0.13
+        _next[0] = max(time.time(), _next[0]) + 0.5
     if wait > 0:
         time.sleep(wait)
-    return get(url)
+    for _ in range(5):
+        try:
+            return get(url)
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+            pause = int(e.headers.get("Retry-After") or 60)
+            with _gate:
+                _next[0] = max(_next[0], time.time() + pause)
+            time.sleep(pause)
+    raise OSError("The site is still asking us to slow down.")
 
 
 def xml_text(raw):
@@ -92,7 +103,7 @@ def section(act, path, uri):
             for a, b in zip(texts, texts[1:]) if a[1] and b[1] and norm(a[1]) != norm(b[1])]
 
 
-def law(per_act=45):
+def law(per_act=28):
     path = OUT / "law.jsonl"
     done = {json.loads(x)["doc"] for x in path.read_text(encoding="utf-8").splitlines()} if path.exists() else set()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -135,38 +146,54 @@ def policy(repo):
                         rows.append({"doc": "GitHub " + f.rsplit("/", 1)[-1][:-3], "clause": c["new"]["heading"] or c["new"]["number"], "from": "", "to": day,
                                      "old": c["old"]["text"], "new": c["new"]["text"], "source": f"https://github.com/github/site-policy/commit/{sha}"})
             last = cur
+    OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "policy.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8", newline="\n")
     print(len(files), "files,", len(rows), "edits")
 
 
-def passage(old, new, context=30, limit=1500):
-    """The edited parts with context on both sides, short enough to read or classify. None if the edit is too big to show whole."""
-    hs = hunks(old, new, context)
-    a = " … ".join((h["before"] + h["old"] + h["after"]).strip() for h in hs)
-    b = " … ".join((h["before"] + h["new"] + h["after"]).strip() for h in hs)
-    return (a, b) if hs and len(a) <= limit and len(b) <= limit else None
+def passage(old, new, limit=1500):
+    """The edited parts with context, short enough to read or classify. None if the edit is too big to show in one piece."""
+    p = passages(old, new)
+    return p[0] if len(p) == 1 and max(map(len, p[0])) <= limit else None
+
+
+def _prepare(r):
+    if len(r["old"]) + len(r["new"]) > 40000 or re.search(r"(\. ){5}", r["new"] + r["old"]):
+        return None
+    p, hs = passage(r["old"], r["new"]), hunks(r["old"], r["new"])
+    if not p or "](" in "".join(p):
+        return None
+    law_ = r["source"].startswith(SITE)
+    test = r["doc"] in TEST if law_ else any(w in r["doc"].lower() for w in POLICY_TEST)
+    return {"id": "", "kind": "law" if law_ else "policy", "split": "test" if test else "train", **{k: r[k] for k in ("doc", "clause", "from", "to", "source")}, "old": p[0], "new": p[1],
+            "key": " | ".join(norm(h["old"].lower()) + ">" + norm(h["new"].lower()) for h in hs)}
 
 
 def build():
     rows = [json.loads(x) for n in ("law", "policy") for x in (OUT / f"{n}.jsonl").read_text(encoding="utf-8").splitlines()]
     random.Random(3).shuffle(rows)
+    with ProcessPoolExecutor(5) as ex:
+        rows = [r for r in ex.map(_prepare, rows, chunksize=20) if r]
+    in_test = {r["key"] for r in rows if r["split"] == "test"}
     seen, per, keep = Counter(), Counter(), []
     for r in rows:
-        p = passage(r["old"], r["new"])
-        if not p or re.search(r"(\. ){5}", r["new"] + r["old"]) or "](" in "".join(p):
-            continue
-        key = " | ".join(norm(h["old"].lower()) + ">" + norm(h["new"].lower()) for h in hunks(r["old"], r["new"]))
-        seen[key] += 1
+        seen[r["key"]] += 1
         per[r["doc"]] += 1
-        if seen[key] > 2 or per[r["doc"]] > 160:  # the same amendment often repeats across many sections
+        limit = 1 if r["split"] == "test" else 2  # the same amendment often repeats across many sections
+        if seen[r["key"]] > limit or per[r["doc"]] > 160 or (r["split"] == "train" and r["key"] in in_test):
             continue
-        law_ = r["source"].startswith(SITE)
-        test = r["doc"] in TEST if law_ else any(w in r["doc"].lower() for w in POLICY_TEST)
-        keep.append({"id": "", "kind": "law" if law_ else "policy", "split": "test" if test else "train", **{k: r[k] for k in ("doc", "clause", "from", "to", "source")}, "old": p[0], "new": p[1]})
+        keep.append(r)
     for i, r in enumerate(keep, 1):
         r["id"] = f"E{i:04d}"
+        del r["key"]
     (OUT / "pairs.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in keep), encoding="utf-8", newline="\n")
     print(Counter((r["split"], r["kind"]) for r in keep))
+    test = {k: [r for r in keep if r["split"] == "test" and r["kind"] == k] for k in ("law", "policy")}
+    n = min(100, len(test["policy"]))
+    pick = random.Random(4).sample(test["policy"], n) + random.Random(4).sample(test["law"], min(200 - n, len(test["law"])))
+    random.Random(5).shuffle(pick)
+    (ROOT / "labels" / "to_label.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in pick), encoding="utf-8", newline="\n")
+    print(len(pick), "pairs to label by hand")
 
 
 if __name__ == "__main__":
