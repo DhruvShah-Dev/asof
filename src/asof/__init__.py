@@ -8,3 +8,4 @@ DATA = Path(os.environ.get("ASOF_DATA", ROOT / "data"))
 # Nothing about a user's documents may be sent to a tracing service.
 for _k in ("LANGSMITH_TRACING", "LANGCHAIN_TRACING_V2", "LANGCHAIN_TRACING"):
     os.environ[_k] = "false"
+os.environ["USE_HUB_KERNELS"] = "NO"  # transformers would otherwise download extra code when it loads a model

@@ -1,0 +1,33 @@
+{
+ "train_real": 1224,
+ "train_made_up": 700,
+ "cutoffs": {
+  "temperature": 3.2999999999999994,
+  "low": 0.25,
+  "high": 0.62
+ },
+ "dev": {
+  "n": 250,
+  "accuracy": 0.868,
+  "macro_f1": 0.8639758618984024,
+  "rule_changes_called_wording": 0.12751677852348994,
+  "wording_called_rule_change": 0.13861386138613863,
+  "not_sure": 0.0
+ },
+ "dev_with_not_sure": {
+  "n": 250,
+  "accuracy": 0.808,
+  "macro_f1": 0.8538920096297146,
+  "rule_changes_called_wording": 0.04697986577181208,
+  "wording_called_rule_change": 0.09900990099009901,
+  "not_sure": 0.124
+ },
+ "dev_rules": {
+  "n": 250,
+  "accuracy": 0.744,
+  "macro_f1": 0.7114205324291176,
+  "rule_changes_called_wording": 0.09395973154362416,
+  "wording_called_rule_change": 0.49504950495049505,
+  "not_sure": 0.0
+ }
+}

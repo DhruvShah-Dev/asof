@@ -11,8 +11,8 @@ MAX_LEN = 512
 
 class Classifier:
     def __init__(self, path, device="cpu"):
-        self.tok = AutoTokenizer.from_pretrained(path)
-        self.net = AutoModelForSequenceClassification.from_pretrained(path, attn_implementation="sdpa").to(device).eval()
+        self.tok = AutoTokenizer.from_pretrained(path, local_files_only=True)
+        self.net = AutoModelForSequenceClassification.from_pretrained(path, attn_implementation="sdpa", local_files_only=True).to(device).eval()
         self.device, self.cfg = device, json.loads((path / "asof.json").read_text())
 
     @torch.inference_mode()

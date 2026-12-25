@@ -1,0 +1,84 @@
+{"id": "L505", "reason": "Candidate says it cannot tell, while the reference gives the date 2022-05-05.", "correct": false}
+{"id": "L123", "reason": "Candidate says it cannot tell; reference states paragraph 38(2) was omitted.", "correct": false}
+{"id": "L407", "reason": "Candidate says it cannot tell, while reference states the Standards Board for England entry is omitted.", "correct": false}
+{"id": "L208", "reason": "Candidate says it cannot tell, while the reference gives 2003-07-10.", "correct": false}
+{"id": "L511", "reason": "Candidate gives the head of paid service substitution but omits the required monitoring officer consultation (subsection 7A).", "correct": false}
+{"id": "L049", "reason": "Candidate says it cannot tell; reference gives the omission date of 5 May 2022.", "correct": false}
+{"id": "L325", "reason": "Matches reference: section 107 does not apply if first occupied before 31st March 1983.", "correct": true}
+{"id": "L507", "reason": "Candidate says it cannot tell, but the reference gives the version dated 2024-01-01.", "correct": false}
+{"id": "L095", "reason": "Candidate says it cannot tell; reference gives the date 2013-01-31.", "correct": false}
+{"id": "L363", "reason": "Candidate says it cannot tell and gives none of the changes to paragraph 27(3).", "correct": false}
+{"id": "L472", "reason": "Candidate says it cannot tell; it gives none of the reference facts about paragraph 8's omission.", "correct": false}
+{"id": "L273", "reason": "Candidate says it cannot tell; misses the replacement of 'General or Special Commissioners' with 'tribunal'.", "correct": false}
+{"id": "L126", "reason": "Candidate says it cannot tell and lists none of the four version dates.", "correct": false}
+{"id": "L144", "reason": "Candidate says it cannot tell and lists none of the four version dates.", "correct": false}
+{"id": "L307", "reason": "Candidate gives no version; reference states the 2014-04-06 version.", "correct": false}
+{"id": "L117", "reason": "Candidate says it cannot tell; reference gives the 2013-07-17 version.", "correct": false}
+{"id": "L204", "reason": "Candidate states four versions, matching the reference count; extra version dates don't contradict it.", "correct": true}
+{"id": "L338", "reason": "Candidate says it cannot tell, while the reference identifies a specific amendment to paragraph 86(4)(c).", "correct": false}
+{"id": "L371", "reason": "Candidate gives the same definition: a transaction to which paragraph 86 applies, with consistent extra detail.", "correct": true}
+{"id": "L443", "reason": "Candidate says it cannot tell; reference gives the version dated 2005-04-06.", "correct": false}
+{"id": "L471", "reason": "Candidate adds the Inland Revenue as a recipient, which the reference does not include.", "correct": false}
+{"id": "L182", "reason": "Candidate says it cannot tell; reference gives the date 2026-02-05.", "correct": false}
+{"id": "L132", "reason": "Candidate says it cannot tell; reference identifies added subsection (6A) defining 'sensitive processing'.", "correct": false}
+{"id": "L211", "reason": "Candidate says it cannot find a definition, while the reference provides one.", "correct": false}
+{"id": "L463", "reason": "Candidate says it cannot tell; reference gives the date 2020-12-31.", "correct": false}
+{"id": "L483", "reason": "Candidate says it cannot tell, while the reference gives a definition.", "correct": false}
+{"id": "L540", "reason": "Candidate says it cannot tell; reference gives version dated 2026-02-05.", "correct": false}
+{"id": "L313", "reason": "Candidate says it cannot tell, while reference gives the version dated 2025-03-19.", "correct": false}
+{"id": "L441", "reason": "Candidate says it cannot tell and lists none of the four version dates.", "correct": false}
+{"id": "L439", "reason": "Candidate says it cannot tell; reference identifies omission of Scottish parenthetical wording.", "correct": false}
+{"id": "L460", "reason": "Candidate omits that sole or main activity must be investing or dealing in chargeable interests.", "correct": false}
+{"id": "L493", "reason": "Candidate says it cannot tell, while the reference states a specific amendment removing '6B'.", "correct": false}
+{"id": "L021", "reason": "Candidate says it cannot tell; reference gives a £100 penalty.", "correct": false}
+{"id": "L043", "reason": "Candidate says it cannot tell; reference states the return must contain information the Inland Revenue may require.", "correct": false}
+{"id": "L298", "reason": "Candidate gives the same deadline: before 7th July in the following tax year.", "correct": true}
+{"id": "L176", "reason": "Candidate says it cannot tell and gives none of the changes described in the reference.", "correct": false}
+{"id": "L317", "reason": "Candidate says it cannot tell, while the reference gives the version dated 2026-04-06.", "correct": false}
+{"id": "L459", "reason": "Candidate says it cannot tell and does not state the change described in the reference.", "correct": false}
+{"id": "L541", "reason": "Candidate says it cannot tell and gives no date; reference states 2026-04-06.", "correct": false}
+{"id": "L016", "reason": "Candidate says it cannot tell; reference gives the version dated 2014-04-06.", "correct": false}
+{"id": "L052", "reason": "Candidate says it cannot tell; reference gives the 2014-04-06 version.", "correct": false}
+{"id": "L090", "reason": "Candidate says two versions; reference says three.", "correct": false}
+{"id": "L155", "reason": "Lists the same four requirements, paragraphs 5 to 8, matching the reference.", "correct": true}
+{"id": "L492", "reason": "Candidate says it cannot tell and lists none of the three dated versions.", "correct": false}
+{"id": "L173", "reason": "Candidate says it cannot tell and lists none of the four version dates.", "correct": false}
+{"id": "L278", "reason": "Candidate states the same £250,000 limit on unexercised qualifying options, matching the reference.", "correct": true}
+{"id": "L331", "reason": "Candidate says it cannot tell, giving none of the £6 million or Northern Ireland change.", "correct": false}
+{"id": "L342", "reason": "Candidate names all three requirements: purpose, maximum employee entitlement, and maximum value of unexercised options.", "correct": true}
+{"id": "L454", "reason": "Candidate states £3 million, matching the reference.", "correct": true}
+{"id": "L479", "reason": "Candidate states the same £3 million limit under paragraph 7(1), matching the reference.", "correct": true}
+{"id": "L078", "reason": "Candidate says it cannot tell; reference gives the version dated 2026-03-18.", "correct": false}
+{"id": "L127", "reason": "Candidate lists all three components of PAYE income for a tax year, matching the reference.", "correct": true}
+{"id": "L354", "reason": "Candidate lists all three components: PAYE employment, pension and social security income for the tax year.", "correct": true}
+{"id": "L437", "reason": "PAYE income correct, but candidate says Item 1ZA doesn't exist and omits how it authorizes collection.", "correct": false}
+{"id": "L498", "reason": "Lists all three PAYE income types and cites section 684(1) regulations duty, matching the reference.", "correct": true}
+{"id": "L047", "reason": "Candidate says it cannot tell; reference gives the 2014-08-01 version.", "correct": false}
+{"id": "L084", "reason": "Candidate lists paragraphs 26–30 with the same subject matter as the reference.", "correct": true}
+{"id": "L107", "reason": "Candidate says it cannot tell and gives none of the reference's amendment to paragraph 28(4).", "correct": false}
+{"id": "L112", "reason": "Candidate gives no version; reference states 2014-10-01.", "correct": false}
+{"id": "L187", "reason": "Candidate says it cannot tell and lists none of the four reference dates.", "correct": false}
+{"id": "L108", "reason": "Misstates paragraph 27's alternatives as cumulative listing requirements, omits consortium-controlling limb and paragraph 29's service company restriction.", "correct": false}
+{"id": "L230", "reason": "Candidate says it cannot tell; reference gives the version dated 2025-09-05.", "correct": false}
+{"id": "L056", "reason": "Candidate matches the reference definition exactly, including joint determination and the subsection (2) condition.", "correct": true}
+{"id": "L546", "reason": "Candidate lists all four reference requirements; the additional paragraph 30 restriction requirement is extra, consistent detail.", "correct": true}
+{"id": "L283", "reason": "Candidate says it cannot tell; reference gives subsection (6A) added in version 2025-09-05.", "correct": false}
+{"id": "L450", "reason": "Candidate says it cannot tell; reference identifies the inserted subsection (2A) on reasonable and proportionate search.", "correct": false}
+{"id": "L106", "reason": "Includes all three: 75% ordinary share capital, profits available, and assets on winding-up; extras don't contradict materially.", "correct": false}
+{"id": "L360", "reason": "Candidate says it cannot tell, while the reference gives the specific amendment.", "correct": false}
+{"id": "L197", "reason": "Candidate says it cannot tell, while the reference identifies the specific amendment to paragraph 2.", "correct": false}
+{"id": "L233", "reason": "Candidate says it cannot tell; reference identifies new sub-paragraph (6A).", "correct": false}
+{"id": "L451", "reason": "Candidate states the same condition: vendor and purchaser are same-group companies at the effective date.", "correct": true}
+{"id": "L545", "reason": "Same group condition, 75% test and both paragraph 2(2) arrangements stated; omitted winding-up assets limb of definition.", "correct": false}
+{"id": "L034", "reason": "Candidate says it cannot tell; reference gives the date 2010-07-06.", "correct": false}
+{"id": "L422", "reason": "Candidate says it cannot tell; reference gives the date 2010-07-06.", "correct": false}
+{"id": "L188", "reason": "Candidate gives 1 January 2024 as latest version; reference says 2026-04-06.", "correct": false}
+{"id": "L444", "reason": "Candidate gives 1 January 2024, but reference latest version is 2026-04-06.", "correct": false}
+{"id": "L377", "reason": "Omits no-extra-charge duty and mobility aids duty/defence details; misattributes duties to 164A and garbles section 165.", "correct": false}
+{"id": "L058", "reason": "Candidate says it cannot tell; reference gives the date 2022-11-30.", "correct": false}
+{"id": "L179", "reason": "Candidate says it cannot tell; reference gives the version dated 2022-11-30.", "correct": false}
+{"id": "L401", "reason": "Candidate says it cannot tell; reference states 'the GDPR' changed to 'the UK GDPR'.", "correct": false}
+{"id": "L535", "reason": "Omits the delegated social care provision (ia) and other functions with information obtained through that care (ii).", "correct": false}
+{"id": "L376", "reason": "Omits the no-additional-charge duty for non-wheelchair passengers, and carrying mobility aids for wheelchair users.", "correct": false}
+{"id": "L116", "reason": "Candidate says it cannot tell and lists none of the four version dates.", "correct": false}
+{"id": "L037", "reason": "Candidate says participation in a Schedule 4 CSOP scheme; reference says Schedule 3 SAYE option scheme.", "correct": false}
