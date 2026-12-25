@@ -1,0 +1,54 @@
+# Test protocol
+
+Written before the held-out test was run. Anything changed afterwards is listed at the end.
+
+## Main question
+
+On dated UK law, does AsOf answer more questions correctly than ordinary RAG when both use the same small model on a laptop?
+
+## Data
+
+- **VersionQA-Legal**: 547 questions, 96 parts of 5 Acts, 355 dated versions, at a fixed revision.
+- **Development, 84 questions.** Whole parts of Acts were set aside for these, so no part that a development question names also appears in the test.
+- **Test, 463 questions.** Run once, after the settings below are frozen.
+- Before the split, 54 randomly chosen questions were printed to see their format. Some are now in the test. No system had been built or tuned yet.
+- Known answer-key errors are left as they are. Every system is marked against the same key.
+
+## Systems
+
+All use `qwen3.5:4b` for answers and `qwen3-embedding:0.6b` for search, at temperature 0.
+
+| Name | What it is |
+|---|---|
+| Ordinary RAG | The paper's own 512-token chunks from all versions, closest 15, one prompt |
+| Ordinary RAG with labels | The same, but each chunk also shows its document and version date. A fairer opponent |
+| AsOf | This project |
+
+A stratified sample of 100 test questions is also run through AsOf with Claude Opus 5.6 in place of the local model, to see what the small model costs.
+
+## Marking
+
+- Claude Sonnet 5.6 compares each answer with the answer key: correct or not. No partial credit.
+- Before use, the judge was checked against 306 answers the paper's authors marked by hand.
+- AsOf's marked text includes the clause it quotes, because the reader sees it too. The instructions say the answer itself must state the key facts.
+- Because the baselines show no quoted clause, AsOf is also marked a second time on its written answer alone. Both results are reported.
+- An error or missing answer counts as wrong. So does "I can't tell" when the key has an answer.
+
+## Other tests
+
+| Test | Size | Answer comes from |
+|---|---|---|
+| Dates | 101 test questions | Worked out from version dates, separately from the app's code |
+| Everyday policies | 60 questions on 10 short policies, half not covered by the policy | Written by Claude from the policy text |
+| Hidden effects | 10 policies (10 others were used for development) | Written by Claude with the policy |
+| Wording or rule change | 200 real edits from documents not used in training | Labelled by hand, without seeing any model's label |
+
+## What counts as success
+
+1. AsOf beats ordinary RAG with labels, and the 95% range for the difference is above zero. Ranges come from resampling whole parts of Acts.
+2. On date questions, AsOf never uses the wrong version.
+3. The fine-tuned classifier is used in the app only if it beats the simple rules on the hand-labelled edits.
+
+## Changes after the test
+
+None so far.

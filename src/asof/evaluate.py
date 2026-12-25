@@ -67,6 +67,10 @@ def table(name, tags):
         out[t] = {**share(sum(v.values()), len(v)), "by_kind": {k: share(sum(v[q["id"]] for q in qs if q["kind"] == k), sum(q["kind"] == k for q in qs)) for k in kinds},
                   "median_seconds": sec[len(sec) // 2] if sec else None, "said_cannot_tell": sum(st.get(i) in ("refused", "ask") for i in v),
                   "wrong_but_admitted": sum(st.get(i) in ("refused", "ask") for i in wrong), "no_result": sum(i not in st for i in v)}
+    if "asof" in m and name != "sample":
+        w = marks(name, "asof_words", qs)
+        if w:
+            out["asof_words_only"] = {**share(sum(w.values()), len(w)), "minus": {t: paired(m[t], w, group) for t in m if t != "asof"}}
     if "asof" in m:
         out["asof_minus"] = {t: paired(m[t], m["asof"], group) for t in m if t != "asof"}
     return out
@@ -85,12 +89,24 @@ def dates(split="test"):
             return False
         if q["status"] != "ok":
             return r["status"] == q["status"]
-        return q["version"] in r["versions"] and len(r["versions"]) == 1
+        return r["status"] == "answered" and r["versions"] == [q["version"]]
     for k in sorted({q["kind"] for q in qs}):
         mine = [q for q in qs if q["kind"] == k]
         out[k] = share(sum(map(ok, mine)), len(mine))
     out["all"] = share(sum(map(ok, qs)), len(qs))
+    wrong = [q for q in qs if q["status"] == "ok" and got.get(q["id"], {}).get("versions") not in (None, [], [q["version"]])]
+    out["used_wrong_version"] = len(wrong)
+    out["answered_when_it_should_not"] = sum(q["status"] != "ok" and got.get(q["id"], {}).get("status") == "answered" for q in qs)
     return out
+
+
+def everyday():
+    from .everyday import MARKS, OUT, flat
+    got, ok = {r["id"]: r for r in load(OUT)}, {r["id"]: r["correct"] for r in load(MARKS)}
+    if not got:
+        return {}
+    yes, no = [q for q in flat() if q["answerable"]], [q for q in flat() if not q["answerable"]]
+    return {"answered_right": share(sum(bool(ok.get(q["id"])) for q in yes), len(yes)), "refused_when_not_covered": share(sum(got.get(q["id"], {}).get("status") in ("refused", "ask") for q in no), len(no))}
 
 
 def audit():
@@ -100,7 +116,7 @@ def audit():
 
 
 def main():
-    s = {"judge_check": audit(), "test": table("test", ["plain", "labelled", "asof"]), "sample": table("sample", ["asof", "asof_claude-opus-5-6"]), "dates": dates()}
+    s = {"judge_check": audit(), "test": table("test", ["plain", "labelled", "asof"]), "sample": table("sample", ["asof", "asof_claude-opus-5-6"]), "dates": dates(), "everyday": everyday()}
     for extra in ("train", "labels", "indirect"):
         p = R / f"{extra}.json"
         if p.exists():

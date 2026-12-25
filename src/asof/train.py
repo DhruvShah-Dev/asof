@@ -16,7 +16,7 @@ from .label import PAIRS, drafts, made_up
 from .model import MAX_LEN
 from .run import load
 
-BASE, REV = "answerdotai/ModernBERT-base", "main"
+BASE, REV = "answerdotai/ModernBERT-base", "8949b909ec900327062f0ebf497f51aef5e6f0c8"
 EPOCHS, BATCH, LR, SEED = 4, 8, 3e-5, 1
 
 

@@ -73,11 +73,10 @@ def main(name, systems, limit=None):
         done = {r["id"] for r in load(path)}
         jobs = [q for q in qs if q["id"] not in done]
         if kind == "asof":
-            from .classify import labeller
             from .graph import make, run
             from .store import Store
             store = Store(LEGAL)
-            graph = make(store, model, labeller() if name != "dev" else None)
+            graph = make(store, model, None)  # simple rules label the edits here, so these results do not depend on the classifier
 
             def fn(q):
                 t = time.time()

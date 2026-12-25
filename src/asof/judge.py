@@ -2,6 +2,7 @@
 
 python -m asof.judge audit              check the judge against the paper authors' own hand marks first
 python -m asof.judge dev asof plain labelled
+python -m asof.judge dev asof --words    stricter: mark only the written answer, without the clause quoted beside it
 """
 import csv
 import sys
@@ -46,14 +47,14 @@ def audit():
     print(f"agree {tp + tn}/{len(got)}; right answers accepted {tp}/{h1}; wrong answers rejected {tn}/{h0}")
 
 
-def main(name, systems):
+def main(name, systems, field="shown"):
     qs = {q["id"]: q for q in questions(name)}
     for s in systems:
         tag = s.replace("@", "_").replace(":", "-")
-        path = ROOT / "results" / f"{name}_{tag}_marks.jsonl"
+        path = ROOT / "results" / (f"{name}_{tag}_marks.jsonl" if field == "shown" else f"{name}_{tag}_words_marks.jsonl")
         done = {r["id"] for r in load(path)}
         jobs = [r for r in load(ROOT / "results" / f"{name}_{tag}.jsonl") if r["id"] not in done]
-        pool(jobs, lambda r: {"id": r["id"], **mark(qs[r["id"]]["question"], qs[r["id"]]["gold"], r["shown"])}, path, WORKERS)
+        pool(jobs, lambda r: {"id": r["id"], **mark(qs[r["id"]]["question"], qs[r["id"]]["gold"], r[field])}, path, WORKERS)
         got = load(path)
         by = {}
         for r in got:
@@ -62,4 +63,4 @@ def main(name, systems):
 
 
 if __name__ == "__main__":
-    audit() if sys.argv[1] == "audit" else main(sys.argv[1], sys.argv[2:])
+    audit() if sys.argv[1] == "audit" else main(sys.argv[1], [x for x in sys.argv[2:] if x != "--words"], "answer" if "--words" in sys.argv else "shown")

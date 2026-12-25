@@ -18,7 +18,7 @@ def fake(intent, **over):
             return Understanding(intent=intent, version_dates=list(range(1, n + 1)), topic="refund for a cancelled Standard fare")
         if schema is Applied:
             hit = re.search(over.get("find", r"\[(\d+)\] If you cancel a Standard fare less than"), user)
-            return Applied(check="", lines=[int(hit[1])] if hit else [], answer=over.get("answer", "You get 50% back."), supported=bool(hit))
+            return Applied(check="", lines=[int(hit[1])] if hit else [], answer=over.get("answer", "You get 50% back."), found="all" if hit else "none", missing="")
         if schema is Changed:
             return Changed(changes=[1], before="the old rule", after="the new rule", supported=True)
         return Found(change=1, answer="The price went up.")
@@ -78,3 +78,13 @@ def test_when_and_what_changed(example):
 
 def test_model_calls_only_go_to_this_computer():
     assert llm.HOST.startswith("http://127.0.0.1:") and llm.chat(llm.LOCAL).base_url == llm.HOST and llm.embedder().base_url == llm.HOST
+
+
+def test_undated_question_says_what_the_rule_used_to_be(example):
+    r = go(example, "What is the refund rule for a late cancellation?", "what_applied")
+    assert "Before 1 July 2025" in r["answer"] and "we refund 50%" in r["answer"]
+
+
+def test_direction_of_a_change_is_written_by_code(example):
+    r = go(example, "What changed in clause 2.2 or 3.1 between 5 October 2024 and 3 March 2025?", "what_changed")
+    assert "“14” became “21”" in r["answer"]

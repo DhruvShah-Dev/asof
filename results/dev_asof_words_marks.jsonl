@@ -1,0 +1,84 @@
+{"id": "L208", "reason": "Candidate gives the oldest version as 2003-07-10, matching the reference.", "correct": true}
+{"id": "L511", "reason": "Candidate discusses section 70 amendments, not head of paid service, monitoring officer consultation, or section 3A changes.", "correct": false}
+{"id": "L505", "reason": "Candidate identifies the newest version as 2022-05-05, matching the reference.", "correct": true}
+{"id": "L049", "reason": "Candidate gives the same omission date, 5 May 2022; extra explanatory wording doesn't contradict the asked fact.", "correct": true}
+{"id": "L407", "reason": "Candidate matches the reference exactly: omits Standards Board for England entry from Schedule 1 Part 6.", "correct": true}
+{"id": "L123", "reason": "Candidate states the 2012 text and that it became omitted in 2022, matching the reference.", "correct": true}
+{"id": "L273", "reason": "Candidate states Commissioners references became tribunal in paragraph 5, including both the application and direction changes.", "correct": true}
+{"id": "L507", "reason": "Candidate gives the same version, 2024-01-01, for insertion of section 19A.", "correct": true}
+{"id": "L095", "reason": "Candidate identifies newest version as 2013-01-31, matching the reference date.", "correct": true}
+{"id": "L325", "reason": "Candidate says it cannot tell; it omits that section 107 does not apply.", "correct": false}
+{"id": "L363", "reason": "Candidate assigns changes to sub-paragraphs (2)(c) and (3)(a) instead of (3)(a) and (3)(b), with muddled wording.", "correct": false}
+{"id": "L472", "reason": "Correctly states paragraph 8 on penalties for incorrect returns was omitted in the 2009-04-01 version.", "correct": true}
+{"id": "L144", "reason": "Candidate lists the same four version dates as the reference.", "correct": true}
+{"id": "L126", "reason": "Candidate lists exactly the same four version dates as the reference.", "correct": true}
+{"id": "L117", "reason": "Candidate gives the same version date, 2013-07-17, as the reference.", "correct": true}
+{"id": "L204", "reason": "Candidate states four versions, matching the reference count; extra dates don't contradict.", "correct": true}
+{"id": "L338", "reason": "Candidate states the same added condition about section 410(2) or (3) of ITTOIA 2005 after section 249 reference.", "correct": true}
+{"id": "L307", "reason": "Candidate gives the same version, 2014-04-06, for adding 'Schedule 2 SIP' to the index.", "correct": true}
+{"id": "L371", "reason": "Candidate defines company reconstruction as a transaction to which paragraph 86 applies, matching the reference.", "correct": true}
+{"id": "L443", "reason": "Candidate gives the same version, 2005-04-06, for the added ITTOIA section 410 reference.", "correct": true}
+{"id": "L471", "reason": "Candidate names all three recipients: trustees, plan share holders, and partnership share agreement entrants in force before notice.", "correct": true}
+{"id": "L182", "reason": "Candidate states the newest version is 2026-02-05, matching the reference.", "correct": true}
+{"id": "L211", "reason": "Candidate matches the reference definition fully, including public security safeguarding and prevention.", "correct": true}
+{"id": "L132", "reason": "Candidate states subsection (6A) was added, defining 'sensitive processing' via section 35(8), matching reference.", "correct": true}
+{"id": "L463", "reason": "Candidate gives the oldest version as 2020-12-31, matching the reference.", "correct": true}
+{"id": "L483", "reason": "Candidate gives the full section 31 definition, including public security threats.", "correct": true}
+{"id": "L540", "reason": "Candidate gives version 2025-08-20, but the reference states 2026-02-05.", "correct": false}
+{"id": "L313", "reason": "Candidate gives the same version date, 2025-03-19, as the reference.", "correct": true}
+{"id": "L441", "reason": "Candidate lists exactly the same four version dates as the reference.", "correct": true}
+{"id": "L439", "reason": "Candidate shows both Scottish parentheticals removed (replaced by ellipses) from paragraph 12(2), matching reference.", "correct": true}
+{"id": "L460", "reason": "Candidate gives the same definition, including the construction operations qualification.", "correct": true}
+{"id": "L493", "reason": "Candidate identifies that 'or 6B' was removed, leaving 'Schedule 4A ...', matching the reference.", "correct": true}
+{"id": "L021", "reason": "Candidate states the £100 initial penalty for late delivery, matching the reference; extra escalation details are additional.", "correct": true}
+{"id": "L043", "reason": "Same requirement: information the tax authority may require; HMRC succeeded Inland Revenue, which candidate also notes.", "correct": true}
+{"id": "L298", "reason": "\"On or before 6 July\" following the tax year equals \"before 7th July\"; extra history is harmless.", "correct": true}
+{"id": "L317", "reason": "Candidate gives the same version, 2026-04-06, as the reference; extra definition detail is not contradicted.", "correct": true}
+{"id": "L176", "reason": "Omits the new duty to correct errors via amended return, and the accompanying paragraph 52A on electronic submission.", "correct": false}
+{"id": "L459", "reason": "Both versions' wording and the change from Commissioners to tribunal match the reference.", "correct": true}
+{"id": "L541", "reason": "Candidate states the newest version is 2026-04-06, matching the reference.", "correct": true}
+{"id": "L016", "reason": "Candidate gives the same version, 2014-04-06, matching the reference.", "correct": true}
+{"id": "L052", "reason": "Candidate gives the same version, 2014-04-06, for paragraph 5's substitution.", "correct": true}
+{"id": "L090", "reason": "Candidate states three versions, matching the reference count; extra dates don't contradict it.", "correct": true}
+{"id": "L155", "reason": "Candidate lists the same four requirements (paragraphs 5–8) as the reference.", "correct": true}
+{"id": "L492", "reason": "Candidate lists the same three version dates as the reference.", "correct": true}
+{"id": "L173", "reason": "Candidate lists exactly the same four version dates as the reference.", "correct": true}
+{"id": "L278", "reason": "Candidate gives company-wide limit (£6m/£3m), not the £250,000 individual employee limit.", "correct": false}
+{"id": "L331", "reason": "States £3 million before and £6 million, or £3 million for specified Northern Ireland companies, after.", "correct": true}
+{"id": "L454", "reason": "Candidate states the same £3 million limit on total value of shares under unexercised qualifying options.", "correct": true}
+{"id": "L342", "reason": "Covers purpose, employee maximum entitlement and company share value limit, all met at appropriate time.", "correct": true}
+{"id": "L078", "reason": "Candidate gives the same version, 2026-03-18, for the addition of item 2ZB.", "correct": true}
+{"id": "L479", "reason": "Reference gives £3 million; candidate states £6 million as the limit, with £3 million only for NI or earlier.", "correct": false}
+{"id": "L127", "reason": "Candidate matches reference: PAYE employment, pension and social security income for the tax year.", "correct": true}
+{"id": "L354", "reason": "Candidate names all three components: PAYE employment, pension, and social security income; section number citation differs.", "correct": true}
+{"id": "L437", "reason": "Defines PAYE income correctly but says it cannot address section 684(2) Item 1ZA, missing that part.", "correct": false}
+{"id": "L498", "reason": "Gives the three PAYE income components and section 684(1); extra historical note doesn't contradict.", "correct": true}
+{"id": "L047", "reason": "Version matches, but candidate only cites removal of paragraph 30 reference in clause 25, not paragraphs 30–33.", "correct": true}
+{"id": "L084", "reason": "Candidate cites paragraphs 26 to 29 only, omitting paragraph 30 on permitted restrictions.", "correct": false}
+{"id": "L107", "reason": "Candidate states the same change: \"registered industrial and provident society which is a co-operative society\" became \"registered co-operative society\".", "correct": true}
+{"id": "L187", "reason": "Candidate lists exactly the same four version dates as the reference.", "correct": true}
+{"id": "L112", "reason": "Candidate gives the same version, 2014-10-01, for adding the employee-ownership trust condition.", "correct": true}
+{"id": "L056", "reason": "Candidate gives same definition: intelligence service determining purposes and means, alone or jointly, or controller under subsection (2).", "correct": true}
+{"id": "L546", "reason": "Covers ordinary share capital, listing, fully paid and non-redeemable, and service company prohibition, matching the reference.", "correct": true}
+{"id": "L230", "reason": "Candidate gives the same version, 2025-09-05, for section 91A's insertion into Part 4.", "correct": true}
+{"id": "L108", "reason": "Omits that \"listed company\" excludes close companies, and misstates the paragraph 29 service company restriction.", "correct": false}
+{"id": "L450", "reason": "Candidate correctly states subsection (2A) was inserted, limiting entitlement to results of a reasonable and proportionate search.", "correct": true}
+{"id": "L283", "reason": "Candidate gives the same version, 2025-09-05, and correctly identifies the added text as subsection (6A).", "correct": true}
+{"id": "L106", "reason": "All three 75% conditions match the reference; extra detail doesn't contradict them.", "correct": true}
+{"id": "L197", "reason": "Candidate states the key change: paragraphs 2A and 2B added as further exceptions alongside sub-paragraph (3A).", "correct": true}
+{"id": "L360", "reason": "Matches reference: section 840 of Taxes Act 1988 replaced by section 1124 of Corporation Tax Act 2010.", "correct": true}
+{"id": "L451", "reason": "Candidate states same condition: vendor and purchaser companies in same group at effective date; extra detail fine.", "correct": true}
+{"id": "L034", "reason": "Candidate gives the oldest version as 2010-07-06, matching the reference.", "correct": true}
+{"id": "L545", "reason": "Candidate omits the paragraph 2(2) arrangements that make group relief unavailable, which the question asked for.", "correct": false}
+{"id": "L233", "reason": "The (6A) addition is quoted only in truncated form, omitting key conditions, and buried among unexplained, garbled other changes.", "correct": false}
+{"id": "L188", "reason": "Candidate identifies newest version as 2026-04-06, matching the reference.", "correct": true}
+{"id": "L422", "reason": "Candidate gives the oldest version as 2010-07-06, matching the reference.", "correct": true}
+{"id": "L444", "reason": "Candidate identifies 2026-04-06 as the newest version, matching the reference.", "correct": true}
+{"id": "L376", "reason": "Omits the wheelchair-user duties under section 165, which the question explicitly asked for.", "correct": false}
+{"id": "L377", "reason": "Duties are covered, but the candidate omits both defences for failing to carry wheelchair or mobility aids.", "correct": false}
+{"id": "L058", "reason": "Candidate states the newest version is 2022-11-30, matching the reference.", "correct": true}
+{"id": "L179", "reason": "Candidate gives the same version date, 2022-11-30, for the addition of the integrated care board entry.", "correct": true}
+{"id": "L401", "reason": "Candidate correctly states \"the GDPR\" changed to \"the UK GDPR\" in paragraph 7(2), matching the reference.", "correct": true}
+{"id": "L535", "reason": "Candidate lists all three function types matching the reference's (i), (ia) and (ii).", "correct": true}
+{"id": "L116", "reason": "Candidate lists the same four version dates as the reference.", "correct": true}
+{"id": "L037", "reason": "Same relevant date: court sanction under s901F, with matching conditions on shares covered.", "correct": true}

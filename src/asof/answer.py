@@ -1,9 +1,10 @@
 """Build answers from stored text. Every quote is copied from the database, so it cannot be invented."""
 import re
 
+from .align import shingles, similarity
 from .changes import norm, passages, word_diff
 from .dates import nice
-from .retrieve import focus, sub_block, words
+from .retrieve import focus, sub_block, sub_ref, words
 
 
 def refuse(message, status="refused"):
@@ -188,6 +189,42 @@ def fact(c, b):
     return f"{name} was {'added in' if c['kind'] == 'added' else 'removed (omitted) in'} {b['label']}."
 
 
+def exact_words(used, question):
+    """The words that were added and removed, written by code so the direction of a change cannot be mixed up."""
+    out = []
+    for x in used:
+        c = x[5]
+        if c["kind"] != "modified":
+            continue
+        old, new, num = c["old"]["text"], c["new"]["text"], c["new"]["number"]
+        sub = sub_ref(question, num)
+        if sub and norm(sub_block(old, sub)) != norm(sub_block(new, sub)):
+            old, new = sub_block(old, sub), sub_block(new, sub)
+        for a, b in readable_edits(old, new)[:5]:
+            out.append(f"“{short(a, 260)}” became “{short(b, 260)}”" if a and b else f"“{short(b, 260)}” was added" if b else f"“{short(a, 260)}” was removed")
+    return "In the exact words: " + "; ".join(out[:5]) + "." if out else ""
+
+
+DENIES = re.compile(r"\b(?:not (?:mention|state|specif|contain|provide|cover|address|say|include|found)\w*|no (?:information|mention|rule|provision|clause)|cannot (?:tell|determine|answer)|can't tell|unclear|nothing)\b", re.I)
+
+
+def mixed_up(before, after, used):
+    """Did the model swap old and new? True if its 'before' uses more words found only in the new text than only in the old, or the reverse."""
+    old = {w for x in used for w in words(x[5]["old"]["text"])} if all(x[5]["old"] for x in used) else set()
+    new = {w for x in used for w in words(x[5]["new"]["text"])} if all(x[5]["new"] for x in used) else set()
+    if not old or not new:
+        return False
+    b, a = set(words(before)), set(words(after))
+    return len(b & (new - old)) > len(b & (old - new)) + 1 or len(a & (old - new)) > len(a & (new - old)) + 1
+
+
+def closest_line(line, text):
+    """The older wording of a line, if there is one that is clearly the same line."""
+    me = shingles(line)
+    best = max(((similarity(me, shingles(t)), t) for t in text.split("\n")), default=(0, ""))
+    return best[1] if best[0] >= 0.5 else ""
+
+
 def earlier(store, qs):
     """If the quoted words were different in an older version, say what they were."""
     out = []
@@ -203,9 +240,10 @@ def earlier(store, qs):
                 continue
             old = store.one("select text from clauses where id=?", c["old_clause"]) if c["old_clause"] else None
             if old and c["kind"] == "modified":
-                new = store.one("select text from clauses where id=?", cur)["text"]
-                touched = [(short(x, 200), short(y, 200)) for x, y in readable_edits(old["text"], new) if x and y and any(y in line for line in q["text"].split("\n"))]
-                out += [f"Before {nice(c['to_date'])}, clause {q['number']} said “{x}” where it now says “{y}”." for x, y in touched[:2]]
+                for line in q["text"].split("\n"):
+                    was = closest_line(line, old["text"]) if line not in old["text"] else ""
+                    if was and norm(was) != norm(line):
+                        out.append(f"Before {nice(c['to_date'])}, clause {q['number']} was different: “{short(was, 260)}”")
             cur = c["old_clause"]
     return " " + " ".join(out[:2]) if out else ""
 
