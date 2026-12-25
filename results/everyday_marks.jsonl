@@ -1,0 +1,30 @@
+{"id": "P12-2", "reason": "Reference says full refund; candidate says no full refund, contradicting it.", "correct": false}
+{"id": "P11-1", "reason": "Candidate says yes, seven shifts qualify as Regular Volunteer; omits signing condition, though question only asks eligibility.", "correct": true}
+{"id": "P12-3", "reason": "Matches: no full uniform; sweatshirt with dark trousers or skirt, absent written instruction from visit leader.", "correct": true}
+{"id": "P11-2", "reason": "Gives 48 hours rule and both people, but never states the deadline: 10 am Tuesday 16 September.", "correct": false}
+{"id": "P12-1", "reason": "Matches: headteacher can approve; one night isn't residential, so governing body approval not needed.", "correct": true}
+{"id": "P11-3", "reason": "States it is not too late, within the 60-day limit, refundable up to £12 a day.", "correct": true}
+{"id": "P13-1", "reason": "Candidate says no, but reference says yes: 20 hours meets the 15-hour Mill Road threshold.", "correct": false}
+{"id": "P13-2", "reason": "Candidate gives no answer; it only says it could not put it into words.", "correct": false}
+{"id": "P13-3", "reason": "Correctly says no, with a two-hour limit in Car Park C; extra history is consistent.", "correct": true}
+{"id": "P14-2", "reason": "Reference says up to 12 weeks full pay; candidate says four weeks, which is wrong.", "correct": false}
+{"id": "P14-3", "reason": "Omits that a line manager may agree a late request if cover is arranged and reason noted.", "correct": false}
+{"id": "P15-1", "reason": "Reference says no extra night (open until 6.30pm); candidate says yes, contradicting it.", "correct": false}
+{"id": "P15-2", "reason": "Candidate never states that the deposit is not refunded or why; only quotes an outdated clause.", "correct": false}
+{"id": "P16-1", "reason": "Matches: yes, accounts required, since £8,000 exceeds the £5,000 Small Grant threshold.", "correct": true}
+{"id": "P15-3", "reason": "Candidate says yes, but reference says no: 5.30pm is after the 5.00pm closing time.", "correct": false}
+{"id": "P16-2", "reason": "Correctly states the report was late and funding is barred until six months after the Foundation receives it.", "correct": true}
+{"id": "P14-1", "reason": "Says yes correctly, but wrongly gives 14 March as the deadline; five working days runs to 17 March.", "correct": false}
+{"id": "P16-3", "reason": "Candidate says yes, acknowledgement required on project web page, matching reference.", "correct": true}
+{"id": "P17-1", "reason": "Candidate never answers whether the disputed amount must be paid; reference says no.", "correct": false}
+{"id": "P17-3", "reason": "Candidate gives the 7 working days period, the key fact asked; omits only the derived date.", "correct": true}
+{"id": "P17-2", "reason": "Answer is no, deadline missed, investigation continues, pay in full; omits date but conveys lateness.", "correct": true}
+{"id": "P18-1", "reason": "Candidate says 7 hours; reference says nine hours, 3 pm to midnight.", "correct": false}
+{"id": "P18-2", "reason": "Reference: £300 back, deposit kept, under 90 days. Candidate says over 90 days, refund minus £50.", "correct": false}
+{"id": "P18-3", "reason": "Candidate says presence 2 pm to 6 pm suffices; set-up not included in hire period, matching reference.", "correct": true}
+{"id": "P19-1", "reason": "Candidate says three months, but the reference says twelve months for this March 2025 approval.", "correct": false}
+{"id": "P19-2", "reason": "Matches: permission needed, written consent from Head of Client Services, because recording is a Customer Record.", "correct": true}
+{"id": "P19-3", "reason": "Candidate says yearly but omits the next due date of about 20 August 2026 asked for.", "correct": false}
+{"id": "P20-1", "reason": "Reference says no rule broken since season starts 1 April; candidate says yes, from 1 March.", "correct": false}
+{"id": "P20-2", "reason": "Candidate says no because diseased plants were not allowed, matching the reference; extra history is harmless.", "correct": true}
+{"id": "P20-3", "reason": "States closing at 7 pm and prior committee agreement needed to stay later, implying no.", "correct": true}

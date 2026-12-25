@@ -54,3 +54,31 @@
 {"id": "L112", "reason": "Candidate gives the same version date, 2014-10-01, for the added condition.", "correct": true}
 {"id": "L230", "reason": "Candidate gives the same version, 2025-09-05, for section 91A's insertion into Part 4.", "correct": true}
 {"id": "L450", "reason": "Candidate fails to identify the inserted subsection (2A) on reasonable and proportionate search.", "correct": false}
+{"id": "L107", "reason": "Candidate states the same wording change between the two versions as the reference.", "correct": true}
+{"id": "L047", "reason": "Candidate fails to identify the 2014-08-01 version given in the reference.", "correct": false}
+{"id": "L078", "reason": "Candidate mentions 2026-03-18 only as an \"After\" snapshot; never identifies item 2ZB being added in that version.", "correct": false}
+{"id": "L173", "reason": "Candidate lists exactly the four reference dates: 2003-04-06, 2012-06-16, 2014-04-06, 2026-04-06.", "correct": true}
+{"id": "L084", "reason": "Omits paragraph 30's requirement that only certain kinds of restriction are allowed.", "correct": false}
+{"id": "L479", "reason": "Candidate presents £6 million as the later, current limit (£3 million only for Northern Ireland), contradicting the reference's £3 million.", "correct": false}
+{"id": "L187", "reason": "Candidate lists the same four version dates as the reference.", "correct": true}
+{"id": "L546", "reason": "Covers ordinary share capital, listing, fully paid and non-redeemable, and the prohibited service-company shares.", "correct": true}
+{"id": "L106", "reason": "Candidate reverses the direction and says any one condition suffices; reference requires all three, held by parent.", "correct": false}
+{"id": "L056", "reason": "Candidate conveys intelligence service as controller if it determines purposes and means, alone or jointly, or via subsection (2).", "correct": true}
+{"id": "L283", "reason": "Reference says new subsection (6A), not (2A); candidate affirms (2A), contradicting reference despite correct version.", "correct": false}
+{"id": "L197", "reason": "Candidate fails to identify the added exceptions and new paragraphs 2A and 2B.", "correct": false}
+{"id": "L233", "reason": "Candidate does not identify the new sub-paragraph (6A) or any change to paragraph 4.", "correct": false}
+{"id": "L360", "reason": "Candidate fails to identify the change from section 840 ICTA 1988 to section 1124 CTA 2010.", "correct": false}
+{"id": "L451", "reason": "Candidate states vendor and purchaser must be companies in the same group at the effective date, matching reference.", "correct": true}
+{"id": "L545", "reason": "Candidate omits the 75% group tests and both disqualifying arrangements under paragraph 2(2).", "correct": false}
+{"id": "L034", "reason": "Candidate gives the oldest version as 2010-07-06, matching the reference.", "correct": true}
+{"id": "L188", "reason": "Candidate identifies the newest version as 2026-04-06, matching the reference.", "correct": true}
+{"id": "L422", "reason": "Candidate states the oldest version is 2010-07-06, matching the reference.", "correct": true}
+{"id": "L444", "reason": "Candidate states newest version is 2026-04-06, matching the reference date.", "correct": true}
+{"id": "L376", "reason": "Candidate omits most wheelchair duties in its answer and entirely omits section 164A duties for non-wheelchair passengers.", "correct": false}
+{"id": "L377", "reason": "Duties are listed, but both requested defences under section 165(9) and (9A) are missing.", "correct": false}
+{"id": "L058", "reason": "Candidate gives newest version as 2022-11-30, matching the reference date.", "correct": true}
+{"id": "L179", "reason": "Candidate gives the same version date, 2022-11-30, for the addition of the body.", "correct": true}
+{"id": "L401", "reason": "Candidate correctly states \"the GDPR\" became \"the UK GDPR\" in paragraph 7(2), matching the reference.", "correct": true}
+{"id": "L535", "reason": "Candidate omits (ia) delegated social care provision; answer states only (i), quotes add only (ii).", "correct": false}
+{"id": "L037", "reason": "Candidate gives no relevant date; it fails to identify the court sanction date under section 901F.", "correct": false}
+{"id": "L116", "reason": "Lists the same four version dates as the reference.", "correct": true}
