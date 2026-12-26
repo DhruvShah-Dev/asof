@@ -2,7 +2,6 @@
 
 streamlit run label_app.py
 """
-import html
 import json
 import sys
 from datetime import datetime
@@ -11,14 +10,11 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
-from asof import ROOT  # noqa: E402
-from asof.changes import word_diff  # noqa: E402
+from asof import ROOT, ui  # noqa: E402
 
 PAIRS, OUT = ROOT / "labels" / "to_label.jsonl", ROOT / "labels" / "human.jsonl"
 st.set_page_config(page_title="Label edits", layout="wide")
-st.markdown("""<style>.block-container{max-width:1150px;padding-top:2.2rem}
-.t{white-space:pre-wrap;border:1px solid #E5E7EB;border-radius:6px;padding:.7rem .9rem;line-height:1.5;max-height:430px;overflow:auto}
-del{background:#FBE3E0;color:#8A1C12} ins{background:#DDF1E1;color:#14532D;text-decoration:none;font-weight:600}</style>""", unsafe_allow_html=True)
+st.html(ui.CSS)
 
 
 def load(p):
@@ -48,17 +44,11 @@ if not left:
     st.success("All done. Thank you! Tell Claude the labels are finished.")
     st.stop()
 p = left[0]
-a, b = [], []
-for op, x, y in word_diff(p["old"], p["new"]):
-    x, y = html.escape(x), html.escape(y)
-    a.append(x if op == "equal" else f"<del>{x}</del>" if x else "")
-    b.append(y if op == "equal" else f"<ins>{y}</ins>" if y else "")
-st.caption(f"{p['doc']} · {p['clause']}")
+a, b = ui.diff(p["old"], p["new"])
+st.caption(f"{ui.plain(p['doc'])} · {ui.plain(p['clause'])}")
 l, r = st.columns(2)
-l.markdown("**Before**")
-l.markdown(f"<div class='t'>{''.join(a)}</div>", unsafe_allow_html=True)
-r.markdown("**After**")
-r.markdown(f"<div class='t'>{''.join(b)}</div>", unsafe_allow_html=True)
+l.html(ui.side("Before", "", a))
+r.html(ui.side("After", "", b))
 st.write("")
 c1, c2, c3 = st.columns(3)
 for col, name, label, key in ((c1, "Rule change (1)", "rule change", "1"), (c2, "Wording only (2)", "wording only", "2"), (c3, "Skip (3)", "skip", "3")):

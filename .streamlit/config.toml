@@ -1,8 +1,20 @@
 [theme]
-base = "light"
+base = "dark"
+primaryColor = "#7CB0FF"
+backgroundColor = "#0F131A"
+secondaryBackgroundColor = "#171D27"
+textColor = "#E8ECF2"
+linkColor = "#9CC3FF"
+borderColor = "#2E3847"
+showWidgetBorder = true
+baseRadius = "10px"
+baseFontSize = 17
+headingFontWeights = [700, 650, 650, 600, 600, 600]
+headingFontSizes = ["2.4rem", "1.5rem", "1.25rem", "1.08rem", "1rem", "1rem"]
 [browser]
 gatherUsageStats = false
 [server]
 address = "localhost"
+maxUploadSize = 50
 [client]
-toolbarMode = "viewer"
+toolbarMode = "minimal"

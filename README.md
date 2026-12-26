@@ -14,9 +14,9 @@ Policies, contracts and laws get rewritten. If you booked in March, the refund r
 
 AsOf reads two or more versions of a document. Ask a question with a date, and it shows the exact clause, the version it came from, and what changed later. If the versions do not answer the question, it is built to say so. Everything runs on your own computer.
 
-![AsOf answering a question about a booking made on 3 March 2025. It shows the refund clause in force on that date and the change made on 1 July 2025.](docs/images/demo.png)
+![AsOf answering a question about a booking made on 3 March 2025. It shows the refund clauses in force on that date and a timeline with the version it used.](docs/images/demo.png)
 
-[Result](#result) | [Limits](#what-it-does-not-do-well) | [How it works](#how-it-works) | [Can the scores be trusted?](#can-the-scores-be-trusted) | [Privacy](#privacy) | [Try it](#try-it) | [Test protocol](PROTOCOL.md)
+[Result](#result) | [Limits](#what-it-does-not-do-well) | [How it works](#how-it-works) | [Can the scores be trusted?](#can-the-scores-be-trusted) | [Privacy](#privacy) | [Terms](#terms-and-disclaimer) | [Try it](#try-it) | [Test protocol](PROTOCOL.md)
 
 ## Result
 
@@ -95,7 +95,7 @@ A typical answer took about 7 seconds.
 
 ![The list of changes between versions. Each edited clause is shown before and after, with the changed words highlighted and a label such as "Rule change".](docs/images/changes.png)
 
-*Every edit between versions, side by side, with a label from the fine-tuned model. The first two labels are right. The third is a mistake: only the wording changed. The app would rather raise a false alarm than miss a real change.*
+*Every edit between versions, side by side, with a label from the fine-tuned model. In the opened edits, the first two labels are right. The third is a mistake: only the wording changed. The app would rather raise a false alarm than miss a real change.*
 
 ### The fine-tuned model
 
@@ -133,6 +133,18 @@ The app sends nothing to the internet. It talks only to Ollama on your own machi
 
 Claude was used only to build and score the project, on public or made-up text.
 
+## Terms and disclaimer
+
+AsOf is a free reading aid. **It is not legal advice, not an official source of law, and it can be wrong.** Check every answer against the original document, and speak to a qualified professional about any decision that matters.
+
+The app shows these points and asks you to agree before the first use.
+
+- [Terms of use](legal/terms.md)
+- [Privacy notice](legal/privacy.md)
+- [AI and licences](legal/notices.md)
+
+These pages were not written or reviewed by a lawyer.
+
 ## Try it
 
 You need Python 3.11 and [Ollama](https://ollama.com).
@@ -168,6 +180,8 @@ To train the classifier: `pip install -r requirements-train.txt`, then `python -
 | Path | What is there |
 |---|---|
 | [app.py](app.py) | The app |
+| [src/asof/ui.py](src/asof/ui.py) | The look of the app |
+| [legal/](legal) | Terms, privacy notice and licences |
 | [src/asof/dates.py](src/asof/dates.py) | Finds the version for a date |
 | [src/asof/changes.py](src/asof/changes.py) | Compares versions |
 | [src/asof/retrieve.py](src/asof/retrieve.py) | Search |
