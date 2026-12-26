@@ -14,6 +14,8 @@ Policies, contracts and laws get rewritten. If you booked in March, the refund r
 
 AsOf reads two or more versions of a document. Ask a question with a date, and it shows the exact clause, the version it came from, and what changed later. If the versions do not answer the question, it is built to say so. Everything runs on your own computer.
 
+**[Watch the demo video](docs/demo.mp4)** (1 min 43 s, captions, no sound). It shows real answers at normal speed, with the AI models already loaded.
+
 ![AsOf answering a question about a booking made on 3 March 2025. It shows the refund clauses in force on that date and a timeline with the version it used.](docs/images/demo.png)
 
 [Result](#result) | [Limits](#what-it-does-not-do-well) | [How it works](#how-it-works) | [Can the scores be trusted?](#can-the-scores-be-trusted) | [Privacy](#privacy) | [Terms](#terms-and-disclaimer) | [Try it](#try-it) | [Test protocol](PROTOCOL.md)
